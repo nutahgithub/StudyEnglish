@@ -29,6 +29,7 @@ import {
   Lightbulb
 } from 'lucide-react';
 import './App.css';
+import './theme-redesign.css';
 import destinationB1Data from './destination_b1_data.json';
 import destinationB2Data from './destination_b2_data.json';
 import destinationC1C2Data from './destination_c1c2_data.json';

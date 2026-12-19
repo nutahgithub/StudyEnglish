@@ -994,7 +994,7 @@ export const InteractiveConceptWidget: React.FC<UnitConceptProps> = ({
               <span className="quote-mark">”</span>
             </div>
 
-            <div className="sentence-translation" style={{ fontSize: '0.88rem', color: '#166534', background: '#f0fdf4', padding: '8px 12px', borderRadius: '6px', border: '1px solid #bbf7d0', fontWeight: 600 }}>
+            <div className="sentence-translation">
               🇻🇳 Dịch nghĩa: {currentMode.vietnameseMeaning}
             </div>
 

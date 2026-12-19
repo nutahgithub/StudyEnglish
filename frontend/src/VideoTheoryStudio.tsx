@@ -106,14 +106,14 @@ export const VideoMetaphorOverview: React.FC<VideoMetaphorOverviewProps> = ({
 }) => {
   const data = getVideoSeriesUnit(courseId, unitId);
 
-  const [isVideoOpen, setIsVideoOpen] = useState(false);
+  const [isVideoOpen, setIsVideoOpen] = useState(true);
   const [playbackRate, setPlaybackRate] = useState(1);
   const [currentTime, setCurrentTime] = useState(0);
   const [localStreamFailed, setLocalStreamFailed] = useState(false);
   const videoRef = useRef<HTMLVideoElement | null>(null);
 
   useEffect(() => {
-    setIsVideoOpen(false);
+    setIsVideoOpen(true);
     setCurrentTime(0);
     setLocalStreamFailed(false);
   }, [courseId, unitId]);
