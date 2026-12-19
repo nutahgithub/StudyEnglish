@@ -26,7 +26,8 @@ import {
   Sun,
   Moon,
   Flame,
-  Lightbulb
+  Lightbulb,
+  Lock
 } from 'lucide-react';
 import './App.css';
 import './theme-redesign.css';
@@ -106,23 +107,14 @@ const COURSE_DATA: Record<CourseId, {
 };
 
 function App() {
-  const [currentCourse, setCurrentCourse] = useState<CourseId>(() => {
-    try {
-      const saved = localStorage.getItem('dest_active_course');
-      return (saved === 'c1c2' || saved === 'b2' ? saved : 'b1') as CourseId;
-    } catch {
-      return 'b1';
-    }
-  });
+  // Temporarily locked to B1 while B2 & C1-C2 are being finalized
+  const [currentCourse, setCurrentCourse] = useState<CourseId>('b1');
 
   const units = useMemo(() => COURSE_DATA[currentCourse].data, [currentCourse]);
   const [selectedUnit, setSelectedUnit] = useState<Unit | null>(() => {
     try {
-      const savedCourse = (localStorage.getItem('dest_active_course') === 'c1c2' || localStorage.getItem('dest_active_course') === 'b2')
-        ? localStorage.getItem('dest_active_course') as CourseId
-        : 'b1';
-      const courseUnits = COURSE_DATA[savedCourse].data;
-      const savedUnitId = parseInt(localStorage.getItem(`dest_${savedCourse}_last_unit_id`) || '', 10);
+      const courseUnits = COURSE_DATA['b1'].data;
+      const savedUnitId = parseInt(localStorage.getItem('dest_b1_last_unit_id') || '', 10);
       if (!isNaN(savedUnitId)) {
         const found = courseUnits.find(u => u.id === savedUnitId);
         if (found) return found;
@@ -275,7 +267,7 @@ function App() {
   }, [selectedUnit]);
 
   const handleSwitchCourse = (courseId: CourseId) => {
-    if (courseId === currentCourse) return;
+    if (courseId !== 'b1' || courseId === currentCourse) return;
     setCurrentCourse(courseId);
     try {
       localStorage.setItem('dest_active_course', courseId);
@@ -615,21 +607,21 @@ function App() {
               </button>
               <button 
                 type="button"
-                className={`sidebar-course-btn ${currentCourse === 'b2' ? 'active' : ''}`}
-                onClick={() => handleSwitchCourse('b2')}
-                title="Destination B2 (28 bài)"
+                className="sidebar-course-btn locked"
+                disabled
+                title="Khóa Destination B2 đang tạm khóa — Sắp ra mắt"
               >
+                <Lock size={11} />
                 <span>B2</span>
-                <small>28</small>
               </button>
               <button 
                 type="button"
-                className={`sidebar-course-btn ${currentCourse === 'c1c2' ? 'active' : ''}`}
-                onClick={() => handleSwitchCourse('c1c2')}
-                title="Destination C1 & C2 (26 bài)"
+                className="sidebar-course-btn locked"
+                disabled
+                title="Khóa Destination C1 & C2 đang tạm khóa — Sắp ra mắt"
               >
+                <Lock size={11} />
                 <span>C1-C2</span>
-                <small>26</small>
               </button>
             </div>
             {/* Visual Course Progress Bar */}

@@ -686,7 +686,6 @@ body,
   color: #ffffff !important;
 }
 
-.timeline-visual,
 .stative-switch-visual,
 .concept-detail-box,
 .visual-diagram-box,
@@ -698,6 +697,23 @@ body,
   background: var(--se-surface-2) !important;
   border: 1px solid var(--se-border) !important;
   color: var(--se-text-1) !important;
+}
+
+/* Keep the animated timeline canvas dark in both modes so glowing dots & labels always pop */
+.timeline-visual {
+  background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%) !important;
+  border: 1px solid rgba(99, 102, 241, 0.3) !important;
+  color: #f8fafc !important;
+}
+
+.timeline-visual .axis-point,
+.timeline-visual .timeline-axis span,
+.timeline-visual .timeline-caption {
+  color: #e2e8f0 !important;
+}
+
+.timeline-visual .axis-track {
+  background: rgba(148, 163, 184, 0.35) !important;
 }
 
 .sentence-display {
@@ -1147,4 +1163,115 @@ body,
 [data-theme="dark"] .ex-number-tag {
   background: rgba(99, 102, 241, 0.22) !important;
   color: #c7d2fe !important;
+}
+
+/* Locked Course Buttons (B2 & C1-C2 temporarily locked) */
+.sidebar-course-btn.locked {
+  opacity: 0.55;
+  cursor: not-allowed !important;
+  background: var(--se-surface-2) !important;
+  color: var(--se-text-3) !important;
+  border-style: dashed !important;
+}
+
+.sidebar-course-btn.locked:hover {
+  border-color: var(--se-border) !important;
+  color: var(--se-text-3) !important;
+}
+
+/* Ensure Close & Header Buttons in Modals/Lightboxes are ALWAYS visible in Light & Dark Mode */
+.voice-close-btn,
+.lightbox-close-btn,
+.ai-header-actions .close-btn,
+.ai-header-actions .key-btn {
+  background: var(--se-surface) !important;
+  border: 1px solid var(--se-border-strong) !important;
+  color: var(--se-text-1) !important;
+}
+
+.voice-close-btn:hover,
+.lightbox-close-btn:hover,
+.ai-header-actions .close-btn:hover {
+  background: var(--se-error-bg) !important;
+  border-color: var(--se-error-border) !important;
+  color: var(--se-error-text) !important;
+}
+
+/* Listen Example Button — High contrast in BOTH Light & Dark Mode */
+.btn-listen-example {
+  background: var(--se-accent) !important;
+  color: #ffffff !important;
+  border: 1px solid transparent !important;
+}
+
+.btn-listen-example:hover {
+  background: var(--se-accent-hover) !important;
+}
+
+.btn-listen-example.is-playing {
+  background: #059669 !important;
+  color: #ffffff !important;
+}
+
+/* Ensure Light Mode Widget Header never inherits invisible white text */
+.concept-widget-header,
+.widget-header,
+.concept-widget-header h3,
+.widget-header h3,
+.concept-widget-header span,
+.widget-header span {
+  color: var(--se-text-1);
+}
+
+.concept-widget-header .widget-subtitle,
+.widget-header .widget-subtitle {
+  color: var(--se-text-3) !important;
+}
+
+/* ==========================================================================
+   VISUAL AUDIT FIXES: DARK MODE EM, QT-CLOSE-BTN & COLLAPSED SIDEBAR LAYOUT
+   ========================================================================== */
+
+.markdown-body em,
+.markdown-body i,
+.markdown-body blockquote em {
+  color: var(--se-text-2) !important;
+}
+
+[data-theme="dark"] .markdown-body em,
+[data-theme="dark"] .markdown-body i,
+[data-theme="dark"] .markdown-body blockquote em {
+  color: #cbd5e1 !important;
+}
+
+.qt-close-btn {
+  background: var(--se-surface) !important;
+  border: 1px solid var(--se-border-strong) !important;
+  color: var(--se-text-1) !important;
+}
+
+.qt-close-btn:hover {
+  background: var(--se-error-bg) !important;
+  border-color: var(--se-error-border) !important;
+  color: var(--se-error-text) !important;
+}
+
+/* Fix collapsed sidebar pulling main content off-screen */
+@media (min-width: 1024px) {
+  .sidebar.closed {
+    width: 0 !important;
+    min-width: 0 !important;
+    margin-left: 0 !important;
+    padding: 0 !important;
+    border-right: none !important;
+    overflow: hidden !important;
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+
+/* Polish InteractiveConceptWidget meta tags spacing & border harmony */
+.concept-meta-tags .meta-tag {
+  padding: 8px 14px !important;
+  border-color: var(--se-border) !important;
 }
