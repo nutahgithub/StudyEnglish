@@ -380,18 +380,15 @@ export const InlineTheoryVisuals: React.FC<InlineTheoryVisualsProps> = ({
   if (matched.length === 0) return null;
 
   const handleSpeak = (text: string, idx: number) => {
-    if (speakingIdx === idx) {
-      speechService.stop();
-      setSpeakingIdx(null);
-      return;
-    }
-    setSpeakingIdx(idx);
-    speechService.speak(
+    const started = speechService.speak(
       text,
       () => setSpeakingIdx(idx),
       () => setSpeakingIdx(null),
       () => setSpeakingIdx(null)
     );
+    if (started) {
+      setSpeakingIdx(idx);
+    }
   };
 
   return (

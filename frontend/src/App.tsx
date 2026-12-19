@@ -222,17 +222,14 @@ function App() {
   };
 
   const handleSpeakSentence = (text: string) => {
-    if (speakingPrompt === text) {
-      speechService.stop();
-      setSpeakingPrompt(null);
-    } else {
+    const started = speechService.speak(
+      text,
+      () => setSpeakingPrompt(text),
+      () => setSpeakingPrompt(null),
+      () => setSpeakingPrompt(null)
+    );
+    if (started) {
       setSpeakingPrompt(text);
-      speechService.speak(
-        text,
-        () => setSpeakingPrompt(text),
-        () => setSpeakingPrompt(null),
-        () => setSpeakingPrompt(null)
-      );
     }
   };
 

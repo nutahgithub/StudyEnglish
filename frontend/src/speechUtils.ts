@@ -52,6 +52,9 @@ export const STUDIO_VOICE_CONFIGS: Record<Exclude<VoicePreset, 'custom'>, Studio
 class SpeechService {
   private currentUtterance: SpeechSynthesisUtterance | null = null;
   private currentAudio: HTMLAudioElement | null = null;
+  private speakSeq: number = 0;
+  private pendingTimer: ReturnType<typeof setTimeout> | null = null;
+  private activeOnCancel: (() => void) | null = null;
   private preset: VoicePreset = 'uk-female';
   private selectedVoiceURI: string = '';
   private rate: number = 0.95;
@@ -287,6 +290,8 @@ class SpeechService {
   }
 
   // Primary High-Performance Speech Method (Studio Neural AI -> Browser Fallback)
+  // Guarantees single-stream playback: any previous playback or pending async request
+  // is immediately invalidated so rapid/repeated clicks only play the latest click.
   public speak(
     text: string,
     onStart?: () => void,
@@ -306,70 +311,133 @@ class SpeechService {
       return false;
     }
 
+    const mySeq = ++this.speakSeq;
+    this.activeOnCancel = onEnd || null;
+
     // 1. If user explicitly chose a custom local browser voice, use SpeechSynthesis directly
     if (this.preset === 'custom') {
-      return this.speakViaBrowser(clean, onStart, onEnd, onError);
+      return this.speakViaBrowser(clean, mySeq, onStart, onEnd, onError);
     }
 
-    // 2. Check Static Pre-rendered Audio Manifest (works anywhere: Vercel, Netlify, GitHub Pages, mobile)
+    // 2. Check Static Pre-rendered Audio Manifest (works anywhere: Cloudflare Pages, mobile, offline)
     const normKey = clean.toLowerCase().replace(/\s+/g, ' ');
     const staticUrl = this.audioManifest[normKey]?.[this.preset];
 
-    // If static file is mapped, play directly; otherwise use dynamic /api/tts endpoint
     const voiceMeta = STUDIO_VOICE_CONFIGS[this.preset] || STUDIO_VOICE_CONFIGS['uk-female'];
     const neuralVoiceId = voiceMeta.neuralVoice;
     const baseUrl = typeof import.meta !== 'undefined' && import.meta.env?.BASE_URL ? import.meta.env.BASE_URL : '/';
     const cleanBase = baseUrl.endsWith('/') ? baseUrl : baseUrl + '/';
-    const resolvedStaticUrl = staticUrl ? (staticUrl.startsWith('/') ? cleanBase + staticUrl.slice(1) : cleanBase + staticUrl) : null;
-    const ttsUrl = resolvedStaticUrl || `/api/tts?voice=${encodeURIComponent(neuralVoiceId)}&rate=${encodeURIComponent(this.rate.toString())}&text=${encodeURIComponent(clean)}`;
+    const resolvedStaticUrl = staticUrl
+      ? (staticUrl.startsWith('/') ? cleanBase + staticUrl.slice(1) : cleanBase + staticUrl)
+      : null;
+
+    const isLocalDevHost =
+      typeof window !== 'undefined' &&
+      (window.location.hostname === 'localhost' ||
+        window.location.hostname === '127.0.0.1' ||
+        window.location.hostname.startsWith('192.168.') ||
+        window.location.hostname.startsWith('10.'));
+
+    // On static cloud hosts (e.g. Cloudflare Pages), /api/tts does not exist —
+    // fall back to browser voice directly when sentence is not pre-rendered in manifest.
+    if (!resolvedStaticUrl && !isLocalDevHost) {
+      return this.speakViaBrowser(clean, mySeq, onStart, onEnd, onError);
+    }
+
+    const ttsUrl =
+      resolvedStaticUrl ||
+      `/api/tts?voice=${encodeURIComponent(neuralVoiceId)}&rate=${encodeURIComponent(this.rate.toString())}&text=${encodeURIComponent(clean)}`;
 
     try {
       const audio = new Audio(ttsUrl);
+      audio.playbackRate = resolvedStaticUrl ? this.rate : 1.0;
       this.currentAudio = audio;
 
       let started = false;
+      let fallbackTriggered = false;
+
+      const triggerFallback = (reason: string, err?: any) => {
+        if (mySeq !== this.speakSeq || fallbackTriggered) return;
+        fallbackTriggered = true;
+        console.warn(`[Studio Neural TTS] ${reason}`, err || '');
+        if (this.currentAudio === audio) {
+          this.currentAudio = null;
+        }
+        this.speakViaBrowser(clean, mySeq, onStart, onEnd, onError);
+      };
 
       audio.onplay = () => {
+        if (mySeq !== this.speakSeq) {
+          this.disposeAudio(audio);
+          return;
+        }
         started = true;
         if (onStart) onStart();
       };
 
       audio.onended = () => {
-        this.currentAudio = null;
+        if (mySeq !== this.speakSeq) return;
+        if (this.currentAudio === audio) {
+          this.currentAudio = null;
+        }
+        if (this.activeOnCancel === (onEnd || null)) {
+          this.activeOnCancel = null;
+        }
         if (onEnd) onEnd();
       };
 
       audio.onerror = () => {
-        console.warn(`[Studio Neural TTS] Endpoint /api/tts unavailable or failed for "${clean}". Falling back to Browser Voice.`);
-        this.currentAudio = null;
-        // Fallback to browser synthesis
-        this.speakViaBrowser(clean, onStart, onEnd, onError);
+        triggerFallback(`Endpoint unavailable or failed for "${clean}". Falling back to Browser Voice.`);
       };
 
       const playPromise = audio.play();
       if (playPromise !== undefined) {
-        playPromise.catch((err) => {
-          if (!started) {
-            console.warn('[Studio Neural TTS] Audio play error, falling back to Browser Voice:', err);
-            this.currentAudio = null;
-            this.speakViaBrowser(clean, onStart, onEnd, onError);
-          }
-        });
+        playPromise
+          .then(() => {
+            // Guard against async play() resolving after a newer click called stop()
+            if (mySeq !== this.speakSeq) {
+              this.disposeAudio(audio);
+            }
+          })
+          .catch((err) => {
+            if (mySeq !== this.speakSeq) return;
+            if (!started) {
+              triggerFallback('Audio play error, falling back to Browser Voice:', err);
+            }
+          });
       }
 
       return true;
     } catch {
-      return this.speakViaBrowser(clean, onStart, onEnd, onError);
+      if (mySeq !== this.speakSeq) return false;
+      return this.speakViaBrowser(clean, mySeq, onStart, onEnd, onError);
     }
   }
 
-  // Fallback to browser SpeechSynthesis
+  private disposeAudio(audio: HTMLAudioElement | null): void {
+    if (!audio) return;
+    try {
+      audio.onplay = null;
+      audio.onended = null;
+      audio.onerror = null;
+      audio.pause();
+      audio.removeAttribute('src');
+      audio.load();
+    } catch {
+      // Ignore media disposal errors
+    }
+  }
+
+  // Fallback to browser SpeechSynthesis (debounced & sequence-guarded to prevent Chrome queue overlap)
   private speakViaBrowser(
     clean: string,
+    mySeq: number,
     onStart?: () => void,
     onEnd?: () => void,
     onError?: (err: any) => void
   ): boolean {
+    if (mySeq !== this.speakSeq) return false;
+
     if (!this.isBrowserAvailable) {
       if (onError) onError('Speech synthesis not available in this browser');
       return false;
@@ -377,55 +445,113 @@ class SpeechService {
 
     try {
       window.speechSynthesis.cancel();
-      if (window.speechSynthesis.paused) {
-        window.speechSynthesis.resume();
+
+      if (this.pendingTimer !== null) {
+        clearTimeout(this.pendingTimer);
+        this.pendingTimer = null;
       }
 
-      const utterance = new SpeechSynthesisUtterance(clean);
-      const voice = this.getCurrentVoice();
+      // Small settle delay avoids Chrome's cancel()+speak() race condition and drops rapid intermediate clicks
+      this.pendingTimer = setTimeout(() => {
+        this.pendingTimer = null;
+        if (mySeq !== this.speakSeq) return;
 
-      if (voice) {
-        utterance.voice = voice;
-        utterance.lang = voice.lang;
-      } else {
-        utterance.lang = this.preset.startsWith('uk') ? 'en-GB' : 'en-US';
-      }
+        try {
+          window.speechSynthesis.cancel();
+          if (window.speechSynthesis.paused) {
+            window.speechSynthesis.resume();
+          }
 
-      utterance.rate = this.rate;
-      utterance.pitch = 1.0;
+          const utterance = new SpeechSynthesisUtterance(clean);
+          const voice = this.getCurrentVoice();
 
-      utterance.onstart = () => {
-        if (onStart) onStart();
-      };
+          if (voice) {
+            utterance.voice = voice;
+            utterance.lang = voice.lang;
+          } else {
+            utterance.lang = this.preset.startsWith('uk') ? 'en-GB' : 'en-US';
+          }
 
-      utterance.onend = () => {
-        this.currentUtterance = null;
-        if (onEnd) onEnd();
-      };
+          utterance.rate = this.rate;
+          utterance.pitch = 1.0;
 
-      utterance.onerror = (e) => {
-        this.currentUtterance = null;
-        if (onError) onError(e);
-      };
+          utterance.onstart = () => {
+            if (mySeq !== this.speakSeq) return;
+            if (onStart) onStart();
+          };
 
-      this.currentUtterance = utterance;
-      window.speechSynthesis.speak(utterance);
+          utterance.onend = () => {
+            if (mySeq !== this.speakSeq) return;
+            this.currentUtterance = null;
+            if (this.activeOnCancel === (onEnd || null)) {
+              this.activeOnCancel = null;
+            }
+            if (onEnd) onEnd();
+          };
+
+          utterance.onerror = (e) => {
+            if (mySeq !== this.speakSeq) return;
+            this.currentUtterance = null;
+            if (this.activeOnCancel === (onEnd || null)) {
+              this.activeOnCancel = null;
+            }
+            // Ignore benign 'canceled'/'interrupted' events caused by rapid clicks
+            if (e && (e.error === 'canceled' || e.error === 'interrupted')) {
+              if (onEnd) onEnd();
+              return;
+            }
+            if (onError) onError(e);
+          };
+
+          this.currentUtterance = utterance;
+          window.speechSynthesis.speak(utterance);
+        } catch (e) {
+          if (mySeq === this.speakSeq && onError) onError(e);
+        }
+      }, 45);
+
       return true;
     } catch (e) {
-      if (onError) onError(e);
+      if (mySeq === this.speakSeq && onError) onError(e);
       return false;
     }
   }
 
   public stop(): void {
-    if (this.currentAudio) {
-      this.currentAudio.pause();
-      this.currentAudio.src = '';
-      this.currentAudio = null;
+    // Invalidate all in-flight audio, promises, and timers immediately
+    this.speakSeq++;
+
+    if (this.pendingTimer !== null) {
+      clearTimeout(this.pendingTimer);
+      this.pendingTimer = null;
     }
+
+    if (this.currentAudio) {
+      const audio = this.currentAudio;
+      this.currentAudio = null;
+      this.disposeAudio(audio);
+    }
+
+    if (this.currentUtterance) {
+      this.currentUtterance.onstart = null;
+      this.currentUtterance.onend = null;
+      this.currentUtterance.onerror = null;
+      this.currentUtterance = null;
+    }
+
     if (this.isBrowserAvailable) {
       window.speechSynthesis.cancel();
-      this.currentUtterance = null;
+    }
+
+    // Reset previous caller's UI state if another button took over
+    if (this.activeOnCancel) {
+      const prevCancel = this.activeOnCancel;
+      this.activeOnCancel = null;
+      try {
+        prevCancel();
+      } catch {
+        // Ignore stale callback errors
+      }
     }
   }
 

@@ -51,19 +51,15 @@ export const InteractiveConceptWidget: React.FC<UnitConceptProps> = ({
     const clean = text.trim();
     if (!clean) return;
 
-    if (playingText === clean) {
-      speechService.stop();
-      setPlayingText(null);
-      return;
-    }
-
-    setPlayingText(clean);
-    speechService.speak(
+    const started = speechService.speak(
       clean,
       () => setPlayingText(clean),
       () => setPlayingText(null),
       () => setPlayingText(null)
     );
+    if (started) {
+      setPlayingText(clean);
+    }
   };
 
   if (!currentMode) {

@@ -67,13 +67,15 @@ export const VoiceSettingsModal: React.FC<VoiceSettingsModalProps> = ({
       ? "Welcome to Destination! In British English, we say 'at the weekend' and 'take a decision' with clear Cambridge pronunciation."
       : "Welcome to Destination! In American English, we say 'on the weekend' and 'make a decision' with natural American rhythm.";
 
-    setIsPlayingTest(true);
-    speechService.speak(
+    const started = speechService.speak(
       testPhrase,
       () => setIsPlayingTest(true),
       () => setIsPlayingTest(false),
       () => setIsPlayingTest(false)
     );
+    if (started) {
+      setIsPlayingTest(true);
+    }
   };
 
   const activeLabel = speechService.getVoiceLabel();
