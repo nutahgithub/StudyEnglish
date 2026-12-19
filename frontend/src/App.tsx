@@ -11,7 +11,7 @@ import {
   Sparkles, 
   RotateCcw, 
   BookMarked, 
-  BrainCircuit, 
+  ChevronLeft,
   ChevronRight,
   Menu,
   X,
@@ -397,72 +397,39 @@ function App() {
     return ex ? [ex] : selectedUnit.exercises;
   }, [selectedUnit, selectedExerciseFilter]);
 
+  const currentUnitIndex = useMemo(() => {
+    if (!selectedUnit) return -1;
+    return units.findIndex(u => u.id === selectedUnit.id);
+  }, [units, selectedUnit]);
+
+  const prevUnit = currentUnitIndex > 0 ? units[currentUnitIndex - 1] : null;
+  const nextUnit = currentUnitIndex >= 0 && currentUnitIndex < units.length - 1 ? units[currentUnitIndex + 1] : null;
+  const progressPercent = units.length > 0 ? Math.round((completedCount / units.length) * 100) : 0;
+
   return (
     <div className="app-container">
-      {/* Top Navbar */}
-      <header className="navbar">
+      {/* Top Navbar — Ultra-Clean, Single-Line, Zero Duplicate Controls */}
+      <header className="navbar navbar-clean">
         <div className="navbar-left">
           <button 
             className="sidebar-toggle-btn" 
             onClick={() => setIsSidebarOpen(!isSidebarOpen)}
-            title={isSidebarOpen ? "Thu gọn thanh bên" : "Mở thanh bên"}
+            title={isSidebarOpen ? "Thu gọn danh mục để tập trung đọc" : "Mở danh mục bài học"}
           >
             <Menu size={20} />
           </button>
 
           <div className="brand" onClick={() => scrollToTop()} style={{ cursor: 'pointer' }}>
             <div className="brand-logo-badge">
-              <BookMarked size={22} color="#ffffff" />
+              <BookMarked size={19} color="#ffffff" />
             </div>
             <div className="brand-text">
               <div className="brand-title">
                 {COURSE_DATA[currentCourse].name} <span className="brand-badge">{COURSE_DATA[currentCourse].code}</span>
               </div>
-              <div className="brand-sub">{COURSE_DATA[currentCourse].sub}</div>
             </div>
           </div>
-
-          <div className="course-switch-container">
-            <button 
-              type="button"
-              className={`course-switch-btn ${currentCourse === 'b1' ? 'active' : ''}`}
-              onClick={() => handleSwitchCourse('b1')}
-              title="Khóa 1: Destination B1 (42 bài học)"
-            >
-              <span className="course-code-badge b1">B1</span>
-              <span>Destination B1</span>
-            </button>
-            <button 
-              type="button"
-              className={`course-switch-btn ${currentCourse === 'b2' ? 'active' : ''}`}
-              onClick={() => handleSwitchCourse('b2')}
-              title="Khóa 2: Destination B2 (28 bài học)"
-            >
-              <span className="course-code-badge b2">B2</span>
-              <span>Destination B2</span>
-            </button>
-            <button 
-              type="button"
-              className={`course-switch-btn ${currentCourse === 'c1c2' ? 'active' : ''}`}
-              onClick={() => handleSwitchCourse('c1c2')}
-              title="Khóa 3: Destination C1 & C2 (26 bài học)"
-            >
-              <span className="course-code-badge c1c2">C1-C2</span>
-              <span>Destination C1 & C2</span>
-            </button>
-          </div>
         </div>
-
-        {selectedUnit && (
-          <div className="navbar-center-pill">
-            <span className={`pill-type pill-${selectedUnit.type}`}>
-              {selectedUnit.type === 'grammar' ? 'Ngữ pháp' : 'Từ vựng'}
-            </span>
-            <span className="pill-unit-name">
-              Unit {selectedUnit.id}: {selectedUnit.title}
-            </span>
-          </div>
-        )}
 
         <div className="navbar-right">
           {/* Voice Settings Pill */}
@@ -472,24 +439,18 @@ function App() {
             onClick={() => setIsVoiceModalOpen(true)}
             title="Đổi giọng đọc Studio Anh - Anh / Anh - Mỹ và tốc độ phát âm"
           >
-            <Volume2 size={16} className="voice-icon" />
+            <Volume2 size={15} className="voice-icon" />
             <span>{getVoiceLabel()}</span>
           </button>
 
-          <div className="stat-pill xp-pill" title="Tổng điểm kinh nghiệm đạt được">
-            <Star size={16} className="star-icon" />
+          {/* Compact Combined Progress + XP Pill */}
+          <div className="stat-pill unified-progress-pill" title={`Hoàn thành ${completedCount}/${units.length} bài • ${totalXp.toLocaleString()} XP`}>
+            <Trophy size={15} className="trophy-icon" />
+            <span>{completedCount}/{units.length}</span>
+            <span className="pill-divider">•</span>
+            <Star size={14} className="star-icon" />
             <span>{totalXp.toLocaleString()} XP</span>
           </div>
-
-          <div className="stat-pill progress-pill" title="Số bài học đã hoàn thành">
-            <Trophy size={16} className="trophy-icon" />
-            <span>{completedCount}/{units.length} Đạt</span>
-          </div>
-
-          <button className="btn-ai-header" onClick={openGeneralAi}>
-            <Sparkles size={16} />
-            <span>Gia sư AI</span>
-          </button>
         </div>
       </header>
 
@@ -501,14 +462,14 @@ function App() {
           onClick={() => setIsSidebarOpen(false)}
         />
 
-        {/* Sidebar */}
+        {/* Sidebar — Single Source of Truth for Course & Unit Navigation */}
         <aside className={`sidebar ${isSidebarOpen ? 'open' : 'closed'}`}>
           <div className="sidebar-course-selector">
             <div className="sidebar-course-top-row">
-              <span className="sidebar-course-label">
-                <span>Khóa học</span>
-                <span>{COURSE_DATA[currentCourse].data.length} bài học</span>
-              </span>
+              <div className="sidebar-course-meta-row">
+                <span className="sidebar-course-heading">CHỌN KHÓA HỌC</span>
+                <span className="sidebar-course-count">{completedCount}/{COURSE_DATA[currentCourse].data.length} bài ({progressPercent}%)</span>
+              </div>
               <button 
                 type="button" 
                 className="mobile-sidebar-close-btn"
@@ -523,26 +484,33 @@ function App() {
                 type="button"
                 className={`sidebar-course-btn ${currentCourse === 'b1' ? 'active' : ''}`}
                 onClick={() => handleSwitchCourse('b1')}
+                title="Destination B1 (42 bài)"
               >
-                <span className="sidebar-badge">B1</span>
-                <span>B1 (42)</span>
+                <span>B1</span>
+                <small>42</small>
               </button>
               <button 
                 type="button"
                 className={`sidebar-course-btn ${currentCourse === 'b2' ? 'active' : ''}`}
                 onClick={() => handleSwitchCourse('b2')}
+                title="Destination B2 (28 bài)"
               >
-                <span className="sidebar-badge">B2</span>
-                <span>B2 (28)</span>
+                <span>B2</span>
+                <small>28</small>
               </button>
               <button 
                 type="button"
                 className={`sidebar-course-btn ${currentCourse === 'c1c2' ? 'active' : ''}`}
                 onClick={() => handleSwitchCourse('c1c2')}
+                title="Destination C1 & C2 (26 bài)"
               >
-                <span className="sidebar-badge">C1-C2</span>
-                <span>C1-C2 (26)</span>
+                <span>C1-C2</span>
+                <small>26</small>
               </button>
+            </div>
+            {/* Visual Course Progress Bar */}
+            <div className="sidebar-progress-track" title={`Tiến độ khóa học: ${progressPercent}%`}>
+              <div className="sidebar-progress-fill" style={{ width: `${progressPercent}%` }} />
             </div>
           </div>
 
@@ -643,76 +611,84 @@ function App() {
             </div>
           ) : (
             <div className="unit-layout-wrapper">
-              {/* Unit Hero Banner */}
-              <div className="unit-banner-card">
-                <div className="unit-banner-meta">
+              {/* Compact Focus-First Unit Header (Zero Filler Text, Maximum Reading Space) */}
+              <div className="unit-focus-header">
+                <div className="unit-focus-top-row">
                   <div className="unit-banner-tags">
-                    <span className={`badge-banner badge-banner-${selectedUnit.type}`}>
-                      {selectedUnit.type === 'grammar' ? 'BÀI HỌC NGỮ PHÁP' : 'BÀI HỌC TỪ VỰNG'}
+                    <span className={`focus-type-pill type-${selectedUnit.type}`}>
+                      {selectedUnit.type === 'grammar' ? 'Ngữ pháp' : 'Từ vựng'}
                     </span>
-                    <span className="badge-banner badge-unit-num">
-                      Unit {selectedUnit.id} of {units.length}
+                    <span className="focus-unit-counter">
+                      Unit {selectedUnit.id} / {units.length}
                     </span>
                     {completedUnits[selectedUnit.id] && (
-                      <span className="badge-banner badge-completed">
+                      <span className="focus-done-pill">
                         <CheckCircle2 size={13} /> Đã hoàn thành
                       </span>
                     )}
                   </div>
-                  <h1 className="unit-main-title">{selectedUnit.title}</h1>
-                  <p className="unit-description">
-                    Giáo trình chuẩn {COURSE_DATA[currentCourse].name}: Nắm vững cấu trúc, lý thuyết trọng tâm và làm bài tập áp dụng thực tế với hệ thống chấm điểm tự động.
-                  </p>
+
+                  {/* Quick Prev / Next Unit Navigation for Smooth Study Flow */}
+                  <div className="unit-quick-nav">
+                    <button
+                      type="button"
+                      className="btn-unit-step"
+                      disabled={!prevUnit}
+                      onClick={() => prevUnit && handleSelectUnit(prevUnit)}
+                      title={prevUnit ? `Unit ${prevUnit.id}: ${prevUnit.title}` : 'Đang ở bài đầu tiên'}
+                    >
+                      <ChevronLeft size={15} />
+                      <span>Bài trước</span>
+                    </button>
+                    <button
+                      type="button"
+                      className="btn-unit-step"
+                      disabled={!nextUnit}
+                      onClick={() => nextUnit && handleSelectUnit(nextUnit)}
+                      title={nextUnit ? `Unit ${nextUnit.id}: ${nextUnit.title}` : 'Đang ở bài cuối cùng'}
+                    >
+                      <span>Bài sau</span>
+                      <ChevronRight size={15} />
+                    </button>
+                  </div>
                 </div>
 
-                {/* View Tabs */}
-                <div className="tab-control-bar">
-                  <button 
-                    className={`tab-btn ${activeTab === 'theory' ? 'active' : ''}`}
-                    onClick={() => handleTabChange('theory')}
-                  >
-                    <BookOpen size={16} /> Lý thuyết trọng tâm ({selectedUnit.theories?.length || 0})
-                  </button>
-                  <button 
-                    className={`tab-btn ${activeTab === 'exercises' ? 'active' : ''}`}
-                    onClick={() => handleTabChange('exercises')}
-                  >
-                    <GraduationCap size={16} /> Bài tập thực hành ({selectedUnit.exercises?.length || 0})
-                  </button>
+                <h1 className="unit-focus-title">{selectedUnit.title}</h1>
+
+                {/* Clean View Tabs + Optional Book Page Button on the same compact row */}
+                <div className="unit-focus-controls">
+                  <div className="focus-tab-group">
+                    <button 
+                      className={`focus-tab-btn ${activeTab === 'theory' ? 'active' : ''}`}
+                      onClick={() => handleTabChange('theory')}
+                    >
+                      <BookOpen size={15} /> Lý thuyết ({selectedUnit.theories?.length || 0})
+                    </button>
+                    <button 
+                      className={`focus-tab-btn ${activeTab === 'exercises' ? 'active' : ''}`}
+                      onClick={() => handleTabChange('exercises')}
+                    >
+                      <GraduationCap size={15} /> Bài tập ({selectedUnit.exercises?.length || 0})
+                    </button>
+                  </div>
+
+                  {activeTab === 'theory' && selectedUnit.theoryImage && (
+                    <button
+                      type="button"
+                      className={`btn-book-scan-subtle ${showTheoryImage ? 'active' : ''}`}
+                      onClick={() => setShowTheoryImage(!showTheoryImage)}
+                      title="Xem ảnh chụp trang lý thuyết gốc từ sách Destination"
+                    >
+                      <ImageIcon size={14} />
+                      <span>{showTheoryImage ? 'Ẩn trang sách gốc' : 'Xem trang sách gốc'}</span>
+                    </button>
+                  )}
                 </div>
               </div>
 
-              {/* Theory Section */}
+              {/* Theory Section — Straight into Study Content, No Redundant Sub-Headers */}
               {activeTab === 'theory' && (
-                <section id="theory-section" className="section-card theory-section">
-                  <div className="section-card-header">
-                    <div className="section-header-title">
-                      <BookOpen size={22} className="header-icon icon-blue" />
-                      <div>
-                        <h2>Lý Thuyết Trực Quan & Quy Tắc Trọng Tâm</h2>
-                        <span className="section-subtitle">
-                          Nắm nhanh bản chất qua ẩn dụ + tranh minh họa 2D đi kèm từng mục ngữ pháp, sau đó luyện bài tập
-                        </span>
-                      </div>
-                    </div>
-                    <div className="theory-header-actions">
-                      {selectedUnit.theoryImage && (
-                        <button
-                          type="button"
-                          className={`btn-toggle-visual ${showTheoryImage ? 'active' : ''}`}
-                          onClick={() => setShowTheoryImage(!showTheoryImage)}
-                          title="Xem ảnh chụp trang lý thuyết gốc từ sách Destination"
-                        >
-                          <ImageIcon size={15} />
-                          <span>{showTheoryImage ? 'Ẩn trang sách gốc' : 'Trang sách gốc'}</span>
-                        </button>
-                      )}
-                      <button className="btn-ai-chip" onClick={openGeneralAi}>
-                        <BrainCircuit size={15} /> Hỏi AI bài này
-                      </button>
-                    </div>
-                  </div>
-
+                <section id="theory-section" className="section-card theory-section theory-focus-section">
                   {/* Optional Original Textbook Diagram (collapsed by default) */}
                   {showTheoryImage && selectedUnit.theoryImage && (
                     <div className="theory-image-container">
