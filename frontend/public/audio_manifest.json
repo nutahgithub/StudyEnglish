@@ -1,0 +1,656 @@
+{
+  "welcome to destination! in british english, we say 'at the weekend' and 'take a decision' with clear cambridge pronunciation.": {
+    "uk-female": "/audio_cache/b7fafe10c8f981c094a52a73445ef149.mp3",
+    "uk-male": "/audio_cache/43b6d1f3e2aa7375c63ac4746d0fc316.mp3",
+    "us-female": "/audio_cache/436d310c227dea4c08d5789360458a94.mp3",
+    "us-male": "/audio_cache/48e670d5ff7aa8473c105451fae3072a.mp3"
+  },
+  "welcome to destination! in american english, we say 'on the weekend' and 'make a decision' with natural american rhythm.": {
+    "uk-female": "/audio_cache/1dd7c2b5175a66c4c21f22f9c1240940.mp3",
+    "uk-male": "/audio_cache/f7b1f2e1dca63133d75e46d2b32cf74d.mp3",
+    "us-female": "/audio_cache/01dfd7486ef21e3e157372a39a5b5887.mp3",
+    "us-male": "/audio_cache/9ada2053312e4939eb0cdf8a453596fa.mp3"
+  },
+  "helen gets up at half past seven every day.": {
+    "uk-female": "/audio_cache/2ae05e4bf1934cdfae4c46fd3c2254fc.mp3",
+    "uk-male": "/audio_cache/a723a00eabe9acd5f8454a9c582d5b03.mp3",
+    "us-female": "/audio_cache/02d6e80dc54fe3d7de8b11fb75158af2.mp3",
+    "us-male": "/audio_cache/a03d9bdd9d981c65f5ac3cac75c3f7dd.mp3"
+  },
+  "gordon is writing an important letter at the moment.": {
+    "uk-female": "/audio_cache/e9c8c6cc6d9401501740217112b3eccf.mp3",
+    "uk-male": "/audio_cache/fc18aacd048f70a59e4d7450d0a3d152.mp3",
+    "us-female": "/audio_cache/a973597206ef8b0e0455408662d25c84.mp3",
+    "us-male": "/audio_cache/7de1cbeec95c9da497553c2b0f57ee85.mp3"
+  },
+  "i think this book is wonderful.": {
+    "uk-female": "/audio_cache/25082cb3e4417a9dbf48cdc1c96562fb.mp3",
+    "uk-male": "/audio_cache/c0f59f3319c7ffc8596e46511a1e58d7.mp3",
+    "us-female": "/audio_cache/e3f7cde0d6e036af02616fc84e3a79f0.mp3",
+    "us-male": "/audio_cache/7c027d1c585632fa1f449a1a48a86f29.mp3"
+  },
+  "i sent the letter yesterday before the post office closed.": {
+    "uk-female": "/audio_cache/38088c4911a52bb85a690a98616f0543.mp3",
+    "uk-male": "/audio_cache/38e1ba5c75a6c04a1573dedc60efb7c8.mp3",
+    "us-female": "/audio_cache/15382a9a1ce6d4662bce11b2b0c2811f.mp3",
+    "us-male": "/audio_cache/fcccf26e040f6f68790ee353939c4ae4.mp3"
+  },
+  "ted was playing his guitar at half past seven yesterday evening.": {
+    "uk-female": "/audio_cache/e0981b186dbfe551708499fa3470dc5b.mp3",
+    "uk-male": "/audio_cache/e035a3b81703387cb1f8ae4b4de88c4e.mp3",
+    "us-female": "/audio_cache/6f82b1e745b0334c3d0516ef2d56f1fe.mp3",
+    "us-male": "/audio_cache/23449bbc9ae149d44b782257f26410e6.mp3"
+  },
+  "i was having a warm shower when the doorbell suddenly rang.": {
+    "uk-female": "/audio_cache/5951e976152f5678ae7646e9dcf5e0f4.mp3",
+    "uk-male": "/audio_cache/c4fe2d6dff62f9717fb99d0063fb341c.mp3",
+    "us-female": "/audio_cache/c9e35a78c8074eb8e73615bdcd97f7a5.mp3",
+    "us-male": "/audio_cache/9d6e33f15af664b0c8c3304ee167202b.mp3"
+  },
+  "people used to travel by horse before cars were invented.": {
+    "uk-female": "/audio_cache/ea77d999c877dd53a500662dac9cf8d6.mp3",
+    "uk-male": "/audio_cache/90dfe3a568799605729a9b53db778b5b.mp3",
+    "us-female": "/audio_cache/ffe813c71df9008470bda17c9b11d6d2.mp3",
+    "us-male": "/audio_cache/c89a92436f8a5bbc917bb744ca234cef.mp3"
+  },
+  "i have already visited london twice in my life.": {
+    "uk-female": "/audio_cache/7f1c93a455cb9cbe14f39be146a44e78.mp3",
+    "uk-male": "/audio_cache/eefe9e19fc9f97abee74f465f214f8fb.mp3",
+    "us-female": "/audio_cache/d3153c902516b3be4102e605c012ff66.mp3",
+    "us-male": "/audio_cache/7505a50b047cb4b750c69ae244ab7697.mp3"
+  },
+  "it has been raining continuously for three hours.": {
+    "uk-female": "/audio_cache/8b0beaa5ba625f2f85fb3b4ed0b5d13a.mp3",
+    "uk-male": "/audio_cache/26d997760222595ab58c4fed52b892f2.mp3",
+    "us-female": "/audio_cache/907f7ba557254f0299621e2853c2ab93.mp3",
+    "us-male": "/audio_cache/81601710002464a4f32a7e659016a9ff.mp3"
+  },
+  "the train had already left before we arrived at the station.": {
+    "uk-female": "/audio_cache/94dafdee1cf051470781a9e603199068.mp3",
+    "uk-male": "/audio_cache/b18ea4bc990e4865d9682d374ea17a1c.mp3",
+    "us-female": "/audio_cache/f0dbb26f6273ea478dc5e9079b8fea11.mp3",
+    "us-male": "/audio_cache/1c68578959f3dbf3bf01e4bc4546244f.mp3"
+  },
+  "the phone is ringing. i will answer it for you.": {
+    "uk-female": "/audio_cache/c680b825fe6f90f5446d9652b679ca29.mp3",
+    "uk-male": "/audio_cache/24010896cd01f68e0548bf3cf82573a4.mp3",
+    "us-female": "/audio_cache/9edbdf4b5e4a0db0df69d9aa3d1ef3cf.mp3",
+    "us-male": "/audio_cache/dd640b7d5eac6a889e0181f23024d1e2.mp3"
+  },
+  "look at those dark clouds; it is going to rain soon.": {
+    "uk-female": "/audio_cache/6e44a4c674e4cd70fc491c6269d62f07.mp3",
+    "uk-male": "/audio_cache/54c7b8dd08a7bc84e2a3b498e56524ad.mp3",
+    "us-female": "/audio_cache/3b9d5c10e555bf908cea932ac6aaf669.mp3",
+    "us-male": "/audio_cache/6883e9019e1d1cc482a80eb9c65b8785.mp3"
+  },
+  "we met at seven o": {
+    "uk-female": "/audio_cache/92be4f936b5698af76325b55fe6b354f.mp3",
+    "uk-male": "/audio_cache/41411024117de57028747dd2c1532c3c.mp3",
+    "us-female": "/audio_cache/6a8c6a5e7cfaac6d0666f7f654f5c10c.mp3",
+    "us-male": "/audio_cache/7a7955044d85e1f48a0d9d0e07ff0d34.mp3"
+  },
+  "the famous bridge was built by skilled workers in 1995.": {
+    "uk-female": "/audio_cache/1b0e28eb1012b996484ecea872d41a27.mp3",
+    "uk-male": "/audio_cache/13fd04f3bb49e0004c5188af55347150.mp3",
+    "us-female": "/audio_cache/5e5c30df2b76ea60d11d7a8c4f0b6bf9.mp3",
+    "us-male": "/audio_cache/38639195442454f6084373a4a9400912.mp3"
+  },
+  "she gave me some useful advice and many interesting books.": {
+    "uk-female": "/audio_cache/c225a1fc18276aaff1bbb16623d01073.mp3",
+    "uk-male": "/audio_cache/dc5cdb14d703b067a1c26f5dba3f3873.mp3",
+    "us-female": "/audio_cache/584e3986bf06ab5d8dad80a376e10feb.mp3",
+    "us-male": "/audio_cache/3861a12dcac8356b600b234232f6d852.mp3"
+  },
+  "i saw a dog in the park. the dog was playing with a ball.": {
+    "uk-female": "/audio_cache/5f31ed942db65f47026ec850f0596b51.mp3",
+    "uk-male": "/audio_cache/9247160b6c1553e82fb82cbf367785b3.mp3",
+    "us-female": "/audio_cache/7e69080f1be0bbf96261bb90ae4c530f.mp3",
+    "us-male": "/audio_cache/f2c439ce77d8f3d760da2d7822950447.mp3"
+  },
+  "this is my jacket, and that one on the chair is yours.": {
+    "uk-female": "/audio_cache/41b9c3e392ac906b29f7c187df6e3657.mp3",
+    "uk-male": "/audio_cache/d52a4b532322ae4f6acb97b403f202ef.mp3",
+    "us-female": "/audio_cache/3aa3e7389d078c2488936535ca3e86e2.mp3",
+    "us-male": "/audio_cache/6cda60f12d508566dd802483313507d0.mp3"
+  },
+  "the teacher who helped me yesterday is very kind.": {
+    "uk-female": "/audio_cache/9f31089a006d7633f193c7ba33633201.mp3",
+    "uk-male": "/audio_cache/8f9db0645ff3c7edfef534c10a1e4c1a.mp3",
+    "us-female": "/audio_cache/1d38ae01d32a19063958e5c22040d923.mp3",
+    "us-male": "/audio_cache/c49f855bff84e37b35d9f3fffb43e113.mp3"
+  },
+  "you should take an umbrella because it might rain later.": {
+    "uk-female": "/audio_cache/84efee1eff85e8d2faeb296391aaeb44.mp3",
+    "uk-male": "/audio_cache/2efc915a973fa5518b52925d222b6d2c.mp3",
+    "us-female": "/audio_cache/add229460a0d9f247d876b05d03e578d.mp3",
+    "us-male": "/audio_cache/7a079b0b8a78db17c1700019268f142b.mp3"
+  },
+  "you must wear a helmet when riding a motorbike.": {
+    "uk-female": "/audio_cache/b7c827c5f1692402dc3d5f56c402a04a.mp3",
+    "uk-male": "/audio_cache/6293bef95eb84857e6b896b4bdcebfdb.mp3",
+    "us-female": "/audio_cache/23864a77352adfebc0a467e14181cfe8.mp3",
+    "us-male": "/audio_cache/0418d3158325310d61188785bb20d2d0.mp3"
+  },
+  "she must have arrived home because her car is outside.": {
+    "uk-female": "/audio_cache/27cd436ae79a3416ebaae503b1ebdbc3.mp3",
+    "uk-male": "/audio_cache/be9811a91c9338791a9943bccc9028d6.mp3",
+    "us-female": "/audio_cache/13a243a6da56ae15a3fdb9fc389265f2.mp3",
+    "us-male": "/audio_cache/3aaba2eefeb4eb48e467d2ff9263aa2f.mp3"
+  },
+  "you are learning english right now, aren": {
+    "uk-female": "/audio_cache/c2bcc0f1faeddb4d99652171d4a34492.mp3",
+    "uk-male": "/audio_cache/cef5045d541c52e37cd21b3bce2e48f9.mp3",
+    "us-female": "/audio_cache/979b0acb6fce7dec86202f47e6a85be2.mp3",
+    "us-male": "/audio_cache/1f49ef75fe3c8217783d2373d752d76d.mp3"
+  },
+  "it was such a wonderful day that we stayed outside until night.": {
+    "uk-female": "/audio_cache/5d17645367eafafe07583ddc0411317e.mp3",
+    "uk-male": "/audio_cache/f6ea73571373ef7894ffd48ef5250567.mp3",
+    "us-female": "/audio_cache/e706b123922b10d10203f3d20eb2e0ba.mp3",
+    "us-male": "/audio_cache/f0b6dab656d93eb55ee62019d9fb81b8.mp3"
+  },
+  "mount everest is the highest mountain in the entire world.": {
+    "uk-female": "/audio_cache/8114bf1719b643cf0757f9dc761967f0.mp3",
+    "uk-male": "/audio_cache/e3585147994ba53321b2ba8445c40f04.mp3",
+    "us-female": "/audio_cache/a42b4e1f5af34ee5d57c6ddd4393adac.mp3",
+    "us-male": "/audio_cache/5066ff1702dea9e1174163289519139d.mp3"
+  },
+  "if it rains tomorrow, we will stay at home and watch movies.": {
+    "uk-female": "/audio_cache/16b6c8975d1d837e2849a3957629fd0c.mp3",
+    "uk-male": "/audio_cache/250fbd814b27fefba08e70eb27912636.mp3",
+    "us-female": "/audio_cache/48a9269f8824d174fa36395ec8b9d8c0.mp3",
+    "us-male": "/audio_cache/9349daf3af021aba6a14eecaa4a2b4aa.mp3"
+  },
+  "if i had studied harder, i would have passed the exam easily.": {
+    "uk-female": "/audio_cache/0b4fb22128e2e4422e1c6e9870ebd443.mp3",
+    "uk-male": "/audio_cache/0e05839891f5cee171e09ff70e72546d.mp3",
+    "us-female": "/audio_cache/0b41f8543d0f1caeaa93269c06189036.mp3",
+    "us-male": "/audio_cache/cb79bdaca5eafbbd486e3a4c5b642ce6.mp3"
+  },
+  "she said that she was living in london at that time.": {
+    "uk-female": "/audio_cache/1e10a7a191884113282f1adf10567aed.mp3",
+    "uk-male": "/audio_cache/36b1b54aa9bade2d8057fe0c0a5fe705.mp3",
+    "us-female": "/audio_cache/bf466be774a127b67f8f9bde149a0bfe.mp3",
+    "us-male": "/audio_cache/28372c4c8660a05f0b1a9fdde9b0b740.mp3"
+  },
+  "he asked me if i could help him with the luggage.": {
+    "uk-female": "/audio_cache/99b02209afc0f1ecabe48f6fbe7bf363.mp3",
+    "uk-male": "/audio_cache/eb0cc8993bf122f6988c29ed69eabf43.mp3",
+    "us-female": "/audio_cache/55aac44511a239514ef7d953763bd61c.mp3",
+    "us-male": "/audio_cache/e35eb44d303496e7d4d6842af3758de4.mp3"
+  },
+  "my father gave me a new watch for my birthday.": {
+    "uk-female": "/audio_cache/f55bcf2c9c80468fb019bb8838fcfeac.mp3",
+    "uk-male": "/audio_cache/180beace9d1e9c131c6354de4910e28b.mp3",
+    "us-female": "/audio_cache/25200013e2e1b4ebdd99ec6b6a5134d4.mp3",
+    "us-male": "/audio_cache/abdda178241b2d9b54b7f2834a77537c.mp3"
+  },
+  "i wish i had more free time to travel around the world.": {
+    "uk-female": "/audio_cache/9a1d6e39e3cd6029b270eb1f13098c09.mp3",
+    "uk-male": "/audio_cache/dae786d451d930ee2b36e0dc67e8e3ce.mp3",
+    "us-female": "/audio_cache/1d71a4f74b1f3eea2d73537bfea406b0.mp3",
+    "us-male": "/audio_cache/f0e81ab179ca7e4c399b4b7c9bed294d.mp3"
+  },
+  "i enjoy listening to music, but i decided to study english now.": {
+    "uk-female": "/audio_cache/86be372d5f2bb4356ce456817df9982e.mp3",
+    "uk-male": "/audio_cache/901dd254b69e198de71efe4390ccb987.mp3",
+    "us-female": "/audio_cache/2ae572f8d587b395ebd242c3c97a1e17.mp3",
+    "us-male": "/audio_cache/6c8fb4df59f4c03019949b85bf48ce63.mp3"
+  },
+  "neither peter nor his brother was able to attend the party.": {
+    "uk-female": "/audio_cache/f0fb139711794476b4cf63adf79c7ae0.mp3",
+    "uk-male": "/audio_cache/a7f80fe879dc13484779ad399765cf90.mp3",
+    "us-female": "/audio_cache/f8e89d7196d8721c3a20a2a96ff7f5c8.mp3",
+    "us-male": "/audio_cache/e9a5d532932314ecffca28b3717b8451.mp3"
+  },
+  "although it was raining heavily, they decided to go for a walk.": {
+    "uk-female": "/audio_cache/7e2e80991b783ba19a67263b18d21844.mp3",
+    "uk-male": "/audio_cache/6c6b59b1b9113304e273e8c9761855f2.mp3",
+    "us-female": "/audio_cache/9696889399997de8e43baff162f442a8.mp3",
+    "us-male": "/audio_cache/df46c100767285acfebaf30716be9c00.mp3"
+  },
+  "i had my hair cut at the new salon yesterday afternoon.": {
+    "uk-female": "/audio_cache/fac5ebb38cb9248bbe4f5c62efa47884.mp3",
+    "uk-male": "/audio_cache/da7a91552ea2c74e3b81c594333dd383.mp3",
+    "us-female": "/audio_cache/9bcefd4be9b82c656c4c8ea2526d77da.mp3",
+    "us-male": "/audio_cache/5eab651e305641eaccb1142a90e67774.mp3"
+  },
+  "france beat brazil 3 0 in the final.": {
+    "uk-female": "/audio_cache/4edf8fe7bea3fcd8ad77ab1893130fd3.mp3",
+    "uk-male": "/audio_cache/fdec666fa1f63c224f8e25df5667f36f.mp3",
+    "us-female": "/audio_cache/b9a71e9ff84a6340b7a7c62b8fcd9508.mp3",
+    "us-male": "/audio_cache/cc2e65cac6743c2b750ca1f50389a032.mp3"
+  },
+  "i took the english exam yesterday.": {
+    "uk-female": "/audio_cache/75fb547f50d77121856baea278351f48.mp3",
+    "uk-male": "/audio_cache/1354900f4748ec95a5acfe1812232ec1.mp3",
+    "us-female": "/audio_cache/3af0fd09e74413d762b3f73a1488b154.mp3",
+    "us-male": "/audio_cache/7cfe4ea346faf2c5e3654da91b5928c2.mp3"
+  },
+  "we took a weekend trip to the mountains.": {
+    "uk-female": "/audio_cache/46dba96d549a5283483a3cfeaa99fc13.mp3",
+    "uk-male": "/audio_cache/a81bb4912c1ed15711c0dfd577b235be.mp3",
+    "us-female": "/audio_cache/d913b7256b5871bb933c5391b7ea6e9e.mp3",
+    "us-male": "/audio_cache/feb0e79ea94342090726b9db48540655.mp3"
+  },
+  "all my relatives came to the wedding.": {
+    "uk-female": "/audio_cache/11564d79f92e3aa2254eb6943ea5114f.mp3",
+    "uk-male": "/audio_cache/5c12e6d39a8ff9669d4a7bc0a53747e3.mp3",
+    "us-female": "/audio_cache/680c040b2163e8da384cbb786a61ce1d.mp3",
+    "us-male": "/audio_cache/5e685e289a5edba1d157750732c306bd.mp3"
+  },
+  "can i borrow your pen for a moment?": {
+    "uk-female": "/audio_cache/ca4aa939ab9a83abeb1ad887dc74595c.mp3",
+    "uk-male": "/audio_cache/d593e05aa344b988a49d9777cda63a95.mp3",
+    "us-female": "/audio_cache/3a803ea206c27ac1004d8c0d5557073b.mp3",
+    "us-male": "/audio_cache/9c9aab26141b9f234db32a6861665455.mp3"
+  },
+  "alexander graham bell invented the telephone.": {
+    "uk-female": "/audio_cache/788f75cd747025c2563a6ebbcae7132a.mp3",
+    "uk-male": "/audio_cache/9b9f27f4555ff4b174279a54d36e1ded.mp3",
+    "us-female": "/audio_cache/42ba2b9a487f5472a78bd226fa04f59e.mp3",
+    "us-male": "/audio_cache/371dced32f2865f0be44f046d285b480.mp3"
+  },
+  "i sent an email to my manager.": {
+    "uk-female": "/audio_cache/079a0c1cd37dcb631d5ae187cbc446ad.mp3",
+    "uk-male": "/audio_cache/cd7a5e5eac163ae155935ac38ea5110d.mp3",
+    "us-female": "/audio_cache/3f405fe65394ff369a3808b3283429a7.mp3",
+    "us-male": "/audio_cache/cc4860bc1b7884ecc14acbd9f6cc802b.mp3"
+  },
+  "a large crowd gathered in the main square.": {
+    "uk-female": "/audio_cache/c57b9ad483ebf30f19ea8260be16e749.mp3",
+    "uk-male": "/audio_cache/e21b3970149f526ee713b5d78229083c.mp3",
+    "us-female": "/audio_cache/2ff2f9889a306788454fce84b07da8c8.mp3",
+    "us-male": "/audio_cache/ae9765455c50c945d9bec29a36cc70e0.mp3"
+  },
+  "she applied for a new job in marketing.": {
+    "uk-female": "/audio_cache/4faa62b3bb8a985ace94a93ff4615ee3.mp3",
+    "uk-male": "/audio_cache/a6028aff5911e0ab929e2c86fe76374b.mp3",
+    "us-female": "/audio_cache/7a15433ba6fe313f10b7b1770a75952d.mp3",
+    "us-male": "/audio_cache/1e8ca8ce46a02237045e007a4657e552.mp3"
+  },
+  "antibiotics can cure bacterial infections.": {
+    "uk-female": "/audio_cache/12604fbbf7b4b08db5a20dac1810c394.mp3",
+    "uk-male": "/audio_cache/24bf3b33ded9484e17382bc5b420835d.mp3",
+    "us-female": "/audio_cache/cd6d4964545e105c4906985742599ae8.mp3",
+    "us-male": "/audio_cache/2b88849dca0e104ba1725ffa1b092ac3.mp3"
+  },
+  "the artist created a magnificent oil painting.": {
+    "uk-female": "/audio_cache/f69d03605e6eb4e9f5387d69d1642a62.mp3",
+    "uk-male": "/audio_cache/bc6d84a9b0c6ed430e7b894d3ce8568a.mp3",
+    "us-female": "/audio_cache/15c5e9d772edbc2dc734ee5e05d1bc50.mp3",
+    "us-male": "/audio_cache/1a1cc9225bd6a901a19bd141edb6d6fb.mp3"
+  },
+  "the weather today is sunny and pleasant.": {
+    "uk-female": "/audio_cache/197e5104603e41ee665f6ea9cec1ee36.mp3",
+    "uk-male": "/audio_cache/851e1ee7b1a40e61b034a5712539f8e7.mp3",
+    "us-female": "/audio_cache/ed74da18819baf72f99b8f576c60b474.mp3",
+    "us-male": "/audio_cache/9ae6344cb2acddc4df5875ff2d40fdc8.mp3"
+  },
+  "everyone laughed aloud at the comedian": {
+    "uk-female": "/audio_cache/f36b4d7dded7e87e84b0afda20712e3e.mp3",
+    "uk-male": "/audio_cache/b9ceb42b5f325f3d367d876be762473e.mp3",
+    "us-female": "/audio_cache/42843e83d247a440f76ca7a98caf2c2c.mp3",
+    "us-male": "/audio_cache/0514141289d069510ab462c69748aeff.mp3"
+  },
+  "we need to find a solution to this math problem.": {
+    "uk-female": "/audio_cache/82feb5493ab8107921a5edeb41c7003d.mp3",
+    "uk-male": "/audio_cache/7c9dbf489accace0bfde14835bf1214a.mp3",
+    "us-female": "/audio_cache/7d8981fed426662a26447910dfda042a.mp3",
+    "us-male": "/audio_cache/8afab206970bb5e34dfa4bb5b0318895.mp3"
+  },
+  "the bus isn": {
+    "uk-female": "/audio_cache/19fac37431808bc21d079fff27af1aab.mp3",
+    "uk-male": "/audio_cache/aaab03bd1300c3b0fd35a696368b038f.mp3",
+    "us-female": "/audio_cache/a2a72d7c4c279be3fe64f6bd5c04248b.mp3",
+    "us-male": "/audio_cache/799dbf7ca580e944a7b1cb8136f1e645.mp3"
+  },
+  "you are always coming up with excuses for not having done your homework!": {
+    "uk-female": "/audio_cache/1893c3f4536d98d5e3e37116aceb3275.mp3",
+    "uk-male": "/audio_cache/3c09c6e35745eb7c5bf17852be71135a.mp3",
+    "us-female": "/audio_cache/0a9022dc5e37bf04c2b244301538ac70.mp3",
+    "us-male": "/audio_cache/1f8ae62fc9398810a524e76b010cc37d.mp3"
+  },
+  "i think this dress is beautiful, but i am thinking about the price.": {
+    "uk-female": "/audio_cache/e750f7ad15069c7cc25dbff5341f1a11.mp3",
+    "uk-male": "/audio_cache/6a471ca8747b669facef288b66c52e17.mp3",
+    "us-female": "/audio_cache/778e22cffb312bec6945a13741f7953d.mp3",
+    "us-male": "/audio_cache/f6457fcda2244b73881c4e5d73335635.mp3"
+  },
+  "captain cook discovered australia on a voyage to the pacific.": {
+    "uk-female": "/audio_cache/b29e0474ff82a363be0fc55cc20ad89f.mp3",
+    "uk-male": "/audio_cache/a08f7fae86fd0a8a9a450e11aa166630.mp3",
+    "us-female": "/audio_cache/3e4052ab5e14852d70fd5e4effa680fe.mp3",
+    "us-male": "/audio_cache/f267c266925d23b5c4487d49034bfc44.mp3"
+  },
+  "i used to play tennis every sunday when i was younger.": {
+    "uk-female": "/audio_cache/c49ec14126f7a6a24181880fa3694764.mp3",
+    "uk-male": "/audio_cache/89bffd4ac0c7a34b9b2c96134cbe086c.mp3",
+    "us-female": "/audio_cache/7222aa8eca646ec430e5459c90f2f774.mp3",
+    "us-male": "/audio_cache/a5c2661d9df7633fe5d7f5c1053d703a.mp3"
+  },
+  "as soon as i arrive at the hotel, i will call you immediately.": {
+    "uk-female": "/audio_cache/6e2244325fa5cce43d4f5eb01400b9e1.mp3",
+    "uk-male": "/audio_cache/845f4054d2ad4d08e2e1f185ed451519.mp3",
+    "us-female": "/audio_cache/0556e693eda2687a4d1ae98f48328160.mp3",
+    "us-male": "/audio_cache/d4fca11e75396db75e0277ee15fe932d.mp3"
+  },
+  "she gave me valuable advice on my university application.": {
+    "uk-female": "/audio_cache/0c3d8211a2d9f5b48889f1bd6d941f62.mp3",
+    "uk-male": "/audio_cache/f34a9b5112a81dd892922f68b4a31552.mp3",
+    "us-female": "/audio_cache/57451255d488f1c26a2238ae6fbc9ec5.mp3",
+    "us-male": "/audio_cache/71b0b5877c02904af50a153fe564641e.mp3"
+  },
+  "had i known about the meeting, i would have attended.": {
+    "uk-female": "/audio_cache/d14e4247897b4106defee32eef76fc10.mp3",
+    "uk-male": "/audio_cache/e8982c17783324897e179fe6daf8d0ae.mp3",
+    "us-female": "/audio_cache/3791ac64a682b3fd02d80d0eb58be283.mp3",
+    "us-male": "/audio_cache/9674160fc7feceef1bc87bb824e0c777.mp3"
+  },
+  "mount everest is significantly higher than any other peak.": {
+    "uk-female": "/audio_cache/1b8267563e723dc2d32fb26ec683e512.mp3",
+    "uk-male": "/audio_cache/294141250912f401c399e424f4c9a00f.mp3",
+    "us-female": "/audio_cache/ec9d87efe30b618ec165a6b6a5ea9eeb.mp3",
+    "us-male": "/audio_cache/615101a9fe6fd4cd6e78407bb6c41604.mp3"
+  },
+  "you should have listened to the doctor": {
+    "uk-female": "/audio_cache/b99d4fd77fb59f7a9a02b0329db35714.mp3",
+    "uk-male": "/audio_cache/ba07da16ce5c38fe6eed133abf62d48b.mp3",
+    "us-female": "/audio_cache/1b2995087dab661e63a07a5affd2d0c6.mp3",
+    "us-male": "/audio_cache/00eefb375e8be00a1d310ea079e1ab59.mp3"
+  },
+  "the ancient temple is believed to have been built in the 12th century.": {
+    "uk-female": "/audio_cache/cb204c94240e26345750b3361ce4bd29.mp3",
+    "uk-male": "/audio_cache/6dfec9a6ce27c365db0d748c11b94867.mp3",
+    "us-female": "/audio_cache/3f14c3e987032b137d50d187712b16ef.mp3",
+    "us-male": "/audio_cache/ffbba8642d61fa66802672344ab8fc8b.mp3"
+  },
+  "i would rather stay at home than go out in this stormy weather.": {
+    "uk-female": "/audio_cache/1efa71d6429ad219fb991cf2c9f3423d.mp3",
+    "uk-male": "/audio_cache/e5d0cebee96d84ae7350ad7976fc96ac.mp3",
+    "us-female": "/audio_cache/3e4f3e78249cec0066fcc159bcf92865.mp3",
+    "us-male": "/audio_cache/19bec68e28d2b89b942d3dd44f06e747.mp3"
+  },
+  "could you tell me what time the international flight departs?": {
+    "uk-female": "/audio_cache/e4f2a7225b560bdf625428cf54dcd97a.mp3",
+    "uk-male": "/audio_cache/0196ba783be123efe5025dc2f5e22361.mp3",
+    "us-female": "/audio_cache/f7afa1b44ae7577c5d07900161438087.mp3",
+    "us-male": "/audio_cache/bfef95247a430a5a608741c373ac8759.mp3"
+  },
+  "he apologised for having broken my favorite coffee mug.": {
+    "uk-female": "/audio_cache/26c0a2861892504caea38686a45c2d72.mp3",
+    "uk-male": "/audio_cache/8cd82a21e4846014427f7d5fd0c00c1d.mp3",
+    "us-female": "/audio_cache/22f8379fbc2d9f640dc854bcafffcaf6.mp3",
+    "us-male": "/audio_cache/c2c1a1e458f5f9a473601f88a072d5da.mp3"
+  },
+  "having completed the project, the engineers celebrated their success.": {
+    "uk-female": "/audio_cache/25b5937880a7ee46b35912574603c0df.mp3",
+    "uk-male": "/audio_cache/8377428fd6e169d90ea96c541ecb4709.mp3",
+    "us-female": "/audio_cache/271b98f8a1872147bbbbaedc45ed7338.mp3",
+    "us-male": "/audio_cache/709c9da4a61c5185d1ef9e84531c8dbc.mp3"
+  },
+  "it is high time we took serious action to protect the environment.": {
+    "uk-female": "/audio_cache/e2a82e56e71d75dc03ad3dd4e66885d2.mp3",
+    "uk-male": "/audio_cache/781934e3db99579f5897409fd88d8b44.mp3",
+    "us-female": "/audio_cache/fd252b638848f1f18546c720ba87d7b1.mp3",
+    "us-male": "/audio_cache/5f09ebc9aeedd7f089885e2a3d48ccbb.mp3"
+  },
+  "under no circumstances should you open this emergency door.": {
+    "uk-female": "/audio_cache/79602f5ee572a3208b6326c5cec24d4e.mp3",
+    "uk-male": "/audio_cache/dd648980608eab5c9dc782cb23f7a568.mp3",
+    "us-female": "/audio_cache/ca8c1828c7be3cb4bb740468f2f65e68.mp3",
+    "us-male": "/audio_cache/88901f5205e23e0c0e677989c1cf7f58.mp3"
+  },
+  "the football team trained on the freshly mown pitch.": {
+    "uk-female": "/audio_cache/c3476973fe964d77ad3f27ca6ade20ac.mp3",
+    "uk-male": "/audio_cache/7866c6b26d0c696d72d6457f5530f10a.mp3",
+    "us-female": "/audio_cache/b083e359d60bbad1b7037fb6b042f657.mp3",
+    "us-male": "/audio_cache/5ea36ac69df4a25fb1366b127a983662.mp3"
+  },
+  "engineers designed a revolutionary electric engine.": {
+    "uk-female": "/audio_cache/4ccd42bceb009beeded03498da054330.mp3",
+    "uk-male": "/audio_cache/07f8734fa33cd76d739c6814ba4172a1.mp3",
+    "us-female": "/audio_cache/166ff2b8276021d9c7d8cdbf3c1a6768.mp3",
+    "us-male": "/audio_cache/e2dd3d9ef1fc67137df74f11607c9432.mp3"
+  },
+  "the minister refused to answer questions at the press conference.": {
+    "uk-female": "/audio_cache/a3e537917b273a3051bd5ece0512af16.mp3",
+    "uk-male": "/audio_cache/a6a061476910a7d6bd167069fd5b73b8.mp3",
+    "us-female": "/audio_cache/ff425a65efaeb7d5756f6c3e4677e396.mp3",
+    "us-male": "/audio_cache/54b4af9de6d42fbf30cd5035656d0977.mp3"
+  },
+  "they have maintained a close friendly relationship for decades.": {
+    "uk-female": "/audio_cache/73a0ed537972eb3194bfd09e7d005d76.mp3",
+    "uk-male": "/audio_cache/1b605f96d59bc85109536432c3129e86.mp3",
+    "us-female": "/audio_cache/e86e477d3737af7bd6562f6224fd00fe.mp3",
+    "us-male": "/audio_cache/dbcbdf63f4cdb5c5046f678749e2d6f0.mp3"
+  },
+  "the police arrested the suspect for armed robbery.": {
+    "uk-female": "/audio_cache/a2cb720f488dfb4fab9d58eb853d7e87.mp3",
+    "uk-male": "/audio_cache/0d00c5d608729ee12f7e7abdaddf0cfe.mp3",
+    "us-female": "/audio_cache/0a3d16a8c132055048db96a38494d63f.mp3",
+    "us-male": "/audio_cache/935852474bc7598fd84f9138a64862f4.mp3"
+  },
+  "the doctor wrote an official prescription for antibiotics.": {
+    "uk-female": "/audio_cache/26b88cf189f31c570a0dc604ce0251ca.mp3",
+    "uk-male": "/audio_cache/f7a6dce5b47934d73047b49c3cb37933.mp3",
+    "us-female": "/audio_cache/78b1bcbc36a28e42549c8445ccd8f2d0.mp3",
+    "us-male": "/audio_cache/0e38419d4fba3e5c0bd7df77fc811b72.mp3"
+  },
+  "italian cuisine is famous all around the world.": {
+    "uk-female": "/audio_cache/fbcacf12bf7706a12b409138bf5feb20.mp3",
+    "uk-male": "/audio_cache/1fdfa6351d718c2cd19a6616b0d8cd12.mp3",
+    "us-female": "/audio_cache/472005d2c9898a4483f771118027e1f1.mp3",
+    "us-male": "/audio_cache/a068af8848ac165db3a67544aea41d96.mp3"
+  },
+  "she studied diligently and passed the entrance examination.": {
+    "uk-female": "/audio_cache/14e823ea47cb29fa3682332d37f55b36.mp3",
+    "uk-male": "/audio_cache/f3474b95a4ba2f2e016978f5819c0d8b.mp3",
+    "us-female": "/audio_cache/fb2f19237c6443445b714c123afd6ccf.mp3",
+    "us-male": "/audio_cache/d367babe64f96c989a9c8ea441d9fdc3.mp3"
+  },
+  "the mediterranean region enjoys a temperate sunny climate.": {
+    "uk-female": "/audio_cache/493cc6c6bdb6003d59d70d5ab52e04c2.mp3",
+    "uk-male": "/audio_cache/7e5854186e2fb0dec094fc6328f93b5f.mp3",
+    "us-female": "/audio_cache/7657f70dca11f98f1fd14f1431866291.mp3",
+    "us-male": "/audio_cache/30a3a28e20ad8ac5c8f1357b8d89e092.mp3"
+  },
+  "driving a hybrid car is very economical on fuel.": {
+    "uk-female": "/audio_cache/29492953ecfbfa59389c3a3207b7c021.mp3",
+    "uk-male": "/audio_cache/995f433882a404c7dc9e09b688298ef8.mp3",
+    "us-female": "/audio_cache/27f9a2026ee696321eccce2c1333e307.mp3",
+    "us-male": "/audio_cache/fed74c4e6a1d838365493a57922a8eac.mp3"
+  },
+  "the dramatic final scene of the film left everyone in tears.": {
+    "uk-female": "/audio_cache/60ca34862618a32c92d0fa4a66848c75.mp3",
+    "uk-male": "/audio_cache/3cac3d9b58de25ec1bda3b2ebe83f41d.mp3",
+    "us-female": "/audio_cache/df06204d677dd2ac5e8c24da8c730676.mp3",
+    "us-male": "/audio_cache/153624a75998430a931a9ac53d3514fb.mp3"
+  },
+  "this stylish navy jacket suits your personality perfectly.": {
+    "uk-female": "/audio_cache/885f780dbffcc46e33a2b06c687f1fef.mp3",
+    "uk-male": "/audio_cache/0cc6738846535d561191e598a870dcd5.mp3",
+    "us-female": "/audio_cache/97f8c980088e923d55a56a61654b1196.mp3",
+    "us-male": "/audio_cache/0b901740387c49c97563230c9419aa46.mp3"
+  },
+  "she built a remarkably successful career in international finance.": {
+    "uk-female": "/audio_cache/68bfa3cd015fcefa01e752dc3446d17f.mp3",
+    "uk-male": "/audio_cache/2e082d9531d757ded9b4aa1655f95d33.mp3",
+    "us-female": "/audio_cache/4231f86165ecdbb4e2465b9097478ab8.mp3",
+    "us-male": "/audio_cache/8a1eeb6a8062bf5ef2ed5ec9664e9305.mp3"
+  },
+  "actually, i do enjoy classical music, especially mozart.": {
+    "uk-female": "/audio_cache/d50008b5f7bc8f8b7c8ce37a984afc08.mp3",
+    "uk-male": "/audio_cache/e28bdbba82d6e0ded60516141a4421e1.mp3",
+    "us-female": "/audio_cache/ff62f75b69c4292eae0c9475a94884b4.mp3",
+    "us-male": "/audio_cache/f574d74807f1a0652460df24e8141cfc.mp3"
+  },
+  "i consider him a genius, but currently i am considering his proposal.": {
+    "uk-female": "/audio_cache/58b30cef8a0bdbfa657c9a833d70e116.mp3",
+    "uk-male": "/audio_cache/edcaec6c86d8e0f9a49424dbc8309e12.mp3",
+    "us-female": "/audio_cache/c5b7cb87d9a65607d9a923581981cf16.mp3",
+    "us-male": "/audio_cache/daa9040033b9b837133cc7b57bc4f3c4.mp3"
+  },
+  "it is not easy to assess a candidate": {
+    "uk-female": "/audio_cache/bee8eebb3e079dddac0792f9315597d8.mp3",
+    "uk-male": "/audio_cache/80440dbc02c7e97644d9a893ad00e6b6.mp3",
+    "us-female": "/audio_cache/46ab26d932102ced7d920a9114529911.mp3",
+    "us-male": "/audio_cache/8b9a4c28f8257b4957b0322785d9d1c3.mp3"
+  },
+  "you need to have your wits about you when driving through heavy traffic.": {
+    "uk-female": "/audio_cache/0bae6a29d6619ccc0c6608dcd8a49e1c.mp3",
+    "uk-male": "/audio_cache/376331d043a80e57fa2ce9b533a83c7e.mp3",
+    "us-female": "/audio_cache/3374363065ab65989ab21980f8f54d75.mp3",
+    "us-male": "/audio_cache/47016ed6a5425dff25012ff8bd76c23b.mp3"
+  },
+  "i had hoped to see you before you departed, but my flight was delayed.": {
+    "uk-female": "/audio_cache/f2f3e24394f2621e5522e1a49fb06a78.mp3",
+    "uk-male": "/audio_cache/82df4697fe96aeb6aebb32001afee2d1.mp3",
+    "us-female": "/audio_cache/1fd0567a0ace2877bd0d5ceef4f600a2.mp3",
+    "us-male": "/audio_cache/8470cf177873f9af2565572ee2cf95bc.mp3"
+  },
+  "my grandmother would tell us folklore stories by the fireplace every evening.": {
+    "uk-female": "/audio_cache/b9ee60f9a723799eee476f698b3a4236.mp3",
+    "uk-male": "/audio_cache/fbdde4139a58ce1273d2bac07ff15dac.mp3",
+    "us-female": "/audio_cache/6466b903d9dde86edbfddb244b68b816.mp3",
+    "us-male": "/audio_cache/76617c47c3515c18772d02976b1ec20a.mp3"
+  },
+  "living organisms must continually adapt to their ever changing environment.": {
+    "uk-female": "/audio_cache/573d67b35ead1717cede94e612d953e7.mp3",
+    "uk-male": "/audio_cache/c94a1ee87c64557b1e51e25670e82582.mp3",
+    "us-female": "/audio_cache/a40a90f868d12575ae8b9b4f5128f614.mp3",
+    "us-male": "/audio_cache/140430794067b2d8b82a0d7fec35f710.mp3"
+  },
+  "the delegates are to meet tomorrow to negotiate the peace accord.": {
+    "uk-female": "/audio_cache/ab0486f606c54b69b2b48edd8b293ce8.mp3",
+    "uk-male": "/audio_cache/d4b4922407b6f524a3bf1a22672d84f1.mp3",
+    "us-female": "/audio_cache/44113ed06a381d96363c306779cd858d.mp3",
+    "us-male": "/audio_cache/da6cb74df0afed183827d5673ef5b66e.mp3"
+  },
+  "several decades elapsed before the truth was finally revealed.": {
+    "uk-female": "/audio_cache/0f7be1c8579d342cb9ad238117e59835.mp3",
+    "uk-male": "/audio_cache/08758cb1b29d381af55294ed81e89b88.mp3",
+    "us-female": "/audio_cache/687d2c09675b8362aba6c9b3303e4e9b.mp3",
+    "us-male": "/audio_cache/5a8933d5caa8ddb938e30fae8c5a948d.mp3"
+  },
+  "the former executive is alleged to have embezzled public funds.": {
+    "uk-female": "/audio_cache/70ddf7765e2897f1291e4460d2524a76.mp3",
+    "uk-male": "/audio_cache/65f157d96731dab35f640060589b3826.mp3",
+    "us-female": "/audio_cache/85ef538f44f170587e4a7b760519670f.mp3",
+    "us-male": "/audio_cache/ef438c37ba9964c8d797c01192f69619.mp3"
+  },
+  "the hikers clambered up the steep cliff with great difficulty.": {
+    "uk-female": "/audio_cache/2ab049f574530bbcc361d71c82f6590d.mp3",
+    "uk-male": "/audio_cache/48288c17f83ccc74437ca081ed28832d.mp3",
+    "us-female": "/audio_cache/58da472bb2a452f01ba72b1f1aee9661.mp3",
+    "us-male": "/audio_cache/f7befd4904c46a2eaa70c4c56953023f.mp3"
+  },
+  "she couldn": {
+    "uk-female": "/audio_cache/b90560dfaf3d89bd5f67b1ceb9258791.mp3",
+    "uk-male": "/audio_cache/a9ce72daf42b3e93daf1a15f2b0130ad.mp3",
+    "us-female": "/audio_cache/45a9a74df1e65b660057bfce897b3071.mp3",
+    "us-male": "/audio_cache/d627aeaffe80a552a706e2f2f02f3f11.mp3"
+  },
+  "the politician threatened to sue the tabloid newspaper for libel.": {
+    "uk-female": "/audio_cache/1a4e15460b1b0a2b166154b02c8f0c9f.mp3",
+    "uk-male": "/audio_cache/ead77f5ff6bfc54d3ec51c5d6c0a7d61.mp3",
+    "us-female": "/audio_cache/d71055e527f9c1ae4fb5defff22a115a.mp3",
+    "us-male": "/audio_cache/3f4fb2343d1e4cf11baef0cd77bbe001.mp3"
+  },
+  "had we received the notification earlier, we would have adjusted our schedule.": {
+    "uk-female": "/audio_cache/0c0a6cd096ba9935fa8cdeaed47556a8.mp3",
+    "uk-male": "/audio_cache/68aea39ed04572733a78fb29ae109359.mp3",
+    "us-female": "/audio_cache/a4a583f152dfa2d89afbfb2fc698c164.mp3",
+    "us-male": "/audio_cache/798395450886fa814dba3b09663f3bdb.mp3"
+  },
+  "foreign exchange rates fluctuate widely depending on economic indicators.": {
+    "uk-female": "/audio_cache/257d82eb3d9c26ab793f71afdefcbc6c.mp3",
+    "uk-male": "/audio_cache/7bd558713e32953104d86c70ac052b95.mp3",
+    "us-female": "/audio_cache/3bfea7acce0d1ea4a33e7c982792f484.mp3",
+    "us-male": "/audio_cache/1a7110948f1fdfda09325300e2de7d15.mp3"
+  },
+  "i would rather you had consulted me before signing that agreement.": {
+    "uk-female": "/audio_cache/43217ef85aee50a49bc49380cd5e3e83.mp3",
+    "uk-male": "/audio_cache/dd00e3997c9b173671b47ae8ebcb5748.mp3",
+    "us-female": "/audio_cache/3e049de6b01a432f82b9896b9d649fa9.mp3",
+    "us-male": "/audio_cache/8b4b38fcd785e7fea0e47e4217f3cd20.mp3"
+  },
+  "he squandered a vast inheritance on reckless investments.": {
+    "uk-female": "/audio_cache/6ccd005d43ab59b1d4a9e2985d4380b1.mp3",
+    "uk-male": "/audio_cache/69c28c56811454048166a238034a2776.mp3",
+    "us-female": "/audio_cache/cdf6ba1c419191fd5c75152afb1af91d.mp3",
+    "us-male": "/audio_cache/7ec1d3a1c04ab26dfaf20b74ce63156f.mp3"
+  },
+  "the officer concerned will interview every person present at the scene.": {
+    "uk-female": "/audio_cache/f73cca87832040aa2a8b550a7621978f.mp3",
+    "uk-male": "/audio_cache/432c81e27a4db01cd8977dde9db17cfd.mp3",
+    "us-female": "/audio_cache/0063aaf59d1bdf5ac3970432a81bed97.mp3",
+    "us-male": "/audio_cache/550769a3faac01bec31f6a7eb2fbe3ff.mp3"
+  },
+  "the historic cathedral was thoroughly renovated following the fire.": {
+    "uk-female": "/audio_cache/fab401830c7ceac4d3ab4b0671073d04.mp3",
+    "uk-male": "/audio_cache/eaa3cabdabf238e3a51393b067ae084d.mp3",
+    "us-female": "/audio_cache/d4d08bdf75bb8a3b559b9aa255d832d4.mp3",
+    "us-male": "/audio_cache/9c97ee42715b2c38122fc6037948ee33.mp3"
+  },
+  "having completed the laboratory experiment, the scientists compiled their results.": {
+    "uk-female": "/audio_cache/41b310b428aa46c2412c5432063cd5ac.mp3",
+    "uk-male": "/audio_cache/2156da03d490a9741f9ce9dd5305d2b6.mp3",
+    "us-female": "/audio_cache/d422ceb750f0619482a7ccdc93702b17.mp3",
+    "us-male": "/audio_cache/e5a8ab08ded665c859fac49e1fbbd1aa.mp3"
+  },
+  "the physician managed to diagnose the rare condition at an early stage.": {
+    "uk-female": "/audio_cache/31869657a7588759b639ff19c54ef4e8.mp3",
+    "uk-male": "/audio_cache/6f415f42c8848b21aa82eacd7bd9a61d.mp3",
+    "us-female": "/audio_cache/ffd2efd7042be9db4228fa826773cd04.mp3",
+    "us-male": "/audio_cache/5d615652efd6e32c6fada544f2048862.mp3"
+  },
+  "no sooner had the keynote speaker stepped onto the stage than the crowd erupted.": {
+    "uk-female": "/audio_cache/64f83d72d889cd99f8c032ea3e73143d.mp3",
+    "uk-male": "/audio_cache/5afbec701fdb9be784f3fc6d2b446b03.mp3",
+    "us-female": "/audio_cache/a63abb52aa67bb9370d2a53d2b790a7d.mp3",
+    "us-male": "/audio_cache/a115d95c86f286f3d3f28321272bf50d.mp3"
+  },
+  "human rights organizations continue to advocate for legislative reform.": {
+    "uk-female": "/audio_cache/b521f5393cdbde1c17289cd98fdcdfcf.mp3",
+    "uk-male": "/audio_cache/ea2ad06b6b02cba7280e1ed1f7335a1c.mp3",
+    "us-female": "/audio_cache/26edda6ac103a96ef8f63f56cc5e680a.mp3",
+    "us-male": "/audio_cache/2d13ab54a682f383ac824562152612fe.mp3"
+  },
+  "there has been a substantial increase in public expenditure on education.": {
+    "uk-female": "/audio_cache/f2bf358a8afacf4dd986fbdc58847197.mp3",
+    "uk-male": "/audio_cache/1621bbf0f812d5ba32db7a6a4e2a308a.mp3",
+    "us-female": "/audio_cache/099f6f8824f05336d6fe0755d091b5eb.mp3",
+    "us-male": "/audio_cache/53b6bc949c3a971c2ddfbe4c36e11d4c.mp3"
+  },
+  "the museum exhibits an exquisite collection of renaissance artefacts.": {
+    "uk-female": "/audio_cache/9f2e7eb3f051795116ec361d00711ab7.mp3",
+    "uk-male": "/audio_cache/327227d194c989605a8a9dba669516a6.mp3",
+    "us-female": "/audio_cache/484189eb9a697bcf35f7ef024d84cab5.mp3",
+    "us-male": "/audio_cache/8b8f889a7b125e95646d06a71335a529.mp3"
+  },
+  "the committee recommended that every participant submit an annual report.": {
+    "uk-female": "/audio_cache/3ab6f33a676b38194bb2f3d04c0b402a.mp3",
+    "uk-male": "/audio_cache/22073a83ae04c7f40aaa52574d28a34d.mp3",
+    "us-female": "/audio_cache/e5c80f9384220472e2842a05bcbd2035.mp3",
+    "us-male": "/audio_cache/b431795ec94dcaff7d075ffb034ab4d4.mp3"
+  },
+  "the mentor worked tirelessly to foster a close rapport among team members.": {
+    "uk-female": "/audio_cache/6b881a4073c597fdb2907c8213695d6c.mp3",
+    "uk-male": "/audio_cache/765a8e8ef7df53610cc0f40fb24d3bea.mp3",
+    "us-female": "/audio_cache/204a46821a25fd4a0e639acdbb3c7d03.mp3",
+    "us-male": "/audio_cache/4ec7ca3fb36ccac93a348e0be7489c1a.mp3"
+  },
+  "the doctor urged him to cut down on sodium and sugar intake.": {
+    "uk-female": "/audio_cache/c2be9642903c737135039ed9f3c30e34.mp3",
+    "uk-male": "/audio_cache/11c400d292811f2571b4db10e6b12c7f.mp3",
+    "us-female": "/audio_cache/4b769feb79264a3c45b3d0dfe34fb072.mp3",
+    "us-male": "/audio_cache/663af59a4843206ffdee307bf23a130e.mp3"
+  },
+  "he occasionally retreats to the mountains to enjoy peaceful solitude.": {
+    "uk-female": "/audio_cache/fd8e83094f4e43bdde9d1d4c95afa775.mp3",
+    "uk-male": "/audio_cache/14e2b9e5fb7d551cee0d20ddebb4fb2d.mp3",
+    "us-female": "/audio_cache/175eeacec3f31003b9e4bac917c591a4.mp3",
+    "us-male": "/audio_cache/88c986b5461cf6956cec723b6f285f60.mp3"
+  }
+}

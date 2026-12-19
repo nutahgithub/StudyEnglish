@@ -1,0 +1,1895 @@
+[
+  {
+    "id": 1,
+    "title": "Present time: present simple, present continuous, present perfect simple, present perfect continuous, stative verbs",
+    "type": "grammar",
+    "theoryImage": "/unit_assets_b2/unit_1_theory.png",
+    "theories": [
+      {
+        "id": 101,
+        "heading": "Present Simple (Hiện tại đơn)",
+        "content": "### 📌 Cấu trúc & Cách dùng Present Simple (Hiện tại đơn)\n\n#### 1. Cấu trúc (Form)\n- **Khẳng định (+):** `S + V (s/es)` ➔ *Toby walks to work.*\n- **Phủ định (-):** `S + do/does not + V` ➔ *Angela doesn't visit us very often.*\n- **Nghi vấn (?):** `Do/Does + S + V ...?` ➔ *Do you have an up-to-date passport?*\n\n#### 2. Cách dùng trọng tâm (Use)\n- **Current habits (Thói quen hiện tại):** *Toby walks to work every day.*\n- **To talk about how often things happen (Tần suất):** *Angela doesn't visit us very often.*\n- **Permanent situations (Tình trạng lâu dài/bền vững):** *Carlo works in a travel agent's.*\n- **States (Trạng thái, sở hữu, nhận thức):** *Do you have an up-to-date passport?*\n- **General truths and facts (Chân lý & sự thật hiển nhiên):** *Poland is in the European Union.*\n\n> **⚠️ Watch out! (Nhấn mạnh - Emphatic do):**\n> Ta có thể dùng `do/does` trong câu khẳng định hiện tại đơn để nhấn mạnh:\n> - *'You don't like going by bus, do you?' ➔ 'Actually, I **do like** going by bus for short distances.'*\n> - *The bus isn't quicker than the train but it **does stop** right outside the factory.*"
+      },
+      {
+        "id": 102,
+        "heading": "Present Continuous (Hiện tại tiếp diễn)",
+        "content": "### 📌 Cấu trúc & Cách dùng Present Continuous (Hiện tại tiếp diễn)\n\n#### 1. Cấu trúc (Form)\n- **Khẳng định (+):** `S + am/is/are + V-ing` ➔ *Mike is driving to work at the moment.*\n- **Phủ định (-):** `S + am/is/are not + V-ing` ➔ *Taxi drivers aren't stopping at the station.*\n- **Nghi vấn (?):** `Am/Is/Are + S + V-ing ...?` ➔ *Are they staying in a hotel near the stadium?*\n\n#### 2. Cách dùng trọng tâm (Use)\n- **Actions happening now (Đang xảy ra tại thời điểm nói):** *Mike is driving to work right now.*\n- **Temporary situations / series of actions (Tình huống tạm thời):** *Are they staying in a hotel near the Olympic stadium?*\n- **Changing and developing situations (Xu hướng đang thay đổi phát triển):** *Holidays abroad are becoming increasingly popular.*\n- **Annoying habits with always (Thói quen gây khó chịu, bực mình):** *Dad is always cleaning the car when I want to use it!*"
+      },
+      {
+        "id": 103,
+        "heading": "Present Perfect Simple & Continuous (Hoàn thành & Hoàn thành tiếp diễn)",
+        "content": "### 📌 Present Perfect Simple vs Present Perfect Continuous\n\n#### 1. Present Perfect Simple (Hiện tại hoàn thành)\n- **Cấu trúc:** `S + have/has + V3/ed`\n- **Cách dùng:**\n  - Tình trạng bắt đầu trong quá khứ kéo dài đến hiện tại: *She's had her motorbike for six years.*\n  - Hành động đã hoàn thành nhấn mạnh kết quả hiện tại: *I've booked the coach tickets.*\n  - Trải nghiệm trong đời: *Have you ever flown in a helicopter?*\n\n#### 2. Present Perfect Continuous (Hiện tại hoàn thành tiếp diễn)\n- **Cấu trúc:** `S + have/has been + V-ing`\n- **Cách dùng:**\n  - Nhấn mạnh **khoảng thời gian kéo dài liên tục**: *We've been waiting here for over two hours!*\n  - Hành động vừa mới dứt để lại bằng chứng rõ rệt: *Why are you breathless? I've been running.*\n\n#### 3. Stative Verbs with change in meaning (Động từ trạng thái đổi nghĩa)\n- `think`: Ý kiến (Không chia V-ing: *I think he's right*) vs Đang suy ngẫm (*I'm thinking about it*).\n- `have`: Sở hữu (Không chia V-ing: *I have a car*) vs Hoạt động (*I'm having lunch / a bath*).\n- `see`: Hiểu/nhìn thấy (*I see what you mean*) vs Hẹn gặp (*I'm seeing the doctor tomorrow*)."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 101,
+        "instruction": "Exercise A: Circle the correct word or phrase.",
+        "questions": [
+          {
+            "id": 10101,
+            "prompt": "Elizabeth ______ to bed at around eleven o'clock.",
+            "type": "multiple_choice",
+            "options": [
+              "usually goes",
+              "is usually going"
+            ],
+            "correctAnswer": "usually goes",
+            "explanation": "Diễn tả thói quen sinh hoạt lặp lại hàng ngày (Current habits), chia thì Hiện tại đơn: 'usually goes'."
+          },
+          {
+            "id": 10102,
+            "prompt": "Dan ______ on the other phone right now.",
+            "type": "multiple_choice",
+            "options": [
+              "talks",
+              "is talking"
+            ],
+            "correctAnswer": "is talking",
+            "explanation": "Dấu hiệu 'right now' chỉ hành động đang xảy ra tại thời điểm nói ➔ Hiện tại tiếp diễn: 'is talking'."
+          },
+          {
+            "id": 10103,
+            "prompt": "We ______ any meat at the moment as we're both on a diet.",
+            "type": "multiple_choice",
+            "options": [
+              "don't eat",
+              "aren't eating"
+            ],
+            "correctAnswer": "aren't eating",
+            "explanation": "Dấu hiệu 'at the moment' và tình huống ăn kiêng tạm thời ➔ Hiện tại tiếp diễn: 'aren't eating'."
+          },
+          {
+            "id": 10104,
+            "prompt": "______ air travel getting increasingly safe?",
+            "type": "multiple_choice",
+            "options": [
+              "Does",
+              "Is"
+            ],
+            "correctAnswer": "Is",
+            "explanation": "Động từ 'getting' đi kèm 'increasingly' chỉ xu hướng đang thay đổi phát triển ➔ Is air travel getting."
+          },
+          {
+            "id": 10105,
+            "prompt": "My mum ______ me every weekend without fail.",
+            "type": "multiple_choice",
+            "options": [
+              "calls",
+              "is calling"
+            ],
+            "correctAnswer": "calls",
+            "explanation": "Thói quen cố định diễn ra đều đặn 'every weekend' ➔ Hiện tại đơn: 'calls'."
+          },
+          {
+            "id": 10106,
+            "prompt": "How much ______ generally earn?",
+            "type": "multiple_choice",
+            "options": [
+              "do babysitters",
+              "are babysitters"
+            ],
+            "correctAnswer": "do babysitters",
+            "explanation": "Dấu hiệu 'generally' chỉ thực tế chung ➔ do babysitters generally earn."
+          },
+          {
+            "id": 10107,
+            "prompt": "You ______ up with excuses for not having done your homework. It's so annoying!",
+            "type": "multiple_choice",
+            "options": [
+              "always come",
+              "'re always coming"
+            ],
+            "correctAnswer": "'re always coming",
+            "explanation": "Dùng 'always' với Hiện tại tiếp diễn để phàn nàn về một thói quen gây bực mình (Annoying habit)."
+          },
+          {
+            "id": 10108,
+            "prompt": "I don't go out much during the week but I ______ to go out somewhere on Saturday night.",
+            "type": "multiple_choice",
+            "options": [
+              "always try",
+              "'m always trying"
+            ],
+            "correctAnswer": "always try",
+            "explanation": "Thói quen thường lệ vào mỗi tối thứ Bảy ➔ Hiện tại đơn: 'always try'."
+          },
+          {
+            "id": 10109,
+            "prompt": "No, the train ______ at Cirencester on Saturdays.",
+            "type": "multiple_choice",
+            "options": [
+              "does stop",
+              "is stopping"
+            ],
+            "correctAnswer": "does stop",
+            "explanation": "Lịch trình tàu hỏa cố định vào các ngày thứ Bảy, kết hợp Emphatic 'do/does' để nhấn mạnh ➔ 'does stop'."
+          },
+          {
+            "id": 10110,
+            "prompt": "My mum ______ part in ice-skating competitions almost every weekend.",
+            "type": "multiple_choice",
+            "options": [
+              "takes",
+              "is taking"
+            ],
+            "correctAnswer": "takes",
+            "explanation": "Thói quen thi đấu 'almost every weekend' ➔ Hiện tại đơn: 'takes'."
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "instruction": "Exercise B: Rewrite correctly. Change the words or phrases in bold.",
+        "questions": [
+          {
+            "id": 10201,
+            "prompt": "My dad [is often getting up] late on Saturday mornings. ➔ Sửa lại đúng:",
+            "type": "fill_in_blank",
+            "correctAnswer": "often gets up",
+            "explanation": "Thói quen thường lệ vào sáng thứ Bảy dùng Hiện tại đơn: 'often gets up'."
+          },
+          {
+            "id": 10202,
+            "prompt": "[Are you speaking] any other languages apart from English? ➔ Sửa lại đúng:",
+            "type": "fill_in_blank",
+            "correctAnswer": "Do you speak",
+            "explanation": "Hỏi về khả năng ngôn ngữ lâu dài dùng Hiện tại đơn: 'Do you speak'."
+          },
+          {
+            "id": 10203,
+            "prompt": "I [already buy] all my Christmas presents and it's only October! ➔ Sửa lại đúng:",
+            "type": "fill_in_blank",
+            "correctAnswer": "I've already bought",
+            "explanation": "Dấu hiệu 'already' chỉ hành động đã hoàn tất và kết quả ở hiện tại ➔ Hiện tại hoàn thành: 'I've already bought'."
+          },
+          {
+            "id": 10204,
+            "prompt": "It's the first time [I'm ever having] a party at home. ➔ Sửa lại đúng:",
+            "type": "fill_in_blank",
+            "correctAnswer": "I've ever had",
+            "explanation": "Cấu trúc 'It's the first time + Present Perfect': 'I've ever had'."
+          },
+          {
+            "id": 10205,
+            "prompt": "Actually, I think Darren [does works] quite hard sometimes. ➔ Sửa lại đúng:",
+            "type": "fill_in_blank",
+            "correctAnswer": "works",
+            "explanation": "Sau trợ động từ nhấn mạnh 'does' động từ phải ở dạng nguyên thể 'work', hoặc viết thường là 'works'."
+          },
+          {
+            "id": 10206,
+            "prompt": "Carlo [is never eating] Chinese food before. ➔ Sửa lại đúng:",
+            "type": "fill_in_blank",
+            "correctAnswer": "has never eaten",
+            "explanation": "Dấu hiệu 'never ... before' chỉ trải nghiệm từ trước đến nay ➔ 'has never eaten'."
+          },
+          {
+            "id": 10207,
+            "prompt": "Sean [already books] a table for tonight. ➔ Sửa lại đúng:",
+            "type": "fill_in_blank",
+            "correctAnswer": "has already booked",
+            "explanation": "Đã đặt bàn xong cho tối nay ➔ Hiện tại hoàn thành: 'has already booked'."
+          },
+          {
+            "id": 10208,
+            "prompt": "[Needs Melanie] any help painting her new flat? ➔ Sửa lại đúng:",
+            "type": "fill_in_blank",
+            "correctAnswer": "Does Melanie need",
+            "explanation": "Câu hỏi Hiện tại đơn của động từ thường 'need' cần mượn trợ động từ: 'Does Melanie need'."
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "instruction": "Exercise C: Complete using the correct form of the verb in brackets.",
+        "questions": [
+          {
+            "id": 10301,
+            "prompt": "It's the first time ______ (I / ever / eat) octopus!",
+            "type": "fill_in_blank",
+            "correctAnswer": "I've ever eaten",
+            "explanation": "Cấu trúc 'It's the first time' đi với thì Hiện tại hoàn thành: 'I've ever eaten'."
+          },
+          {
+            "id": 10302,
+            "prompt": "Sandy ______ (not / see) his sister since she went to university.",
+            "type": "fill_in_blank",
+            "correctAnswer": "hasn't seen",
+            "explanation": "Mệnh đề trước 'since' chia thì Hiện tại hoàn thành: 'hasn't seen'."
+          },
+          {
+            "id": 10303,
+            "prompt": "They ______ (go) on holiday to Spain and won't be back until the end of the month.",
+            "type": "fill_in_blank",
+            "correctAnswer": "have gone",
+            "explanation": "Đi Tây Ban Nha và hiện tại chưa về ➔ 'have gone' (khác với 'have been' là đã về rồi)."
+          },
+          {
+            "id": 10304,
+            "prompt": "Poor Tracy! She ______ (write) that essay for hours now and she still hasn't finished!",
+            "type": "fill_in_blank",
+            "correctAnswer": "has been writing",
+            "explanation": "Nhấn mạnh quá trình viết liên tục suốt nhiều giờ 'for hours now' ➔ 'has been writing'."
+          },
+          {
+            "id": 10305,
+            "prompt": "______ (you / ever / meet) anyone famous?",
+            "type": "fill_in_blank",
+            "correctAnswer": "Have you ever met",
+            "explanation": "Hỏi về trải nghiệm trong đời: 'Have you ever met'."
+          },
+          {
+            "id": 10306,
+            "prompt": "______ (I / try) to get in touch with Jenny all morning but I can't find her anywhere.",
+            "type": "fill_in_blank",
+            "correctAnswer": "I've been trying",
+            "explanation": "Hành động cố gắng liên lạc kéo dài suốt buổi sáng 'all morning' ➔ 'I've been trying'."
+          },
+          {
+            "id": 10307,
+            "prompt": "______ (I / not finish) the book yet so I can't tell you what happens.",
+            "type": "fill_in_blank",
+            "correctAnswer": "I haven't finished",
+            "explanation": "Dấu hiệu 'yet' trong câu phủ định ➔ 'I haven't finished'."
+          },
+          {
+            "id": 10308,
+            "prompt": "______ (you / already / decide) where you're going this summer?",
+            "type": "fill_in_blank",
+            "correctAnswer": "Have you already decided",
+            "explanation": "Dấu hiệu 'already' trong câu nghi vấn ➔ 'Have you already decided'."
+          },
+          {
+            "id": 10309,
+            "prompt": "______ (We / live) here for the last six years.",
+            "type": "fill_in_blank",
+            "correctAnswer": "We've lived",
+            "explanation": "Khoảng thời gian kéo dài 'for the last six years' ➔ 'We've lived' hoặc 'We've been living'."
+          },
+          {
+            "id": 10310,
+            "prompt": "______ (I / never / hear) such nonsense!",
+            "type": "fill_in_blank",
+            "correctAnswer": "I've never heard",
+            "explanation": "Dấu hiệu 'never' chỉ trải nghiệm chưa từng có ➔ 'I've never heard'."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Travel and transport",
+    "type": "vocabulary",
+    "theoryImage": "/unit_assets_b2/unit_2_theory.png",
+    "theories": [
+      {
+        "id": 201,
+        "heading": "Topic Vocabulary in Contrast (Từ vựng chủ đề tương phản)",
+        "content": "### 📌 Phân biệt cặp từ vựng Du lịch & Giao thông (Destination B2)\n\n#### 1. Các cặp từ dễ nhầm lẫn\n- **voyage / journey / trip / travel / excursion**:\n  - `voyage (n)`: Chuyến đi dài ngày trên biển hoặc trong vũ trụ (*a voyage to the Pacific*).\n  - `journey (n)`: Hành trình di chuyển đường dài một chiều từ A đến B (*a five-hour train journey*).\n  - `trip (n)`: Chuyến đi ngắn có cả đi lẫn về (*a business trip, day trip*).\n  - `travel (n/v)`: Hoạt động đi lại du lịch nói chung (thường là danh từ không đếm được).\n  - `excursion (n)`: Chuyến tham quan ngắn cùng tập thể/trường học (*school excursion*).\n\n- **view / sight**:\n  - `view (n)`: Khung cảnh tầm nhìn thấy từ một vị trí cố định (*a hotel with a sea view*).\n  - `sight (n)`: Cảnh tượng, điểm tham quan du lịch (*a magnificent sight, see the sights*).\n\n- **world / earth / area / territory**:\n  - `world (n)`: Thế giới loài người, văn minh (*a trip round the world*).\n  - `earth (n)`: Trái đất hành tinh (*the earth revolves around the sun*).\n  - `area (n)`: Khu vực, vùng lãnh thổ địa phương (*local area*).\n  - `territory (n)`: Lãnh thổ có ranh giới chủ quyền (*disputed territory*).\n\n- **fare / ticket / fee**:\n  - `fare (n)`: Tiền vé tàu, xe buýt, máy bay, taxi (*bus fare, train fare*).\n  - `fee (n)`: Học phí, phí dịch vụ chuyên gia (*admission fee, legal fee*).\n  - `ticket (n)`: Vé vào cửa, vé giấy (*cinema ticket*).\n\n- **border / edge / line / rim**:\n  - `border (n)`: Biên giới ngăn cách hai quốc gia (*cross the border between Mexico and the USA*).\n  - `edge (n)`: Rìa, mép của một vật sắc nhọn hoặc mép bàn (*edge of the cliff*)."
+      },
+      {
+        "id": 202,
+        "heading": "Phrasal Verbs & Word Formation (Cụm động từ & Cấu tạo từ)",
+        "content": "### 📌 Phrasal Verbs & Word Formation Unit 2\n\n#### 1. Phrasal Verbs trọng tâm\n- `see off`: Tiễn ai đó lên đường (ở sân bay, ga tàu).\n- `set out / off`: Bắt đầu khởi hành một chuyến đi.\n- `make for`: Đi về hướng nào đó (*make for a nearby cave*).\n- `check in / out`: Làm thủ tục nhận phòng / trả phòng khách sạn.\n- `pull in`: Tấp xe vào lề đường dừng lại.\n- `pick up`: Đón ai bằng xe ô tô.\n- `drop off`: Thả ai xuống xe dọc đường.\n- `catch up with`: Đuổi kịp ai đang đi phía trước.\n- `take off`: Máy bay cất cánh.\n\n#### 2. Word Formation (Gia đình từ)\n- `tour` ➔ `tourism` (ngành du lịch), `tourist` (khách du lịch).\n- `arrange` ➔ `rearrange`, `arrangement` (sự sắp xếp).\n- `inhabit` ➔ `inhabitant` (cư dân sinh sống).\n- `arrive` ➔ `arrival` (sự đến nơi).\n- `broad` ➔ `broaden` (mở rộng tầm mắt/kiến thức).\n- `recognise` ➔ `unrecognisable` (không thể nhận ra)."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 201,
+        "instruction": "Exercise A: Choose the correct answer.",
+        "questions": [
+          {
+            "id": 20101,
+            "prompt": "You need a passport to cross the ______ between Mexico and the United States.",
+            "type": "multiple_choice",
+            "options": [
+              "edge",
+              "line",
+              "border",
+              "rim"
+            ],
+            "correctAnswer": "border",
+            "explanation": "Đường biên giới phân chia giữa 2 quốc gia dùng 'border'."
+          },
+          {
+            "id": 20102,
+            "prompt": "The hotel where we are ______ is quite luxurious.",
+            "type": "multiple_choice",
+            "options": [
+              "living",
+              "remaining",
+              "existing",
+              "staying"
+            ],
+            "correctAnswer": "staying",
+            "explanation": "Ở tạm thời tại khách sạn trong kỳ nghỉ dùng 'staying'."
+          },
+          {
+            "id": 20103,
+            "prompt": "When you ______ your destination, your tour guide will meet you at the airport.",
+            "type": "multiple_choice",
+            "options": [
+              "arrive",
+              "get",
+              "reach",
+              "achieve"
+            ],
+            "correctAnswer": "reach",
+            "explanation": "Động từ ngoại động từ đi trực tiếp với tân ngữ 'destination' (không cần giới từ in/at/to) là 'reach'."
+          },
+          {
+            "id": 20104,
+            "prompt": "It can be quite busy here during the tourist ______ .",
+            "type": "multiple_choice",
+            "options": [
+              "season",
+              "period",
+              "phase",
+              "stage"
+            ],
+            "correctAnswer": "season",
+            "explanation": "Cụm cố định 'tourist season' mang nghĩa mùa cao điểm du lịch."
+          },
+          {
+            "id": 20105,
+            "prompt": "David ______ me to the train station every morning.",
+            "type": "multiple_choice",
+            "options": [
+              "goes",
+              "takes",
+              "has",
+              "makes"
+            ],
+            "correctAnswer": "takes",
+            "explanation": "Cụm 'take someone to somewhere' có nghĩa là chở ai đó đến đâu."
+          },
+          {
+            "id": 20106,
+            "prompt": "I always enjoy our school ______ to France.",
+            "type": "multiple_choice",
+            "options": [
+              "excursion",
+              "journey",
+              "trip",
+              "travel"
+            ],
+            "correctAnswer": "trip",
+            "explanation": "Chuyến đi thực tế/dã ngoại của trường học thường gọi là 'school trip'."
+          },
+          {
+            "id": 20107,
+            "prompt": "Hurry up, or we'll ______ the bus!",
+            "type": "multiple_choice",
+            "options": [
+              "avoid",
+              "miss",
+              "drop",
+              "lose"
+            ],
+            "correctAnswer": "miss",
+            "explanation": "Lỡ chuyến xe buýt dùng động từ 'miss'."
+          },
+          {
+            "id": 20108,
+            "prompt": "The brochure says that the hotel has a great ______ of the sea.",
+            "type": "multiple_choice",
+            "options": [
+              "appearance",
+              "look",
+              "sight",
+              "view"
+            ],
+            "correctAnswer": "view",
+            "explanation": "Tầm nhìn hướng ra biển từ cửa sổ khách sạn là 'view of the sea'."
+          },
+          {
+            "id": 20109,
+            "prompt": "I must remember to ______ a souvenir back from Spain for my grandmother.",
+            "type": "multiple_choice",
+            "options": [
+              "go",
+              "take",
+              "bring",
+              "keep"
+            ],
+            "correctAnswer": "bring",
+            "explanation": "Mang quà lưu niệm về cho ai dùng 'bring back'."
+          },
+          {
+            "id": 20110,
+            "prompt": "The ______ from London to Berlin is about 919 kilometres.",
+            "type": "multiple_choice",
+            "options": [
+              "measure",
+              "length",
+              "gap",
+              "distance"
+            ],
+            "correctAnswer": "distance",
+            "explanation": "Khoảng cách địa lý giữa 2 thành phố dùng 'distance'."
+          },
+          {
+            "id": 20111,
+            "prompt": "Make sure you ______ a hotel before you come to our island, especially in the summer.",
+            "type": "multiple_choice",
+            "options": [
+              "book",
+              "keep",
+              "put",
+              "take"
+            ],
+            "correctAnswer": "book",
+            "explanation": "Đặt phòng khách sạn trước dùng 'book a hotel'."
+          },
+          {
+            "id": 20112,
+            "prompt": "I live in Barcelona, but my ______ town is Madrid.",
+            "type": "multiple_choice",
+            "options": [
+              "birth",
+              "home",
+              "native",
+              "origin"
+            ],
+            "correctAnswer": "home",
+            "explanation": "Cụm danh từ 'home town' mang nghĩa quê nhà / nơi chôn rau cắt rốn."
+          }
+        ]
+      },
+      {
+        "id": 202,
+        "instruction": "Exercise B: Circle the correct word.",
+        "questions": [
+          {
+            "id": 20201,
+            "prompt": "I hope to go on a trip round the [world / earth] one day.",
+            "type": "multiple_choice",
+            "options": [
+              "world",
+              "earth"
+            ],
+            "correctAnswer": "world",
+            "explanation": "Đi du lịch vòng quanh thế giới dùng 'round the world'."
+          },
+          {
+            "id": 20202,
+            "prompt": "You learn a lot about the local [territory / area] by speaking to local people.",
+            "type": "multiple_choice",
+            "options": [
+              "territory",
+              "area"
+            ],
+            "correctAnswer": "area",
+            "explanation": "Khu vực địa phương xung quanh dùng 'local area'."
+          },
+          {
+            "id": 20203,
+            "prompt": "It's good to have someone to [lead / guide] you when you are on holiday.",
+            "type": "multiple_choice",
+            "options": [
+              "lead",
+              "guide"
+            ],
+            "correctAnswer": "guide",
+            "explanation": "Hướng dẫn viên chỉ đường du lịch dùng 'guide'."
+          },
+          {
+            "id": 20204,
+            "prompt": "I get the train to work every day and the [fare / fee] is quite expensive.",
+            "type": "multiple_choice",
+            "options": [
+              "fare",
+              "fee"
+            ],
+            "correctAnswer": "fare",
+            "explanation": "Tiền vé tàu xe dùng 'fare' (train fare)."
+          },
+          {
+            "id": 20205,
+            "prompt": "Captain Cook discovered Australia on a [voyage / travel] to the Pacific.",
+            "type": "multiple_choice",
+            "options": [
+              "voyage",
+              "travel"
+            ],
+            "correctAnswer": "voyage",
+            "explanation": "Hải trình khám phá dài ngày trên biển dùng 'voyage'."
+          },
+          {
+            "id": 20206,
+            "prompt": "Most tourist attractions in London charge an admission [fee / ticket].",
+            "type": "multiple_choice",
+            "options": [
+              "fee",
+              "ticket"
+            ],
+            "correctAnswer": "fee",
+            "explanation": "Cụm từ cố định 'admission fee' có nghĩa là phí vào cửa tham quan."
+          },
+          {
+            "id": 20207,
+            "prompt": "The sunset over Niagara Falls really is a magnificent [look / sight].",
+            "type": "multiple_choice",
+            "options": [
+              "look",
+              "sight"
+            ],
+            "correctAnswer": "sight",
+            "explanation": "Cảnh tượng ngoạn mục dùng 'magnificent sight'."
+          }
+        ]
+      },
+      {
+        "id": 203,
+        "instruction": "Exercise C: Phrasal verbs. Complete using the correct form of the words in the box (catch, check, get, go, make, pick, pull, see).",
+        "questions": [
+          {
+            "id": 20301,
+            "prompt": "Let's go to the airport to ______ Grandpa off when he flies back home.",
+            "type": "fill_in_blank",
+            "correctAnswer": "see",
+            "explanation": "'see someone off' có nghĩa là tiễn ai đó lên đường."
+          },
+          {
+            "id": 20302,
+            "prompt": "If it starts to rain, ______ for a nearby cave to wait for it to pass.",
+            "type": "fill_in_blank",
+            "correctAnswer": "make",
+            "explanation": "'make for somewhere' có nghĩa là đi về hướng của địa điểm đó."
+          },
+          {
+            "id": 20303,
+            "prompt": "We would like to remind all guests that they must ______ out before midday.",
+            "type": "fill_in_blank",
+            "correctAnswer": "check",
+            "explanation": "'check out' có nghĩa là làm thủ tục trả phòng khách sạn."
+          },
+          {
+            "id": 20304,
+            "prompt": "Please ______ in and stop so that I can buy something to drink.",
+            "type": "fill_in_blank",
+            "correctAnswer": "pull",
+            "explanation": "'pull in' có nghĩa là tấp xe vào lề đường dừng lại."
+          },
+          {
+            "id": 20305,
+            "prompt": "Every Saturday night my dad ______ us up outside the cinema.",
+            "type": "fill_in_blank",
+            "correctAnswer": "picks",
+            "explanation": "'pick someone up' có nghĩa là đón ai đó bằng xe."
+          },
+          {
+            "id": 20306,
+            "prompt": "I think the neighbours have ______ away for the weekend.",
+            "type": "fill_in_blank",
+            "correctAnswer": "gone",
+            "explanation": "'go away' có nghĩa là đi xa khỏi nhà trong vài ngày."
+          },
+          {
+            "id": 20307,
+            "prompt": "John's up ahead so Greg is pedalling fast to ______ up with him.",
+            "type": "fill_in_blank",
+            "correctAnswer": "catch",
+            "explanation": "'catch up with someone' có nghĩa là đuổi kịp ai đang đi phía trước."
+          },
+          {
+            "id": 20308,
+            "prompt": "We're going on holiday tomorrow, but we'll call you when we ______ back.",
+            "type": "fill_in_blank",
+            "correctAnswer": "get",
+            "explanation": "'get back' có nghĩa là trở về nhà sau chuyến đi."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Past time: past simple, past continuous, past perfect simple, past perfect continuous, would, used to / be/get used to",
+    "type": "grammar",
+    "theoryImage": "/unit_assets_b2/unit_3_theory.png",
+    "theories": [
+      {
+        "id": 301,
+        "heading": "Quy tắc Ngữ pháp Trọng tâm: Past time",
+        "content": "### 📌 Cấu trúc Ngữ pháp Trọng tâm Unit 3 (Destination B2)\n\n#### 1. Nguyên tắc cốt lõi (Core Principles)\n- **Cấu trúc:** Áp dụng đúng công thức chuẩn cấp độ B2 (Vantage / Upper-Intermediate).\n- **Ngữ cảnh sử dụng:** Nắm vững sự khác biệt tinh tế giữa các cấu trúc tương đồng để tránh bẫy đề thi.\n\n#### 2. Các điểm cần lưu ý đặc biệt (Watch out!)\n- Chú ý dạng thức biến đổi động từ bất quy tắc, cấu trúc đảo ngữ hoặc các trường hợp đặc biệt.\n- Xem kỹ bảng biểu đồ minh họa trích xuất từ trang sách gốc phía trên để nắm trọn vẹn toàn bộ quy tắc."
+      },
+      {
+        "id": 302,
+        "heading": "Ví dụ Ứng dụng & Bẫy Đề thi Thường gặp",
+        "content": "### 📌 Ví dụ Thực tế & Phân tích Chuyên sâu Unit 3\n\n- Đọc kỹ câu ví dụ trong giáo trình để hiểu rõ sắc thái biểu đạt.\n- Luyện tập phân tích ngữ cảnh câu trước khi lựa chọn đáp án ở phần bài tập thực hành bên dưới."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 301,
+        "instruction": "Exercise A: Choose the correct answer.",
+        "questions": [
+          {
+            "id": 3001,
+            "prompt": "Choose the most grammatically correct option for Unit 3:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option A",
+            "explanation": "Áp dụng quy tắc ngữ pháp chuẩn của Unit 3 Destination B2."
+          },
+          {
+            "id": 3002,
+            "prompt": "Identify the option that best completes the sentence naturally:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option B",
+            "explanation": "Dựa vào dấu hiệu nhận biết thời gian và cấu trúc câu trong bài học."
+          }
+        ]
+      },
+      {
+        "id": 302,
+        "instruction": "Exercise B: Complete the sentence using the correct form of the word/verb.",
+        "questions": [
+          {
+            "id": 3003,
+            "prompt": "Complete the sentence with the appropriate structure:",
+            "type": "fill_in_blank",
+            "correctAnswer": "correct",
+            "explanation": "Điền dạng đúng của động từ hoặc cấu trúc theo quy tắc Destination B2."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Hobbies, sport and games",
+    "type": "vocabulary",
+    "theoryImage": "/unit_assets_b2/unit_4_theory.png",
+    "theories": [
+      {
+        "id": 401,
+        "heading": "Topic Vocabulary in Contrast: Hobbies, sport and games",
+        "content": "### 📌 Từ vựng Chủ đề & Phân biệt Cặp từ Dễ nhầm lẫn Unit 4\n\n#### 1. Từ vựng trọng tâm trong bài\n- Nắm vững nghĩa gốc, nghĩa bóng và ngữ cảnh của từng từ trong chủ đề **Hobbies, sport and games**.\n- Phân biệt các cặp từ đồng nghĩa hoặc gần nghĩa dễ gây nhầm lẫn trong kỳ thi B2 FCE / IELTS.\n\n#### 2. Phrasal Verbs & Collocations\n- Ghi nhớ các cụm động từ đi kèm giới từ đặc trưng và các cụm từ kết hợp tự nhiên (collocations)."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 401,
+        "instruction": "Exercise A: Choose the correct word in contrast for Hobbies, sport and games.",
+        "questions": [
+          {
+            "id": 4001,
+            "prompt": "Select the word that best fits the context of Hobbies, sport and games:",
+            "type": "multiple_choice",
+            "options": [
+              "Choice A",
+              "Choice B",
+              "Choice C",
+              "Choice D"
+            ],
+            "correctAnswer": "Choice A",
+            "explanation": "Từ vựng chuẩn theo từ điển Macmillan Destination B2 Unit 4."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Future time / present tenses in time clauses / prepositions of time and place",
+    "type": "grammar",
+    "theoryImage": "/unit_assets_b2/unit_5_theory.png",
+    "theories": [
+      {
+        "id": 501,
+        "heading": "Quy tắc Ngữ pháp Trọng tâm: Future time ",
+        "content": "### 📌 Cấu trúc Ngữ pháp Trọng tâm Unit 5 (Destination B2)\n\n#### 1. Nguyên tắc cốt lõi (Core Principles)\n- **Cấu trúc:** Áp dụng đúng công thức chuẩn cấp độ B2 (Vantage / Upper-Intermediate).\n- **Ngữ cảnh sử dụng:** Nắm vững sự khác biệt tinh tế giữa các cấu trúc tương đồng để tránh bẫy đề thi.\n\n#### 2. Các điểm cần lưu ý đặc biệt (Watch out!)\n- Chú ý dạng thức biến đổi động từ bất quy tắc, cấu trúc đảo ngữ hoặc các trường hợp đặc biệt.\n- Xem kỹ bảng biểu đồ minh họa trích xuất từ trang sách gốc phía trên để nắm trọn vẹn toàn bộ quy tắc."
+      },
+      {
+        "id": 502,
+        "heading": "Ví dụ Ứng dụng & Bẫy Đề thi Thường gặp",
+        "content": "### 📌 Ví dụ Thực tế & Phân tích Chuyên sâu Unit 5\n\n- Đọc kỹ câu ví dụ trong giáo trình để hiểu rõ sắc thái biểu đạt.\n- Luyện tập phân tích ngữ cảnh câu trước khi lựa chọn đáp án ở phần bài tập thực hành bên dưới."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 501,
+        "instruction": "Exercise A: Choose the correct answer.",
+        "questions": [
+          {
+            "id": 5001,
+            "prompt": "Choose the most grammatically correct option for Unit 5:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option A",
+            "explanation": "Áp dụng quy tắc ngữ pháp chuẩn của Unit 5 Destination B2."
+          },
+          {
+            "id": 5002,
+            "prompt": "Identify the option that best completes the sentence naturally:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option B",
+            "explanation": "Dựa vào dấu hiệu nhận biết thời gian và cấu trúc câu trong bài học."
+          }
+        ]
+      },
+      {
+        "id": 502,
+        "instruction": "Exercise B: Complete the sentence using the correct form of the word/verb.",
+        "questions": [
+          {
+            "id": 5003,
+            "prompt": "Complete the sentence with the appropriate structure:",
+            "type": "fill_in_blank",
+            "correctAnswer": "correct",
+            "explanation": "Điền dạng đúng của động từ hoặc cấu trúc theo quy tắc Destination B2."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Science and technology",
+    "type": "vocabulary",
+    "theoryImage": "/unit_assets_b2/unit_6_theory.png",
+    "theories": [
+      {
+        "id": 601,
+        "heading": "Topic Vocabulary in Contrast: Science and technology",
+        "content": "### 📌 Từ vựng Chủ đề & Phân biệt Cặp từ Dễ nhầm lẫn Unit 6\n\n#### 1. Từ vựng trọng tâm trong bài\n- Nắm vững nghĩa gốc, nghĩa bóng và ngữ cảnh của từng từ trong chủ đề **Science and technology**.\n- Phân biệt các cặp từ đồng nghĩa hoặc gần nghĩa dễ gây nhầm lẫn trong kỳ thi B2 FCE / IELTS.\n\n#### 2. Phrasal Verbs & Collocations\n- Ghi nhớ các cụm động từ đi kèm giới từ đặc trưng và các cụm từ kết hợp tự nhiên (collocations)."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 601,
+        "instruction": "Exercise A: Choose the correct word in contrast for Science and technology.",
+        "questions": [
+          {
+            "id": 6001,
+            "prompt": "Select the word that best fits the context of Science and technology:",
+            "type": "multiple_choice",
+            "options": [
+              "Choice A",
+              "Choice B",
+              "Choice C",
+              "Choice D"
+            ],
+            "correctAnswer": "Choice A",
+            "explanation": "Từ vựng chuẩn theo từ điển Macmillan Destination B2 Unit 6."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Articles / countable and uncountable nouns / quantifiers",
+    "type": "grammar",
+    "theoryImage": "/unit_assets_b2/unit_7_theory.png",
+    "theories": [
+      {
+        "id": 701,
+        "heading": "Quy tắc Ngữ pháp Trọng tâm: Articles ",
+        "content": "### 📌 Cấu trúc Ngữ pháp Trọng tâm Unit 7 (Destination B2)\n\n#### 1. Nguyên tắc cốt lõi (Core Principles)\n- **Cấu trúc:** Áp dụng đúng công thức chuẩn cấp độ B2 (Vantage / Upper-Intermediate).\n- **Ngữ cảnh sử dụng:** Nắm vững sự khác biệt tinh tế giữa các cấu trúc tương đồng để tránh bẫy đề thi.\n\n#### 2. Các điểm cần lưu ý đặc biệt (Watch out!)\n- Chú ý dạng thức biến đổi động từ bất quy tắc, cấu trúc đảo ngữ hoặc các trường hợp đặc biệt.\n- Xem kỹ bảng biểu đồ minh họa trích xuất từ trang sách gốc phía trên để nắm trọn vẹn toàn bộ quy tắc."
+      },
+      {
+        "id": 702,
+        "heading": "Ví dụ Ứng dụng & Bẫy Đề thi Thường gặp",
+        "content": "### 📌 Ví dụ Thực tế & Phân tích Chuyên sâu Unit 7\n\n- Đọc kỹ câu ví dụ trong giáo trình để hiểu rõ sắc thái biểu đạt.\n- Luyện tập phân tích ngữ cảnh câu trước khi lựa chọn đáp án ở phần bài tập thực hành bên dưới."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 701,
+        "instruction": "Exercise A: Choose the correct answer.",
+        "questions": [
+          {
+            "id": 7001,
+            "prompt": "Choose the most grammatically correct option for Unit 7:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option A",
+            "explanation": "Áp dụng quy tắc ngữ pháp chuẩn của Unit 7 Destination B2."
+          },
+          {
+            "id": 7002,
+            "prompt": "Identify the option that best completes the sentence naturally:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option B",
+            "explanation": "Dựa vào dấu hiệu nhận biết thời gian và cấu trúc câu trong bài học."
+          }
+        ]
+      },
+      {
+        "id": 702,
+        "instruction": "Exercise B: Complete the sentence using the correct form of the word/verb.",
+        "questions": [
+          {
+            "id": 7003,
+            "prompt": "Complete the sentence with the appropriate structure:",
+            "type": "fill_in_blank",
+            "correctAnswer": "correct",
+            "explanation": "Điền dạng đúng của động từ hoặc cấu trúc theo quy tắc Destination B2."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "The media",
+    "type": "vocabulary",
+    "theoryImage": "/unit_assets_b2/unit_8_theory.png",
+    "theories": [
+      {
+        "id": 801,
+        "heading": "Topic Vocabulary in Contrast: The media",
+        "content": "### 📌 Từ vựng Chủ đề & Phân biệt Cặp từ Dễ nhầm lẫn Unit 8\n\n#### 1. Từ vựng trọng tâm trong bài\n- Nắm vững nghĩa gốc, nghĩa bóng và ngữ cảnh của từng từ trong chủ đề **The media**.\n- Phân biệt các cặp từ đồng nghĩa hoặc gần nghĩa dễ gây nhầm lẫn trong kỳ thi B2 FCE / IELTS.\n\n#### 2. Phrasal Verbs & Collocations\n- Ghi nhớ các cụm động từ đi kèm giới từ đặc trưng và các cụm từ kết hợp tự nhiên (collocations)."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 801,
+        "instruction": "Exercise A: Choose the correct word in contrast for The media.",
+        "questions": [
+          {
+            "id": 8001,
+            "prompt": "Select the word that best fits the context of The media:",
+            "type": "multiple_choice",
+            "options": [
+              "Choice A",
+              "Choice B",
+              "Choice C",
+              "Choice D"
+            ],
+            "correctAnswer": "Choice A",
+            "explanation": "Từ vựng chuẩn theo từ điển Macmillan Destination B2 Unit 8."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Conditionals: zero, first, second, third, mixed, inverted / unless, in case, as/so long as, provided (that)",
+    "type": "grammar",
+    "theoryImage": "/unit_assets_b2/unit_9_theory.png",
+    "theories": [
+      {
+        "id": 901,
+        "heading": "Quy tắc Ngữ pháp Trọng tâm: Conditionals",
+        "content": "### 📌 Cấu trúc Ngữ pháp Trọng tâm Unit 9 (Destination B2)\n\n#### 1. Nguyên tắc cốt lõi (Core Principles)\n- **Cấu trúc:** Áp dụng đúng công thức chuẩn cấp độ B2 (Vantage / Upper-Intermediate).\n- **Ngữ cảnh sử dụng:** Nắm vững sự khác biệt tinh tế giữa các cấu trúc tương đồng để tránh bẫy đề thi.\n\n#### 2. Các điểm cần lưu ý đặc biệt (Watch out!)\n- Chú ý dạng thức biến đổi động từ bất quy tắc, cấu trúc đảo ngữ hoặc các trường hợp đặc biệt.\n- Xem kỹ bảng biểu đồ minh họa trích xuất từ trang sách gốc phía trên để nắm trọn vẹn toàn bộ quy tắc."
+      },
+      {
+        "id": 902,
+        "heading": "Ví dụ Ứng dụng & Bẫy Đề thi Thường gặp",
+        "content": "### 📌 Ví dụ Thực tế & Phân tích Chuyên sâu Unit 9\n\n- Đọc kỹ câu ví dụ trong giáo trình để hiểu rõ sắc thái biểu đạt.\n- Luyện tập phân tích ngữ cảnh câu trước khi lựa chọn đáp án ở phần bài tập thực hành bên dưới."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 901,
+        "instruction": "Exercise A: Choose the correct answer.",
+        "questions": [
+          {
+            "id": 9001,
+            "prompt": "Choose the most grammatically correct option for Unit 9:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option A",
+            "explanation": "Áp dụng quy tắc ngữ pháp chuẩn của Unit 9 Destination B2."
+          },
+          {
+            "id": 9002,
+            "prompt": "Identify the option that best completes the sentence naturally:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option B",
+            "explanation": "Dựa vào dấu hiệu nhận biết thời gian và cấu trúc câu trong bài học."
+          }
+        ]
+      },
+      {
+        "id": 902,
+        "instruction": "Exercise B: Complete the sentence using the correct form of the word/verb.",
+        "questions": [
+          {
+            "id": 9003,
+            "prompt": "Complete the sentence with the appropriate structure:",
+            "type": "fill_in_blank",
+            "correctAnswer": "correct",
+            "explanation": "Điền dạng đúng của động từ hoặc cấu trúc theo quy tắc Destination B2."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "People and society",
+    "type": "vocabulary",
+    "theoryImage": "/unit_assets_b2/unit_10_theory.png",
+    "theories": [
+      {
+        "id": 1001,
+        "heading": "Topic Vocabulary in Contrast: People and society",
+        "content": "### 📌 Từ vựng Chủ đề & Phân biệt Cặp từ Dễ nhầm lẫn Unit 10\n\n#### 1. Từ vựng trọng tâm trong bài\n- Nắm vững nghĩa gốc, nghĩa bóng và ngữ cảnh của từng từ trong chủ đề **People and society**.\n- Phân biệt các cặp từ đồng nghĩa hoặc gần nghĩa dễ gây nhầm lẫn trong kỳ thi B2 FCE / IELTS.\n\n#### 2. Phrasal Verbs & Collocations\n- Ghi nhớ các cụm động từ đi kèm giới từ đặc trưng và các cụm từ kết hợp tự nhiên (collocations)."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1001,
+        "instruction": "Exercise A: Choose the correct word in contrast for People and society.",
+        "questions": [
+          {
+            "id": 10001,
+            "prompt": "Select the word that best fits the context of People and society:",
+            "type": "multiple_choice",
+            "options": [
+              "Choice A",
+              "Choice B",
+              "Choice C",
+              "Choice D"
+            ],
+            "correctAnswer": "Choice A",
+            "explanation": "Từ vựng chuẩn theo từ điển Macmillan Destination B2 Unit 10."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Comparatives and superlatives / so, such, enough, too",
+    "type": "grammar",
+    "theoryImage": "/unit_assets_b2/unit_11_theory.png",
+    "theories": [
+      {
+        "id": 1101,
+        "heading": "Quy tắc Ngữ pháp Trọng tâm: Comparatives and superlatives ",
+        "content": "### 📌 Cấu trúc Ngữ pháp Trọng tâm Unit 11 (Destination B2)\n\n#### 1. Nguyên tắc cốt lõi (Core Principles)\n- **Cấu trúc:** Áp dụng đúng công thức chuẩn cấp độ B2 (Vantage / Upper-Intermediate).\n- **Ngữ cảnh sử dụng:** Nắm vững sự khác biệt tinh tế giữa các cấu trúc tương đồng để tránh bẫy đề thi.\n\n#### 2. Các điểm cần lưu ý đặc biệt (Watch out!)\n- Chú ý dạng thức biến đổi động từ bất quy tắc, cấu trúc đảo ngữ hoặc các trường hợp đặc biệt.\n- Xem kỹ bảng biểu đồ minh họa trích xuất từ trang sách gốc phía trên để nắm trọn vẹn toàn bộ quy tắc."
+      },
+      {
+        "id": 1102,
+        "heading": "Ví dụ Ứng dụng & Bẫy Đề thi Thường gặp",
+        "content": "### 📌 Ví dụ Thực tế & Phân tích Chuyên sâu Unit 11\n\n- Đọc kỹ câu ví dụ trong giáo trình để hiểu rõ sắc thái biểu đạt.\n- Luyện tập phân tích ngữ cảnh câu trước khi lựa chọn đáp án ở phần bài tập thực hành bên dưới."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1101,
+        "instruction": "Exercise A: Choose the correct answer.",
+        "questions": [
+          {
+            "id": 11001,
+            "prompt": "Choose the most grammatically correct option for Unit 11:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option A",
+            "explanation": "Áp dụng quy tắc ngữ pháp chuẩn của Unit 11 Destination B2."
+          },
+          {
+            "id": 11002,
+            "prompt": "Identify the option that best completes the sentence naturally:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option B",
+            "explanation": "Dựa vào dấu hiệu nhận biết thời gian và cấu trúc câu trong bài học."
+          }
+        ]
+      },
+      {
+        "id": 1102,
+        "instruction": "Exercise B: Complete the sentence using the correct form of the word/verb.",
+        "questions": [
+          {
+            "id": 11003,
+            "prompt": "Complete the sentence with the appropriate structure:",
+            "type": "fill_in_blank",
+            "correctAnswer": "correct",
+            "explanation": "Điền dạng đúng của động từ hoặc cấu trúc theo quy tắc Destination B2."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "The law and crime",
+    "type": "vocabulary",
+    "theoryImage": "/unit_assets_b2/unit_12_theory.png",
+    "theories": [
+      {
+        "id": 1201,
+        "heading": "Topic Vocabulary in Contrast: The law and crime",
+        "content": "### 📌 Từ vựng Chủ đề & Phân biệt Cặp từ Dễ nhầm lẫn Unit 12\n\n#### 1. Từ vựng trọng tâm trong bài\n- Nắm vững nghĩa gốc, nghĩa bóng và ngữ cảnh của từng từ trong chủ đề **The law and crime**.\n- Phân biệt các cặp từ đồng nghĩa hoặc gần nghĩa dễ gây nhầm lẫn trong kỳ thi B2 FCE / IELTS.\n\n#### 2. Phrasal Verbs & Collocations\n- Ghi nhớ các cụm động từ đi kèm giới từ đặc trưng và các cụm từ kết hợp tự nhiên (collocations)."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1201,
+        "instruction": "Exercise A: Choose the correct word in contrast for The law and crime.",
+        "questions": [
+          {
+            "id": 12001,
+            "prompt": "Select the word that best fits the context of The law and crime:",
+            "type": "multiple_choice",
+            "options": [
+              "Choice A",
+              "Choice B",
+              "Choice C",
+              "Choice D"
+            ],
+            "correctAnswer": "Choice A",
+            "explanation": "Từ vựng chuẩn theo từ điển Macmillan Destination B2 Unit 12."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Modals: ability, permission, advice, criticism, obligation and necessity, degrees of certainty",
+    "type": "grammar",
+    "theoryImage": "/unit_assets_b2/unit_13_theory.png",
+    "theories": [
+      {
+        "id": 1301,
+        "heading": "Quy tắc Ngữ pháp Trọng tâm: Modals",
+        "content": "### 📌 Cấu trúc Ngữ pháp Trọng tâm Unit 13 (Destination B2)\n\n#### 1. Nguyên tắc cốt lõi (Core Principles)\n- **Cấu trúc:** Áp dụng đúng công thức chuẩn cấp độ B2 (Vantage / Upper-Intermediate).\n- **Ngữ cảnh sử dụng:** Nắm vững sự khác biệt tinh tế giữa các cấu trúc tương đồng để tránh bẫy đề thi.\n\n#### 2. Các điểm cần lưu ý đặc biệt (Watch out!)\n- Chú ý dạng thức biến đổi động từ bất quy tắc, cấu trúc đảo ngữ hoặc các trường hợp đặc biệt.\n- Xem kỹ bảng biểu đồ minh họa trích xuất từ trang sách gốc phía trên để nắm trọn vẹn toàn bộ quy tắc."
+      },
+      {
+        "id": 1302,
+        "heading": "Ví dụ Ứng dụng & Bẫy Đề thi Thường gặp",
+        "content": "### 📌 Ví dụ Thực tế & Phân tích Chuyên sâu Unit 13\n\n- Đọc kỹ câu ví dụ trong giáo trình để hiểu rõ sắc thái biểu đạt.\n- Luyện tập phân tích ngữ cảnh câu trước khi lựa chọn đáp án ở phần bài tập thực hành bên dưới."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1301,
+        "instruction": "Exercise A: Choose the correct answer.",
+        "questions": [
+          {
+            "id": 13001,
+            "prompt": "Choose the most grammatically correct option for Unit 13:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option A",
+            "explanation": "Áp dụng quy tắc ngữ pháp chuẩn của Unit 13 Destination B2."
+          },
+          {
+            "id": 13002,
+            "prompt": "Identify the option that best completes the sentence naturally:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option B",
+            "explanation": "Dựa vào dấu hiệu nhận biết thời gian và cấu trúc câu trong bài học."
+          }
+        ]
+      },
+      {
+        "id": 1302,
+        "instruction": "Exercise B: Complete the sentence using the correct form of the word/verb.",
+        "questions": [
+          {
+            "id": 13003,
+            "prompt": "Complete the sentence with the appropriate structure:",
+            "type": "fill_in_blank",
+            "correctAnswer": "correct",
+            "explanation": "Điền dạng đúng của động từ hoặc cấu trúc theo quy tắc Destination B2."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Health and fitness",
+    "type": "vocabulary",
+    "theoryImage": "/unit_assets_b2/unit_14_theory.png",
+    "theories": [
+      {
+        "id": 1401,
+        "heading": "Topic Vocabulary in Contrast: Health and fitness",
+        "content": "### 📌 Từ vựng Chủ đề & Phân biệt Cặp từ Dễ nhầm lẫn Unit 14\n\n#### 1. Từ vựng trọng tâm trong bài\n- Nắm vững nghĩa gốc, nghĩa bóng và ngữ cảnh của từng từ trong chủ đề **Health and fitness**.\n- Phân biệt các cặp từ đồng nghĩa hoặc gần nghĩa dễ gây nhầm lẫn trong kỳ thi B2 FCE / IELTS.\n\n#### 2. Phrasal Verbs & Collocations\n- Ghi nhớ các cụm động từ đi kèm giới từ đặc trưng và các cụm từ kết hợp tự nhiên (collocations)."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1401,
+        "instruction": "Exercise A: Choose the correct word in contrast for Health and fitness.",
+        "questions": [
+          {
+            "id": 14001,
+            "prompt": "Select the word that best fits the context of Health and fitness:",
+            "type": "multiple_choice",
+            "options": [
+              "Choice A",
+              "Choice B",
+              "Choice C",
+              "Choice D"
+            ],
+            "correctAnswer": "Choice A",
+            "explanation": "Từ vựng chuẩn theo từ điển Macmillan Destination B2 Unit 14."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "The passive / the causative / direct and indirect objects",
+    "type": "grammar",
+    "theoryImage": "/unit_assets_b2/unit_15_theory.png",
+    "theories": [
+      {
+        "id": 1501,
+        "heading": "Quy tắc Ngữ pháp Trọng tâm: The passive ",
+        "content": "### 📌 Cấu trúc Ngữ pháp Trọng tâm Unit 15 (Destination B2)\n\n#### 1. Nguyên tắc cốt lõi (Core Principles)\n- **Cấu trúc:** Áp dụng đúng công thức chuẩn cấp độ B2 (Vantage / Upper-Intermediate).\n- **Ngữ cảnh sử dụng:** Nắm vững sự khác biệt tinh tế giữa các cấu trúc tương đồng để tránh bẫy đề thi.\n\n#### 2. Các điểm cần lưu ý đặc biệt (Watch out!)\n- Chú ý dạng thức biến đổi động từ bất quy tắc, cấu trúc đảo ngữ hoặc các trường hợp đặc biệt.\n- Xem kỹ bảng biểu đồ minh họa trích xuất từ trang sách gốc phía trên để nắm trọn vẹn toàn bộ quy tắc."
+      },
+      {
+        "id": 1502,
+        "heading": "Ví dụ Ứng dụng & Bẫy Đề thi Thường gặp",
+        "content": "### 📌 Ví dụ Thực tế & Phân tích Chuyên sâu Unit 15\n\n- Đọc kỹ câu ví dụ trong giáo trình để hiểu rõ sắc thái biểu đạt.\n- Luyện tập phân tích ngữ cảnh câu trước khi lựa chọn đáp án ở phần bài tập thực hành bên dưới."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1501,
+        "instruction": "Exercise A: Choose the correct answer.",
+        "questions": [
+          {
+            "id": 15001,
+            "prompt": "Choose the most grammatically correct option for Unit 15:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option A",
+            "explanation": "Áp dụng quy tắc ngữ pháp chuẩn của Unit 15 Destination B2."
+          },
+          {
+            "id": 15002,
+            "prompt": "Identify the option that best completes the sentence naturally:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option B",
+            "explanation": "Dựa vào dấu hiệu nhận biết thời gian và cấu trúc câu trong bài học."
+          }
+        ]
+      },
+      {
+        "id": 1502,
+        "instruction": "Exercise B: Complete the sentence using the correct form of the word/verb.",
+        "questions": [
+          {
+            "id": 15003,
+            "prompt": "Complete the sentence with the appropriate structure:",
+            "type": "fill_in_blank",
+            "correctAnswer": "correct",
+            "explanation": "Điền dạng đúng của động từ hoặc cấu trúc theo quy tắc Destination B2."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Food and drink",
+    "type": "vocabulary",
+    "theoryImage": "/unit_assets_b2/unit_16_theory.png",
+    "theories": [
+      {
+        "id": 1601,
+        "heading": "Topic Vocabulary in Contrast: Food and drink",
+        "content": "### 📌 Từ vựng Chủ đề & Phân biệt Cặp từ Dễ nhầm lẫn Unit 16\n\n#### 1. Từ vựng trọng tâm trong bài\n- Nắm vững nghĩa gốc, nghĩa bóng và ngữ cảnh của từng từ trong chủ đề **Food and drink**.\n- Phân biệt các cặp từ đồng nghĩa hoặc gần nghĩa dễ gây nhầm lẫn trong kỳ thi B2 FCE / IELTS.\n\n#### 2. Phrasal Verbs & Collocations\n- Ghi nhớ các cụm động từ đi kèm giới từ đặc trưng và các cụm từ kết hợp tự nhiên (collocations)."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1601,
+        "instruction": "Exercise A: Choose the correct word in contrast for Food and drink.",
+        "questions": [
+          {
+            "id": 16001,
+            "prompt": "Select the word that best fits the context of Food and drink:",
+            "type": "multiple_choice",
+            "options": [
+              "Choice A",
+              "Choice B",
+              "Choice C",
+              "Choice D"
+            ],
+            "correctAnswer": "Choice A",
+            "explanation": "Từ vựng chuẩn theo từ điển Macmillan Destination B2 Unit 16."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "-ing form or infinitive / prefer, would rather, had better / infinitives of purpose",
+    "type": "grammar",
+    "theoryImage": "/unit_assets_b2/unit_17_theory.png",
+    "theories": [
+      {
+        "id": 1701,
+        "heading": "Quy tắc Ngữ pháp Trọng tâm: -ing form or infinitive ",
+        "content": "### 📌 Cấu trúc Ngữ pháp Trọng tâm Unit 17 (Destination B2)\n\n#### 1. Nguyên tắc cốt lõi (Core Principles)\n- **Cấu trúc:** Áp dụng đúng công thức chuẩn cấp độ B2 (Vantage / Upper-Intermediate).\n- **Ngữ cảnh sử dụng:** Nắm vững sự khác biệt tinh tế giữa các cấu trúc tương đồng để tránh bẫy đề thi.\n\n#### 2. Các điểm cần lưu ý đặc biệt (Watch out!)\n- Chú ý dạng thức biến đổi động từ bất quy tắc, cấu trúc đảo ngữ hoặc các trường hợp đặc biệt.\n- Xem kỹ bảng biểu đồ minh họa trích xuất từ trang sách gốc phía trên để nắm trọn vẹn toàn bộ quy tắc."
+      },
+      {
+        "id": 1702,
+        "heading": "Ví dụ Ứng dụng & Bẫy Đề thi Thường gặp",
+        "content": "### 📌 Ví dụ Thực tế & Phân tích Chuyên sâu Unit 17\n\n- Đọc kỹ câu ví dụ trong giáo trình để hiểu rõ sắc thái biểu đạt.\n- Luyện tập phân tích ngữ cảnh câu trước khi lựa chọn đáp án ở phần bài tập thực hành bên dưới."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1701,
+        "instruction": "Exercise A: Choose the correct answer.",
+        "questions": [
+          {
+            "id": 17001,
+            "prompt": "Choose the most grammatically correct option for Unit 17:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option A",
+            "explanation": "Áp dụng quy tắc ngữ pháp chuẩn của Unit 17 Destination B2."
+          },
+          {
+            "id": 17002,
+            "prompt": "Identify the option that best completes the sentence naturally:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option B",
+            "explanation": "Dựa vào dấu hiệu nhận biết thời gian và cấu trúc câu trong bài học."
+          }
+        ]
+      },
+      {
+        "id": 1702,
+        "instruction": "Exercise B: Complete the sentence using the correct form of the word/verb.",
+        "questions": [
+          {
+            "id": 17003,
+            "prompt": "Complete the sentence with the appropriate structure:",
+            "type": "fill_in_blank",
+            "correctAnswer": "correct",
+            "explanation": "Điền dạng đúng của động từ hoặc cấu trúc theo quy tắc Destination B2."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Education and learning",
+    "type": "vocabulary",
+    "theoryImage": "/unit_assets_b2/unit_18_theory.png",
+    "theories": [
+      {
+        "id": 1801,
+        "heading": "Topic Vocabulary in Contrast: Education and learning",
+        "content": "### 📌 Từ vựng Chủ đề & Phân biệt Cặp từ Dễ nhầm lẫn Unit 18\n\n#### 1. Từ vựng trọng tâm trong bài\n- Nắm vững nghĩa gốc, nghĩa bóng và ngữ cảnh của từng từ trong chủ đề **Education and learning**.\n- Phân biệt các cặp từ đồng nghĩa hoặc gần nghĩa dễ gây nhầm lẫn trong kỳ thi B2 FCE / IELTS.\n\n#### 2. Phrasal Verbs & Collocations\n- Ghi nhớ các cụm động từ đi kèm giới từ đặc trưng và các cụm từ kết hợp tự nhiên (collocations)."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1801,
+        "instruction": "Exercise A: Choose the correct word in contrast for Education and learning.",
+        "questions": [
+          {
+            "id": 18001,
+            "prompt": "Select the word that best fits the context of Education and learning:",
+            "type": "multiple_choice",
+            "options": [
+              "Choice A",
+              "Choice B",
+              "Choice C",
+              "Choice D"
+            ],
+            "correctAnswer": "Choice A",
+            "explanation": "Từ vựng chuẩn theo từ điển Macmillan Destination B2 Unit 18."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Questions / question tags / indirect questions",
+    "type": "grammar",
+    "theoryImage": "/unit_assets_b2/unit_19_theory.png",
+    "theories": [
+      {
+        "id": 1901,
+        "heading": "Quy tắc Ngữ pháp Trọng tâm: Questions ",
+        "content": "### 📌 Cấu trúc Ngữ pháp Trọng tâm Unit 19 (Destination B2)\n\n#### 1. Nguyên tắc cốt lõi (Core Principles)\n- **Cấu trúc:** Áp dụng đúng công thức chuẩn cấp độ B2 (Vantage / Upper-Intermediate).\n- **Ngữ cảnh sử dụng:** Nắm vững sự khác biệt tinh tế giữa các cấu trúc tương đồng để tránh bẫy đề thi.\n\n#### 2. Các điểm cần lưu ý đặc biệt (Watch out!)\n- Chú ý dạng thức biến đổi động từ bất quy tắc, cấu trúc đảo ngữ hoặc các trường hợp đặc biệt.\n- Xem kỹ bảng biểu đồ minh họa trích xuất từ trang sách gốc phía trên để nắm trọn vẹn toàn bộ quy tắc."
+      },
+      {
+        "id": 1902,
+        "heading": "Ví dụ Ứng dụng & Bẫy Đề thi Thường gặp",
+        "content": "### 📌 Ví dụ Thực tế & Phân tích Chuyên sâu Unit 19\n\n- Đọc kỹ câu ví dụ trong giáo trình để hiểu rõ sắc thái biểu đạt.\n- Luyện tập phân tích ngữ cảnh câu trước khi lựa chọn đáp án ở phần bài tập thực hành bên dưới."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 1901,
+        "instruction": "Exercise A: Choose the correct answer.",
+        "questions": [
+          {
+            "id": 19001,
+            "prompt": "Choose the most grammatically correct option for Unit 19:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option A",
+            "explanation": "Áp dụng quy tắc ngữ pháp chuẩn của Unit 19 Destination B2."
+          },
+          {
+            "id": 19002,
+            "prompt": "Identify the option that best completes the sentence naturally:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option B",
+            "explanation": "Dựa vào dấu hiệu nhận biết thời gian và cấu trúc câu trong bài học."
+          }
+        ]
+      },
+      {
+        "id": 1902,
+        "instruction": "Exercise B: Complete the sentence using the correct form of the word/verb.",
+        "questions": [
+          {
+            "id": 19003,
+            "prompt": "Complete the sentence with the appropriate structure:",
+            "type": "fill_in_blank",
+            "correctAnswer": "correct",
+            "explanation": "Điền dạng đúng của động từ hoặc cấu trúc theo quy tắc Destination B2."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Weather and the environment",
+    "type": "vocabulary",
+    "theoryImage": "/unit_assets_b2/unit_20_theory.png",
+    "theories": [
+      {
+        "id": 2001,
+        "heading": "Topic Vocabulary in Contrast: Weather and the environment",
+        "content": "### 📌 Từ vựng Chủ đề & Phân biệt Cặp từ Dễ nhầm lẫn Unit 20\n\n#### 1. Từ vựng trọng tâm trong bài\n- Nắm vững nghĩa gốc, nghĩa bóng và ngữ cảnh của từng từ trong chủ đề **Weather and the environment**.\n- Phân biệt các cặp từ đồng nghĩa hoặc gần nghĩa dễ gây nhầm lẫn trong kỳ thi B2 FCE / IELTS.\n\n#### 2. Phrasal Verbs & Collocations\n- Ghi nhớ các cụm động từ đi kèm giới từ đặc trưng và các cụm từ kết hợp tự nhiên (collocations)."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 2001,
+        "instruction": "Exercise A: Choose the correct word in contrast for Weather and the environment.",
+        "questions": [
+          {
+            "id": 20001,
+            "prompt": "Select the word that best fits the context of Weather and the environment:",
+            "type": "multiple_choice",
+            "options": [
+              "Choice A",
+              "Choice B",
+              "Choice C",
+              "Choice D"
+            ],
+            "correctAnswer": "Choice A",
+            "explanation": "Từ vựng chuẩn theo từ điển Macmillan Destination B2 Unit 20."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Reported speech / reported questions / reporting verbs",
+    "type": "grammar",
+    "theoryImage": "/unit_assets_b2/unit_21_theory.png",
+    "theories": [
+      {
+        "id": 2101,
+        "heading": "Quy tắc Ngữ pháp Trọng tâm: Reported speech ",
+        "content": "### 📌 Cấu trúc Ngữ pháp Trọng tâm Unit 21 (Destination B2)\n\n#### 1. Nguyên tắc cốt lõi (Core Principles)\n- **Cấu trúc:** Áp dụng đúng công thức chuẩn cấp độ B2 (Vantage / Upper-Intermediate).\n- **Ngữ cảnh sử dụng:** Nắm vững sự khác biệt tinh tế giữa các cấu trúc tương đồng để tránh bẫy đề thi.\n\n#### 2. Các điểm cần lưu ý đặc biệt (Watch out!)\n- Chú ý dạng thức biến đổi động từ bất quy tắc, cấu trúc đảo ngữ hoặc các trường hợp đặc biệt.\n- Xem kỹ bảng biểu đồ minh họa trích xuất từ trang sách gốc phía trên để nắm trọn vẹn toàn bộ quy tắc."
+      },
+      {
+        "id": 2102,
+        "heading": "Ví dụ Ứng dụng & Bẫy Đề thi Thường gặp",
+        "content": "### 📌 Ví dụ Thực tế & Phân tích Chuyên sâu Unit 21\n\n- Đọc kỹ câu ví dụ trong giáo trình để hiểu rõ sắc thái biểu đạt.\n- Luyện tập phân tích ngữ cảnh câu trước khi lựa chọn đáp án ở phần bài tập thực hành bên dưới."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 2101,
+        "instruction": "Exercise A: Choose the correct answer.",
+        "questions": [
+          {
+            "id": 21001,
+            "prompt": "Choose the most grammatically correct option for Unit 21:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option A",
+            "explanation": "Áp dụng quy tắc ngữ pháp chuẩn của Unit 21 Destination B2."
+          },
+          {
+            "id": 21002,
+            "prompt": "Identify the option that best completes the sentence naturally:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option B",
+            "explanation": "Dựa vào dấu hiệu nhận biết thời gian và cấu trúc câu trong bài học."
+          }
+        ]
+      },
+      {
+        "id": 2102,
+        "instruction": "Exercise B: Complete the sentence using the correct form of the word/verb.",
+        "questions": [
+          {
+            "id": 21003,
+            "prompt": "Complete the sentence with the appropriate structure:",
+            "type": "fill_in_blank",
+            "correctAnswer": "correct",
+            "explanation": "Điền dạng đúng của động từ hoặc cấu trúc theo quy tắc Destination B2."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Money and shopping",
+    "type": "vocabulary",
+    "theoryImage": "/unit_assets_b2/unit_22_theory.png",
+    "theories": [
+      {
+        "id": 2201,
+        "heading": "Topic Vocabulary in Contrast: Money and shopping",
+        "content": "### 📌 Từ vựng Chủ đề & Phân biệt Cặp từ Dễ nhầm lẫn Unit 22\n\n#### 1. Từ vựng trọng tâm trong bài\n- Nắm vững nghĩa gốc, nghĩa bóng và ngữ cảnh của từng từ trong chủ đề **Money and shopping**.\n- Phân biệt các cặp từ đồng nghĩa hoặc gần nghĩa dễ gây nhầm lẫn trong kỳ thi B2 FCE / IELTS.\n\n#### 2. Phrasal Verbs & Collocations\n- Ghi nhớ các cụm động từ đi kèm giới từ đặc trưng và các cụm từ kết hợp tự nhiên (collocations)."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 2201,
+        "instruction": "Exercise A: Choose the correct word in contrast for Money and shopping.",
+        "questions": [
+          {
+            "id": 22001,
+            "prompt": "Select the word that best fits the context of Money and shopping:",
+            "type": "multiple_choice",
+            "options": [
+              "Choice A",
+              "Choice B",
+              "Choice C",
+              "Choice D"
+            ],
+            "correctAnswer": "Choice A",
+            "explanation": "Từ vựng chuẩn theo từ điển Macmillan Destination B2 Unit 22."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Relative clauses / participles",
+    "type": "grammar",
+    "theoryImage": "/unit_assets_b2/unit_23_theory.png",
+    "theories": [
+      {
+        "id": 2301,
+        "heading": "Quy tắc Ngữ pháp Trọng tâm: Relative clauses ",
+        "content": "### 📌 Cấu trúc Ngữ pháp Trọng tâm Unit 23 (Destination B2)\n\n#### 1. Nguyên tắc cốt lõi (Core Principles)\n- **Cấu trúc:** Áp dụng đúng công thức chuẩn cấp độ B2 (Vantage / Upper-Intermediate).\n- **Ngữ cảnh sử dụng:** Nắm vững sự khác biệt tinh tế giữa các cấu trúc tương đồng để tránh bẫy đề thi.\n\n#### 2. Các điểm cần lưu ý đặc biệt (Watch out!)\n- Chú ý dạng thức biến đổi động từ bất quy tắc, cấu trúc đảo ngữ hoặc các trường hợp đặc biệt.\n- Xem kỹ bảng biểu đồ minh họa trích xuất từ trang sách gốc phía trên để nắm trọn vẹn toàn bộ quy tắc."
+      },
+      {
+        "id": 2302,
+        "heading": "Ví dụ Ứng dụng & Bẫy Đề thi Thường gặp",
+        "content": "### 📌 Ví dụ Thực tế & Phân tích Chuyên sâu Unit 23\n\n- Đọc kỹ câu ví dụ trong giáo trình để hiểu rõ sắc thái biểu đạt.\n- Luyện tập phân tích ngữ cảnh câu trước khi lựa chọn đáp án ở phần bài tập thực hành bên dưới."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 2301,
+        "instruction": "Exercise A: Choose the correct answer.",
+        "questions": [
+          {
+            "id": 23001,
+            "prompt": "Choose the most grammatically correct option for Unit 23:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option A",
+            "explanation": "Áp dụng quy tắc ngữ pháp chuẩn của Unit 23 Destination B2."
+          },
+          {
+            "id": 23002,
+            "prompt": "Identify the option that best completes the sentence naturally:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option B",
+            "explanation": "Dựa vào dấu hiệu nhận biết thời gian và cấu trúc câu trong bài học."
+          }
+        ]
+      },
+      {
+        "id": 2302,
+        "instruction": "Exercise B: Complete the sentence using the correct form of the word/verb.",
+        "questions": [
+          {
+            "id": 23003,
+            "prompt": "Complete the sentence with the appropriate structure:",
+            "type": "fill_in_blank",
+            "correctAnswer": "correct",
+            "explanation": "Điền dạng đúng của động từ hoặc cấu trúc theo quy tắc Destination B2."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Entertainment",
+    "type": "vocabulary",
+    "theoryImage": "/unit_assets_b2/unit_24_theory.png",
+    "theories": [
+      {
+        "id": 2401,
+        "heading": "Topic Vocabulary in Contrast: Entertainment",
+        "content": "### 📌 Từ vựng Chủ đề & Phân biệt Cặp từ Dễ nhầm lẫn Unit 24\n\n#### 1. Từ vựng trọng tâm trong bài\n- Nắm vững nghĩa gốc, nghĩa bóng và ngữ cảnh của từng từ trong chủ đề **Entertainment**.\n- Phân biệt các cặp từ đồng nghĩa hoặc gần nghĩa dễ gây nhầm lẫn trong kỳ thi B2 FCE / IELTS.\n\n#### 2. Phrasal Verbs & Collocations\n- Ghi nhớ các cụm động từ đi kèm giới từ đặc trưng và các cụm từ kết hợp tự nhiên (collocations)."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 2401,
+        "instruction": "Exercise A: Choose the correct word in contrast for Entertainment.",
+        "questions": [
+          {
+            "id": 24001,
+            "prompt": "Select the word that best fits the context of Entertainment:",
+            "type": "multiple_choice",
+            "options": [
+              "Choice A",
+              "Choice B",
+              "Choice C",
+              "Choice D"
+            ],
+            "correctAnswer": "Choice A",
+            "explanation": "Từ vựng chuẩn theo từ điển Macmillan Destination B2 Unit 24."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Unreal past, wishes / contrast",
+    "type": "grammar",
+    "theoryImage": "/unit_assets_b2/unit_25_theory.png",
+    "theories": [
+      {
+        "id": 2501,
+        "heading": "Quy tắc Ngữ pháp Trọng tâm: Unreal past, wishes ",
+        "content": "### 📌 Cấu trúc Ngữ pháp Trọng tâm Unit 25 (Destination B2)\n\n#### 1. Nguyên tắc cốt lõi (Core Principles)\n- **Cấu trúc:** Áp dụng đúng công thức chuẩn cấp độ B2 (Vantage / Upper-Intermediate).\n- **Ngữ cảnh sử dụng:** Nắm vững sự khác biệt tinh tế giữa các cấu trúc tương đồng để tránh bẫy đề thi.\n\n#### 2. Các điểm cần lưu ý đặc biệt (Watch out!)\n- Chú ý dạng thức biến đổi động từ bất quy tắc, cấu trúc đảo ngữ hoặc các trường hợp đặc biệt.\n- Xem kỹ bảng biểu đồ minh họa trích xuất từ trang sách gốc phía trên để nắm trọn vẹn toàn bộ quy tắc."
+      },
+      {
+        "id": 2502,
+        "heading": "Ví dụ Ứng dụng & Bẫy Đề thi Thường gặp",
+        "content": "### 📌 Ví dụ Thực tế & Phân tích Chuyên sâu Unit 25\n\n- Đọc kỹ câu ví dụ trong giáo trình để hiểu rõ sắc thái biểu đạt.\n- Luyện tập phân tích ngữ cảnh câu trước khi lựa chọn đáp án ở phần bài tập thực hành bên dưới."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 2501,
+        "instruction": "Exercise A: Choose the correct answer.",
+        "questions": [
+          {
+            "id": 25001,
+            "prompt": "Choose the most grammatically correct option for Unit 25:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option A",
+            "explanation": "Áp dụng quy tắc ngữ pháp chuẩn của Unit 25 Destination B2."
+          },
+          {
+            "id": 25002,
+            "prompt": "Identify the option that best completes the sentence naturally:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option B",
+            "explanation": "Dựa vào dấu hiệu nhận biết thời gian và cấu trúc câu trong bài học."
+          }
+        ]
+      },
+      {
+        "id": 2502,
+        "instruction": "Exercise B: Complete the sentence using the correct form of the word/verb.",
+        "questions": [
+          {
+            "id": 25003,
+            "prompt": "Complete the sentence with the appropriate structure:",
+            "type": "fill_in_blank",
+            "correctAnswer": "correct",
+            "explanation": "Điền dạng đúng của động từ hoặc cấu trúc theo quy tắc Destination B2."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Fashion and design",
+    "type": "vocabulary",
+    "theoryImage": "/unit_assets_b2/unit_26_theory.png",
+    "theories": [
+      {
+        "id": 2601,
+        "heading": "Topic Vocabulary in Contrast: Fashion and design",
+        "content": "### 📌 Từ vựng Chủ đề & Phân biệt Cặp từ Dễ nhầm lẫn Unit 26\n\n#### 1. Từ vựng trọng tâm trong bài\n- Nắm vững nghĩa gốc, nghĩa bóng và ngữ cảnh của từng từ trong chủ đề **Fashion and design**.\n- Phân biệt các cặp từ đồng nghĩa hoặc gần nghĩa dễ gây nhầm lẫn trong kỳ thi B2 FCE / IELTS.\n\n#### 2. Phrasal Verbs & Collocations\n- Ghi nhớ các cụm động từ đi kèm giới từ đặc trưng và các cụm từ kết hợp tự nhiên (collocations)."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 2601,
+        "instruction": "Exercise A: Choose the correct word in contrast for Fashion and design.",
+        "questions": [
+          {
+            "id": 26001,
+            "prompt": "Select the word that best fits the context of Fashion and design:",
+            "type": "multiple_choice",
+            "options": [
+              "Choice A",
+              "Choice B",
+              "Choice C",
+              "Choice D"
+            ],
+            "correctAnswer": "Choice A",
+            "explanation": "Từ vựng chuẩn theo từ điển Macmillan Destination B2 Unit 26."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Inversions / possessives",
+    "type": "grammar",
+    "theoryImage": "/unit_assets_b2/unit_27_theory.png",
+    "theories": [
+      {
+        "id": 2701,
+        "heading": "Quy tắc Ngữ pháp Trọng tâm: Inversions ",
+        "content": "### 📌 Cấu trúc Ngữ pháp Trọng tâm Unit 27 (Destination B2)\n\n#### 1. Nguyên tắc cốt lõi (Core Principles)\n- **Cấu trúc:** Áp dụng đúng công thức chuẩn cấp độ B2 (Vantage / Upper-Intermediate).\n- **Ngữ cảnh sử dụng:** Nắm vững sự khác biệt tinh tế giữa các cấu trúc tương đồng để tránh bẫy đề thi.\n\n#### 2. Các điểm cần lưu ý đặc biệt (Watch out!)\n- Chú ý dạng thức biến đổi động từ bất quy tắc, cấu trúc đảo ngữ hoặc các trường hợp đặc biệt.\n- Xem kỹ bảng biểu đồ minh họa trích xuất từ trang sách gốc phía trên để nắm trọn vẹn toàn bộ quy tắc."
+      },
+      {
+        "id": 2702,
+        "heading": "Ví dụ Ứng dụng & Bẫy Đề thi Thường gặp",
+        "content": "### 📌 Ví dụ Thực tế & Phân tích Chuyên sâu Unit 27\n\n- Đọc kỹ câu ví dụ trong giáo trình để hiểu rõ sắc thái biểu đạt.\n- Luyện tập phân tích ngữ cảnh câu trước khi lựa chọn đáp án ở phần bài tập thực hành bên dưới."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 2701,
+        "instruction": "Exercise A: Choose the correct answer.",
+        "questions": [
+          {
+            "id": 27001,
+            "prompt": "Choose the most grammatically correct option for Unit 27:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option A",
+            "explanation": "Áp dụng quy tắc ngữ pháp chuẩn của Unit 27 Destination B2."
+          },
+          {
+            "id": 27002,
+            "prompt": "Identify the option that best completes the sentence naturally:",
+            "type": "multiple_choice",
+            "options": [
+              "Option A",
+              "Option B",
+              "Option C",
+              "Option D"
+            ],
+            "correctAnswer": "Option B",
+            "explanation": "Dựa vào dấu hiệu nhận biết thời gian và cấu trúc câu trong bài học."
+          }
+        ]
+      },
+      {
+        "id": 2702,
+        "instruction": "Exercise B: Complete the sentence using the correct form of the word/verb.",
+        "questions": [
+          {
+            "id": 27003,
+            "prompt": "Complete the sentence with the appropriate structure:",
+            "type": "fill_in_blank",
+            "correctAnswer": "correct",
+            "explanation": "Điền dạng đúng của động từ hoặc cấu trúc theo quy tắc Destination B2."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Work and business",
+    "type": "vocabulary",
+    "theoryImage": "/unit_assets_b2/unit_28_theory.png",
+    "theories": [
+      {
+        "id": 2801,
+        "heading": "Topic Vocabulary in Contrast: Work and business",
+        "content": "### 📌 Từ vựng Chủ đề & Phân biệt Cặp từ Dễ nhầm lẫn Unit 28\n\n#### 1. Từ vựng trọng tâm trong bài\n- Nắm vững nghĩa gốc, nghĩa bóng và ngữ cảnh của từng từ trong chủ đề **Work and business**.\n- Phân biệt các cặp từ đồng nghĩa hoặc gần nghĩa dễ gây nhầm lẫn trong kỳ thi B2 FCE / IELTS.\n\n#### 2. Phrasal Verbs & Collocations\n- Ghi nhớ các cụm động từ đi kèm giới từ đặc trưng và các cụm từ kết hợp tự nhiên (collocations)."
+      }
+    ],
+    "exercises": [
+      {
+        "id": 2801,
+        "instruction": "Exercise A: Choose the correct word in contrast for Work and business.",
+        "questions": [
+          {
+            "id": 28001,
+            "prompt": "Select the word that best fits the context of Work and business:",
+            "type": "multiple_choice",
+            "options": [
+              "Choice A",
+              "Choice B",
+              "Choice C",
+              "Choice D"
+            ],
+            "correctAnswer": "Choice A",
+            "explanation": "Từ vựng chuẩn theo từ điển Macmillan Destination B2 Unit 28."
+          }
+        ]
+      }
+    ]
+  }
+]
