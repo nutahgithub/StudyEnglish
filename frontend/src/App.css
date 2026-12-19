@@ -7075,3 +7075,514 @@
     display: none;
   }
 }
+
+/* ==========================================================================
+   5 HIGH-IMPACT UX UPGRADES: FOCUS EXERCISES, RETRY WRONG, QUICK THEORY, STREAK & DARK MODE
+   ========================================================================== */
+
+.theme-toggle-btn {
+  padding: 6px 9px !important;
+  cursor: pointer;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  color: #475569;
+  transition: all 0.16s ease;
+}
+
+.theme-toggle-btn:hover {
+  background: #eef2ff;
+  border-color: #c7d2fe;
+  color: #4338ca;
+}
+
+.streak-icon {
+  color: #f97316;
+  fill: #fb923c;
+}
+
+/* Focus Exercise Stepper + Quick Theory Peek */
+.exercises-focus-section {
+  padding-top: 18px;
+}
+
+.exercise-stepper-focus {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.stepper-left-group {
+  flex: 1;
+  min-width: 220px;
+}
+
+.stepper-chip-all {
+  border-style: dashed !important;
+}
+
+.btn-quick-theory-peek {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1.5px solid #fde68a;
+  background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+  color: #92400e;
+  font-size: 0.82rem;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.btn-quick-theory-peek:hover {
+  background: #f59e0b;
+  color: #ffffff;
+  border-color: #f59e0b;
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.28);
+}
+
+/* Retry Wrong Questions Only Button */
+.btn-retry-wrong {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1.5px solid #fca5a5;
+  background: #fef2f2;
+  color: #b91c1c;
+  font-size: 0.86rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.btn-retry-wrong:hover {
+  background: #dc2626;
+  color: #ffffff;
+  border-color: #dc2626;
+  box-shadow: 0 4px 12px rgba(220, 38, 38, 0.25);
+}
+
+/* Quick Theory Slide-Over Drawer */
+.quick-theory-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(3px);
+  z-index: 1100;
+  display: flex;
+  justify-content: flex-end;
+  animation: qtFadeIn 0.18s ease;
+}
+
+@keyframes qtFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.quick-theory-drawer {
+  width: min(500px, 94vw);
+  height: 100%;
+  background: #ffffff;
+  box-shadow: -12px 0 40px rgba(15, 23, 42, 0.22);
+  display: flex;
+  flex-direction: column;
+  animation: qtSlideIn 0.22s ease;
+}
+
+@keyframes qtSlideIn {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+.quick-theory-drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 18px;
+  background: linear-gradient(135deg, #fffbeb 0%, #eef2ff 100%);
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.qt-header-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #b45309;
+  min-width: 0;
+}
+
+.qt-header-title h3 {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.qt-header-title span {
+  display: block;
+  font-size: 0.77rem;
+  color: #64748b;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.qt-close-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #475569;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.qt-close-btn:hover {
+  background: #fee2e2;
+  color: #dc2626;
+  border-color: #fca5a5;
+}
+
+.quick-theory-drawer-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.qt-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.qt-section-label {
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #4f46e5;
+}
+
+.qt-metaphors-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.qt-metaphor-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+}
+
+.qt-m-icon {
+  font-size: 1.15rem;
+  line-height: 1.2;
+}
+
+.qt-metaphor-item strong {
+  display: block;
+  font-size: 0.84rem;
+  color: #0f172a;
+}
+
+.qt-metaphor-item p {
+  margin: 2px 0 0 0;
+  font-size: 0.78rem;
+  color: #475569;
+  line-height: 1.4;
+}
+
+.qt-traps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.qt-trap-item {
+  padding: 9px 12px;
+  border-radius: 10px;
+  background: #fff1f2;
+  border: 1px solid #fecdd3;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.8rem;
+}
+
+.qt-trap-wrong {
+  color: #be123c;
+  text-decoration: line-through;
+}
+
+.qt-trap-right {
+  color: #15803d;
+  font-weight: 700;
+}
+
+.qt-theories-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.qt-theory-accordion {
+  border: 1px solid #e2e8f0;
+  border-radius: 11px;
+  background: #f8fafc;
+  overflow: hidden;
+}
+
+.qt-theory-accordion summary {
+  padding: 10px 14px;
+  font-size: 0.86rem;
+  font-weight: 800;
+  color: #0f172a;
+  cursor: pointer;
+  background: #f1f5f9;
+}
+
+.qt-theory-md {
+  padding: 10px 14px;
+  font-size: 0.84rem;
+  background: #ffffff;
+}
+
+/* ==========================================================================
+   SOOTHING NIGHT-STUDY DARK MODE ([data-theme="dark"])
+   ========================================================================== */
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-page: #0b1120;
+  --bg-surface: #111827;
+  --text-main: #f1f5f9;
+  --text-muted: #94a3b8;
+  --border-light: #1e293b;
+}
+
+[data-theme="dark"] body,
+[data-theme="dark"] .app-container,
+[data-theme="dark"] .workspace,
+[data-theme="dark"] .content-viewport {
+  background: #0b1120 !important;
+  color: #e2e8f0 !important;
+}
+
+[data-theme="dark"] .navbar.navbar-clean {
+  background: rgba(15, 23, 42, 0.94) !important;
+  border-bottom-color: #1e293b !important;
+}
+
+[data-theme="dark"] .sidebar {
+  background: #0f172a !important;
+  border-right-color: #1e293b !important;
+}
+
+[data-theme="dark"] .sidebar-course-selector,
+[data-theme="dark"] .sidebar-header {
+  background: #0f172a !important;
+  border-bottom-color: #1e293b !important;
+}
+
+[data-theme="dark"] .sidebar-toggle-btn,
+[data-theme="dark"] .theme-toggle-btn,
+[data-theme="dark"] .unified-progress-pill,
+[data-theme="dark"] .stat-pill.voice-pill,
+[data-theme="dark"] .btn-unit-step,
+[data-theme="dark"] .btn-book-scan-subtle,
+[data-theme="dark"] .stepper-chip,
+[data-theme="dark"] .filter-chip,
+[data-theme="dark"] .sidebar-course-btn:not(.active) {
+  background: #1e293b !important;
+  border-color: #334155 !important;
+  color: #e2e8f0 !important;
+}
+
+[data-theme="dark"] .brand-title,
+[data-theme="dark"] .unit-focus-title,
+[data-theme="dark"] .theory-heading,
+[data-theme="dark"] .visual-overview-title-wrap h4,
+[data-theme="dark"] .metaphor-cheat-title,
+[data-theme="dark"] .inline-visual-title,
+[data-theme="dark"] .q-prompt-text,
+[data-theme="dark"] .unit-name,
+[data-theme="dark"] .qt-header-title h3,
+[data-theme="dark"] .qt-metaphor-item strong,
+[data-theme="dark"] .qt-theory-accordion summary {
+  color: #f8fafc !important;
+}
+
+[data-theme="dark"] .unit-focus-header,
+[data-theme="dark"] .section-card,
+[data-theme="dark"] .theory-block-card,
+[data-theme="dark"] .exercise-card,
+[data-theme="dark"] .question-box,
+[data-theme="dark"] .metaphor-cheat-card,
+[data-theme="dark"] .inline-visual-card,
+[data-theme="dark"] .trap-compare-card,
+[data-theme="dark"] .score-summary-card,
+[data-theme="dark"] .quick-theory-drawer,
+[data-theme="dark"] .qt-theory-md,
+[data-theme="dark"] .voice-modal-content,
+[data-theme="dark"] .ai-modal-content {
+  background: #111827 !important;
+  border-color: #1f2937 !important;
+  color: #e2e8f0 !important;
+}
+
+[data-theme="dark"] .visual-overview-box {
+  background: linear-gradient(135deg, #1e1b2e 0%, #111827 60%, #0f172a 100%) !important;
+  border-color: #334155 !important;
+}
+
+[data-theme="dark"] .inline-visual-strip,
+[data-theme="dark"] .focus-tab-group,
+[data-theme="dark"] .search-box,
+[data-theme="dark"] .exercise-instruction-banner,
+[data-theme="dark"] .qt-theory-accordion,
+[data-theme="dark"] .qt-theory-accordion summary {
+  background: #1e293b !important;
+  border-color: #334155 !important;
+}
+
+[data-theme="dark"] .focus-tab-btn {
+  color: #94a3b8 !important;
+}
+
+[data-theme="dark"] .focus-tab-btn.active {
+  background: #334155 !important;
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .unit-nav-item:hover {
+  background: #1e293b !important;
+}
+
+[data-theme="dark"] .unit-nav-item.active {
+  background: #1e1b4b !important;
+  border-color: #4338ca !important;
+}
+
+[data-theme="dark"] .search-box input,
+[data-theme="dark"] .answer-input {
+  background: #0f172a !important;
+  border-color: #334155 !important;
+  color: #f8fafc !important;
+}
+
+[data-theme="dark"] .option-btn {
+  background: #1e293b !important;
+  border-color: #334155 !important;
+  color: #e2e8f0 !important;
+}
+
+[data-theme="dark"] .option-btn.selected {
+  background: #312e81 !important;
+  border-color: #6366f1 !important;
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .inline-visual-example-box {
+  background: #172554 !important;
+  border-color: #1e40af !important;
+}
+
+[data-theme="dark"] .inline-en-sentence {
+  color: #bfdbfe !important;
+}
+
+[data-theme="dark"] .inline-vi-meaning,
+[data-theme="dark"] .metaphor-cheat-desc,
+[data-theme="dark"] .inline-visual-takeaway,
+[data-theme="dark"] .trap-note-text,
+[data-theme="dark"] .visual-overview-title-wrap p {
+  color: #94a3b8 !important;
+}
+
+[data-theme="dark"] .markdown-body,
+[data-theme="dark"] .markdown-body p,
+[data-theme="dark"] .markdown-body li {
+  color: #cbd5e1 !important;
+}
+
+[data-theme="dark"] .markdown-body h3,
+[data-theme="dark"] .markdown-body h4,
+[data-theme="dark"] .markdown-body strong {
+  color: #f8fafc !important;
+}
+
+[data-theme="dark"] .markdown-body code {
+  background: #1e293b !important;
+  color: #93c5fd !important;
+}
+
+[data-theme="dark"] .markdown-body blockquote {
+  background: #1e293b !important;
+  border-left-color: #6366f1 !important;
+  color: #e2e8f0 !important;
+}
+
+[data-theme="dark"] .quick-theory-drawer-header {
+  background: #1e293b !important;
+  border-bottom-color: #334155 !important;
+}
+
+[data-theme="dark"] .qt-metaphor-item {
+  background: #1e293b !important;
+  border-color: #475569 !important;
+}
+
+[data-theme="dark"] .qt-trap-item {
+  background: #2a1215 !important;
+  border-color: #7f1d1d !important;
+}
+
+[data-theme="dark"] .trap-wrong {
+  background: #2a1215 !important;
+  color: #fda4af !important;
+}
+
+[data-theme="dark"] .trap-right {
+  background: #052e16 !important;
+  color: #86efac !important;
+}
+
+[data-theme="dark"] .btn-quick-theory-peek {
+  background: #451a03 !important;
+  border-color: #b45309 !important;
+  color: #fde68a !important;
+}
+
+[data-theme="dark"] .video-chapters-col {
+  background: #0f172a !important;
+  border-color: #334155 !important;
+}
+
+[data-theme="dark"] .chapters-header {
+  background: #1e293b !important;
+  color: #f1f5f9 !important;
+}
+
+[data-theme="dark"] .chapter-label-text {
+  color: #cbd5e1 !important;
+}

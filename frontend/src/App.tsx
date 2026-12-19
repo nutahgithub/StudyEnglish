@@ -22,7 +22,11 @@ import {
   ArrowUp,
   Maximize2,
   Volume2,
-  Film
+  Film,
+  Sun,
+  Moon,
+  Flame,
+  Lightbulb
 } from 'lucide-react';
 import './App.css';
 import destinationB1Data from './destination_b1_data.json';
@@ -111,7 +115,22 @@ function App() {
   });
 
   const units = useMemo(() => COURSE_DATA[currentCourse].data, [currentCourse]);
-  const [selectedUnit, setSelectedUnit] = useState<Unit | null>(() => units[0] || null);
+  const [selectedUnit, setSelectedUnit] = useState<Unit | null>(() => {
+    try {
+      const savedCourse = (localStorage.getItem('dest_active_course') === 'c1c2' || localStorage.getItem('dest_active_course') === 'b2')
+        ? localStorage.getItem('dest_active_course') as CourseId
+        : 'b1';
+      const courseUnits = COURSE_DATA[savedCourse].data;
+      const savedUnitId = parseInt(localStorage.getItem(`dest_${savedCourse}_last_unit_id`) || '', 10);
+      if (!isNaN(savedUnitId)) {
+        const found = courseUnits.find(u => u.id === savedUnitId);
+        if (found) return found;
+      }
+      return courseUnits[0] || null;
+    } catch {
+      return units[0] || null;
+    }
+  });
   const [filterType, setFilterType] = useState<'all' | 'grammar' | 'vocabulary'>('all');
   const [searchKeyword, setSearchKeyword] = useState('');
   const [isSidebarOpen, setIsSidebarOpen] = useState(() => {
@@ -124,7 +143,40 @@ function App() {
   const [showTheoryImage, setShowTheoryImage] = useState(false);
   const [isImageFullscreen, setIsImageFullscreen] = useState(false);
   const [showScrollTop, setShowScrollTop] = useState(false);
-  const [selectedExerciseFilter, setSelectedExerciseFilter] = useState<number | null>(null);
+  const [selectedExerciseFilter, setSelectedExerciseFilter] = useState<number | null>(0);
+  const [isQuickTheoryOpen, setIsQuickTheoryOpen] = useState(false);
+  const [isDarkMode, setIsDarkMode] = useState<boolean>(() => {
+    try {
+      return localStorage.getItem('dest_theme_mode') === 'dark';
+    } catch {
+      return false;
+    }
+  });
+  const [studyStreak] = useState<number>(() => {
+    try {
+      const today = new Date();
+      const toKey = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+      const todayKey = toKey(today);
+      const yesterday = new Date(today);
+      yesterday.setDate(yesterday.getDate() - 1);
+      const yestKey = toKey(yesterday);
+
+      const raw = localStorage.getItem('dest_study_streak');
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed.lastDate === todayKey) return Math.max(1, parsed.count || 1);
+        if (parsed.lastDate === yestKey) {
+          const next = (parsed.count || 1) + 1;
+          localStorage.setItem('dest_study_streak', JSON.stringify({ count: next, lastDate: todayKey }));
+          return next;
+        }
+      }
+      localStorage.setItem('dest_study_streak', JSON.stringify({ count: 1, lastDate: todayKey }));
+      return 1;
+    } catch {
+      return 1;
+    }
+  });
   const [floatingVideo, setFloatingVideo] = useState<{
     courseId: CourseId;
     unitId: number;
@@ -191,11 +243,28 @@ function App() {
     }
   };
 
+  // Sync dark mode attribute to <html>
+  useEffect(() => {
+    document.documentElement.setAttribute('data-theme', isDarkMode ? 'dark' : 'light');
+    try {
+      localStorage.setItem('dest_theme_mode', isDarkMode ? 'dark' : 'light');
+    } catch {}
+  }, [isDarkMode]);
+
   useEffect(() => {
     if (units.length > 0 && (!selectedUnit || !units.find(u => u.id === selectedUnit.id))) {
       setSelectedUnit(units[0]);
     }
   }, [units, selectedUnit]);
+
+  // Persist last studied unit per course
+  useEffect(() => {
+    if (selectedUnit) {
+      try {
+        localStorage.setItem(`dest_${currentCourse}_last_unit_id`, String(selectedUnit.id));
+      } catch {}
+    }
+  }, [selectedUnit, currentCourse]);
 
   // Scroll active sidebar item into view
   useEffect(() => {
@@ -213,13 +282,22 @@ function App() {
       console.error(e);
     }
     const newUnits = COURSE_DATA[courseId].data;
-    setSelectedUnit(newUnits[0] || null);
+    let targetUnit = newUnits[0] || null;
+    try {
+      const savedUnitId = parseInt(localStorage.getItem(`dest_${courseId}_last_unit_id`) || '', 10);
+      if (!isNaN(savedUnitId)) {
+        const found = newUnits.find(u => u.id === savedUnitId);
+        if (found) targetUnit = found;
+      }
+    } catch {}
+    setSelectedUnit(targetUnit);
     setAnswers({});
     setResults({});
     setSubmittedExercises({});
     setExerciseScores({});
     setShowTheoryImage(false);
-    setSelectedExerciseFilter(null);
+    setSelectedExerciseFilter(0);
+    setIsQuickTheoryOpen(false);
     setSearchKeyword('');
     setFilterType('all');
 
@@ -248,7 +326,8 @@ function App() {
     setSubmittedExercises({});
     setExerciseScores({});
     setShowTheoryImage(false);
-    setSelectedExerciseFilter(null);
+    setSelectedExerciseFilter(0);
+    setIsQuickTheoryOpen(false);
 
     // Smoothly scroll to the very top
     setTimeout(() => {
@@ -272,13 +351,6 @@ function App() {
 
   const scrollToTop = () => {
     contentViewportRef.current?.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
-  const scrollToSection = (sectionId: string) => {
-    const el = document.getElementById(sectionId);
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
   };
 
   const handleTabChange = (tab: 'theory' | 'exercises') => {
@@ -329,8 +401,46 @@ function App() {
     }
   };
 
-  const resetExercise = (exId: number) => {
-    setSubmittedExercises(prev => ({ ...prev, [exId]: false }));
+  const resetExercise = (exercise: Exercise) => {
+    const nextAnswers = { ...answers };
+    const nextResults = { ...results };
+    exercise.questions.forEach(q => {
+      const key = `${exercise.id}_${q.id}`;
+      delete nextAnswers[key];
+      delete nextResults[key];
+    });
+    setAnswers(nextAnswers);
+    setResults(nextResults);
+    setSubmittedExercises(prev => ({ ...prev, [exercise.id]: false }));
+  };
+
+  const retryWrongOnly = (exercise: Exercise) => {
+    const nextAnswers = { ...answers };
+    const nextResults = { ...results };
+    let firstWrongIdx = -1;
+
+    exercise.questions.forEach((q, qIdx) => {
+      const key = `${exercise.id}_${q.id}`;
+      if (results[key] !== true) {
+        delete nextAnswers[key];
+        delete nextResults[key];
+        if (firstWrongIdx === -1) firstWrongIdx = qIdx;
+      }
+    });
+
+    setAnswers(nextAnswers);
+    setResults(nextResults);
+    setSubmittedExercises(prev => ({ ...prev, [exercise.id]: false }));
+
+    if (firstWrongIdx >= 0) {
+      setTimeout(() => {
+        const el = document.getElementById(`ex-input-${exercise.id}-${firstWrongIdx}`) as HTMLInputElement | null;
+        if (el) {
+          el.focus();
+          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }, 60);
+    }
   };
 
   const openAiForQuestion = (q: Question, exId: number) => {
@@ -432,6 +542,16 @@ function App() {
         </div>
 
         <div className="navbar-right">
+          {/* Dark Mode Toggle */}
+          <button
+            type="button"
+            className="stat-pill theme-toggle-btn"
+            onClick={() => setIsDarkMode(prev => !prev)}
+            title={isDarkMode ? 'Chuyển sang chế độ sáng' : 'Bật chế độ ban đêm (Dark Mode) cho dịu mắt'}
+          >
+            {isDarkMode ? <Sun size={16} /> : <Moon size={16} />}
+          </button>
+
           {/* Voice Settings Pill */}
           <button 
             type="button"
@@ -443,8 +563,11 @@ function App() {
             <span>{getVoiceLabel()}</span>
           </button>
 
-          {/* Compact Combined Progress + XP Pill */}
-          <div className="stat-pill unified-progress-pill" title={`Hoàn thành ${completedCount}/${units.length} bài • ${totalXp.toLocaleString()} XP`}>
+          {/* Compact Combined Streak + Progress + XP Pill */}
+          <div className="stat-pill unified-progress-pill" title={`Chuỗi ${studyStreak} ngày học liên tiếp • Hoàn thành ${completedCount}/${units.length} bài • ${totalXp.toLocaleString()} XP`}>
+            <Flame size={15} className="streak-icon" />
+            <span>{studyStreak}</span>
+            <span className="pill-divider">•</span>
             <Trophy size={15} className="trophy-icon" />
             <span>{completedCount}/{units.length}</span>
             <span className="pill-divider">•</span>
@@ -775,56 +898,52 @@ function App() {
                 </section>
               )}
 
-              {/* Exercises Section */}
+              {/* Exercises Section — Focus Mode (1 Exercise at a time) + Quick Theory Peek */}
               {activeTab === 'exercises' && (
-                <section id="exercises-section" className="section-card exercises-section">
-                  <div className="section-card-header">
-                    <div className="section-header-title">
-                      <GraduationCap size={22} className="header-icon icon-amber" />
-                      <div>
-                        <h2>Luyện Tập & Thực Hành Làm Bài</h2>
-                        <span className="section-subtitle">Làm bài trực tiếp, nhận kết quả chấm tự động và giải thích chi tiết</span>
-                      </div>
+                <section id="exercises-section" className="section-card exercises-section exercises-focus-section">
+                  {/* Exercise Stepper + Quick Theory Peek Bar */}
+                  <div className="exercise-stepper-bar exercise-stepper-focus">
+                    <div className="stepper-left-group">
+                      {selectedUnit.exercises && selectedUnit.exercises.length > 1 && (
+                        <div className="stepper-chips">
+                          {selectedUnit.exercises.map((ex, idx) => {
+                            const isDone = submittedExercises[ex.id];
+                            const score = exerciseScores[ex.id];
+                            return (
+                              <button
+                                key={ex.id}
+                                className={`stepper-chip ${selectedExerciseFilter === idx ? 'active' : ''} ${isDone ? 'done' : ''}`}
+                                onClick={() => {
+                                  setSelectedExerciseFilter(idx);
+                                  scrollToTop();
+                                }}
+                              >
+                                <span>Bài {idx + 1}</span>
+                                {isDone && <Check size={12} strokeWidth={3} className="chip-check" />}
+                                {isDone && <span className="chip-score">{score}/{ex.questions.length}</span>}
+                              </button>
+                            );
+                          })}
+                          <button
+                            className={`stepper-chip stepper-chip-all ${selectedExerciseFilter === null ? 'active' : ''}`}
+                            onClick={() => setSelectedExerciseFilter(null)}
+                          >
+                            Tất cả ({selectedUnit.exercises.length})
+                          </button>
+                        </div>
+                      )}
                     </div>
-                  </div>
 
-                  {/* Exercise Stepper / Quick Navigation */}
-                  {selectedUnit.exercises && selectedUnit.exercises.length > 1 && (
-                    <div className="exercise-stepper-bar">
-                      <span className="stepper-label">Chọn bài luyện tập:</span>
-                      <div className="stepper-chips">
-                        <button
-                          className={`stepper-chip ${selectedExerciseFilter === null ? 'active' : ''}`}
-                          onClick={() => {
-                            setSelectedExerciseFilter(null);
-                            scrollToSection('exercises-section');
-                          }}
-                        >
-                          Tất cả ({selectedUnit.exercises.length} bài)
-                        </button>
-                        {selectedUnit.exercises.map((ex, idx) => {
-                          const isDone = submittedExercises[ex.id];
-                          const score = exerciseScores[ex.id];
-                          return (
-                            <button
-                              key={ex.id}
-                              className={`stepper-chip ${selectedExerciseFilter === idx ? 'active' : ''} ${isDone ? 'done' : ''}`}
-                              onClick={() => {
-                                setSelectedExerciseFilter(idx);
-                                setTimeout(() => {
-                                  document.getElementById(`exercise-${ex.id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                                }, 50);
-                              }}
-                            >
-                              <span>Bài {idx + 1}</span>
-                              {isDone && <Check size={12} strokeWidth={3} className="chip-check" />}
-                              {isDone && <span className="chip-score">{score}/{ex.questions.length}</span>}
-                            </button>
-                          );
-                        })}
-                      </div>
-                    </div>
-                  )}
+                    <button
+                      type="button"
+                      className="btn-quick-theory-peek"
+                      onClick={() => setIsQuickTheoryOpen(true)}
+                      title="Mở bảng tra nhanh công thức & ẩn dụ mà không rời khỏi bài tập"
+                    >
+                      <Lightbulb size={15} />
+                      <span>Tra nhanh công thức</span>
+                    </button>
+                  </div>
 
                   <div className="exercises-stack">
                     {displayedExercises.map((ex) => {
@@ -867,13 +986,14 @@ function App() {
                                     <div className="options-grid">
                                       {q.options.map((opt, optIdx) => {
                                         const isSelected = userChoice === opt;
+                                        const isLockedCorrect = results[key] === true;
                                         return (
                                           <button
                                             key={optIdx}
                                             type="button"
                                             className={`option-btn ${isSelected ? 'selected' : ''}`}
-                                            onClick={() => !isSubmitted && handleSelectOption(ex.id, q.id, opt)}
-                                            disabled={isSubmitted}
+                                            onClick={() => !isSubmitted && !isLockedCorrect && handleSelectOption(ex.id, q.id, opt)}
+                                            disabled={isSubmitted || isLockedCorrect}
                                           >
                                             <div className="radio-circle">
                                               {isSelected && <div className="radio-dot" />}
@@ -889,15 +1009,30 @@ function App() {
                                   {q.type !== 'multiple_choice' && (
                                     <div className="input-field-wrap">
                                       <input 
+                                        id={`ex-input-${ex.id}-${qIndex}`}
                                         type="text"
                                         className={`answer-input ${hasResult ? (isCorrect ? 'input-correct' : 'input-incorrect') : ''}`}
-                                        placeholder="Gõ đáp án của bạn vào đây..."
+                                        placeholder="Gõ đáp án rồi bấm Enter sang câu kế..."
                                         value={userChoice}
                                         onChange={e => handleSelectOption(ex.id, q.id, e.target.value)}
-                                        disabled={isSubmitted}
+                                        disabled={isSubmitted || results[key] === true}
                                         onKeyDown={e => {
                                           if (e.key === 'Enter' && !isSubmitted) {
-                                            checkExercise(ex);
+                                            e.preventDefault();
+                                            // Focus next editable input in this exercise; only submit on the last question
+                                            let nextFound = false;
+                                            for (let n = qIndex + 1; n < ex.questions.length; n++) {
+                                              const nextEl = document.getElementById(`ex-input-${ex.id}-${n}`) as HTMLInputElement | null;
+                                              if (nextEl && !nextEl.disabled) {
+                                                nextEl.focus();
+                                                nextEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                                                nextFound = true;
+                                                break;
+                                              }
+                                            }
+                                            if (!nextFound) {
+                                              checkExercise(ex);
+                                            }
                                           }
                                         }}
                                       />
@@ -968,19 +1103,43 @@ function App() {
                                 </div>
 
                                 <div className="score-actions">
+                                  {currentScore < totalQuestions && (
+                                    <button
+                                      type="button"
+                                      className="btn-retry-wrong"
+                                      onClick={() => retryWrongOnly(ex)}
+                                      title="Giữ nguyên các câu đã đúng, chỉ xóa để làm lại các câu sai"
+                                    >
+                                      <RotateCcw size={15} /> Làm lại {totalQuestions - currentScore} câu sai
+                                    </button>
+                                  )}
                                   <button 
                                     className="btn-retry" 
-                                    onClick={() => resetExercise(ex.id)}
+                                    onClick={() => resetExercise(ex)}
                                   >
-                                    <RotateCcw size={16} /> Làm lại
+                                    <RotateCcw size={15} /> Làm lại cả bài
                                   </button>
-                                  <button 
-                                    className="btn-next-unit" 
-                                    onClick={goToNextUnit}
-                                  >
-                                    <span>Unit tiếp theo</span>
-                                    <ArrowRight size={16} />
-                                  </button>
+                                  {selectedExerciseFilter !== null && realIndex < selectedUnit.exercises.length - 1 ? (
+                                    <button
+                                      type="button"
+                                      className="btn-next-unit"
+                                      onClick={() => {
+                                        setSelectedExerciseFilter(realIndex + 1);
+                                        scrollToTop();
+                                      }}
+                                    >
+                                      <span>Sang Bài {realIndex + 2}</span>
+                                      <ArrowRight size={16} />
+                                    </button>
+                                  ) : (
+                                    <button 
+                                      className="btn-next-unit" 
+                                      onClick={goToNextUnit}
+                                    >
+                                      <span>Unit tiếp theo</span>
+                                      <ArrowRight size={16} />
+                                    </button>
+                                  )}
                                 </div>
                               </div>
                             )}
@@ -1099,6 +1258,81 @@ function App() {
         apiKey={apiKey}
         onSaveApiKey={handleSaveApiKey}
       />
+
+      {/* Quick Theory Reference Slide-Over Drawer (Inside Exercises Tab) */}
+      {isQuickTheoryOpen && selectedUnit && (() => {
+        const videoUnit = getVideoSeriesUnit(currentCourse, selectedUnit.id);
+        return (
+          <div className="quick-theory-backdrop" onClick={() => setIsQuickTheoryOpen(false)}>
+            <aside className="quick-theory-drawer" onClick={e => e.stopPropagation()}>
+              <div className="quick-theory-drawer-header">
+                <div className="qt-header-title">
+                  <Lightbulb size={18} />
+                  <div>
+                    <h3>Tra Nhanh Công Thức • Unit {selectedUnit.id}</h3>
+                    <span>{selectedUnit.title}</span>
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  className="qt-close-btn"
+                  onClick={() => setIsQuickTheoryOpen(false)}
+                  title="Đóng bảng tra nhanh"
+                >
+                  <X size={18} />
+                </button>
+              </div>
+
+              <div className="quick-theory-drawer-body">
+                {videoUnit && videoUnit.metaphorCards.length > 0 && (
+                  <div className="qt-section">
+                    <div className="qt-section-label">💡 Ẩn dụ cốt lõi</div>
+                    <div className="qt-metaphors-list">
+                      {videoUnit.metaphorCards.map((m, i) => (
+                        <div key={i} className="qt-metaphor-item">
+                          <span className="qt-m-icon">{m.icon}</span>
+                          <div>
+                            <strong>{m.title}</strong>
+                            {m.summary && <p>{m.summary}</p>}
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {videoUnit && videoUnit.traps.length > 0 && (
+                  <div className="qt-section">
+                    <div className="qt-section-label">⚠️ Bẫy hay nhầm</div>
+                    <div className="qt-traps-list">
+                      {videoUnit.traps.map((t, i) => (
+                        <div key={i} className="qt-trap-item">
+                          <div className="qt-trap-wrong">❌ {t.wrong}</div>
+                          <div className="qt-trap-right">✅ {t.right}</div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                <div className="qt-section">
+                  <div className="qt-section-label">📖 Bảng quy tắc & công thức</div>
+                  <div className="qt-theories-list">
+                    {selectedUnit.theories?.map(th => (
+                      <details key={th.id} className="qt-theory-accordion" open>
+                        <summary>{th.heading}</summary>
+                        <div className="qt-theory-md markdown-body">
+                          <ReactMarkdown>{th.content}</ReactMarkdown>
+                        </div>
+                      </details>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+        );
+      })()}
 
       {/* Voice Settings Modal */}
       <VoiceSettingsModal
