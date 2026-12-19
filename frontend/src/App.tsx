@@ -536,7 +536,7 @@ function App() {
             </div>
             <div className="brand-text">
               <div className="brand-title">
-                {COURSE_DATA[currentCourse].name} <span className="brand-badge">{COURSE_DATA[currentCourse].code}</span>
+                StudyEnglish <span className="brand-badge">Destination {COURSE_DATA[currentCourse].code}</span>
               </div>
             </div>
           </div>

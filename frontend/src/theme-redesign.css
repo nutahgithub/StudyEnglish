@@ -94,9 +94,20 @@ body,
   -webkit-font-smoothing: antialiased;
 }
 
+.content-viewport {
+  padding: 20px 28px !important;
+}
+
 .unit-layout-wrapper {
-  max-width: 980px !important;
+  max-width: 1340px !important;
+  width: 100% !important;
   margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .content-viewport {
+    padding: 12px 14px !important;
+  }
 }
 
 /* Top Navbar */
@@ -1083,4 +1094,57 @@ body,
   border: 1px solid var(--se-border-strong) !important;
   color: var(--se-text-1) !important;
   box-shadow: var(--se-shadow-md) !important;
+}
+
+/* ==========================================================================
+   FINAL COLOR HARMONY & WIDE-SCREEN PROPORTION POLISH
+   ========================================================================== */
+
+.btn-submit-exercise,
+.btn-start-exercises,
+.btn-next-unit,
+.btn-done-voice,
+.floating-ai-button {
+  background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%) !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.28) !important;
+}
+
+.btn-submit-exercise:hover,
+.btn-start-exercises:hover,
+.btn-next-unit:hover,
+.btn-done-voice:hover,
+.floating-ai-button:hover {
+  filter: brightness(1.07);
+}
+
+.video-chapters-col {
+  max-height: 440px !important;
+}
+
+.axis-point,
+.timeline-axis span {
+  color: var(--se-text-2) !important;
+}
+
+.axis-track {
+  background: var(--se-border-strong) !important;
+}
+
+[data-theme="dark"] .now-badge {
+  background: rgba(99, 102, 241, 0.25) !important;
+  color: #e0e7ff !important;
+  border-color: rgba(129, 140, 248, 0.45) !important;
+}
+
+[data-theme="dark"] .btn-listen-example {
+  background: #4f46e5 !important;
+  color: #ffffff !important;
+  border-color: transparent !important;
+}
+
+[data-theme="dark"] .ex-number-tag {
+  background: rgba(99, 102, 241, 0.22) !important;
+  color: #c7d2fe !important;
 }

@@ -106,17 +106,28 @@ export const VideoMetaphorOverview: React.FC<VideoMetaphorOverviewProps> = ({
 }) => {
   const data = getVideoSeriesUnit(courseId, unitId);
 
+  const isLocalDevHost =
+    typeof window !== 'undefined' &&
+    (window.location.hostname === 'localhost' ||
+      window.location.hostname === '127.0.0.1' ||
+      window.location.hostname.startsWith('192.168.') ||
+      window.location.hostname.startsWith('10.'));
+
   const [isVideoOpen, setIsVideoOpen] = useState(true);
   const [playbackRate, setPlaybackRate] = useState(1);
   const [currentTime, setCurrentTime] = useState(0);
-  const [localStreamFailed, setLocalStreamFailed] = useState(false);
+  const [localStreamFailed, setLocalStreamFailed] = useState(!isLocalDevHost);
+  const [youtubeStartSec, setYoutubeStartSec] = useState<number>(0);
+  const [youtubeAutoplay, setYoutubeAutoplay] = useState<boolean>(false);
   const videoRef = useRef<HTMLVideoElement | null>(null);
 
   useEffect(() => {
     setIsVideoOpen(true);
     setCurrentTime(0);
-    setLocalStreamFailed(false);
-  }, [courseId, unitId]);
+    setLocalStreamFailed(!isLocalDevHost);
+    setYoutubeStartSec(0);
+    setYoutubeAutoplay(false);
+  }, [courseId, unitId, isLocalDevHost]);
 
   useEffect(() => {
     if (videoRef.current) {
@@ -138,9 +149,13 @@ export const VideoMetaphorOverview: React.FC<VideoMetaphorOverviewProps> = ({
   }
 
   const handleSeek = (seconds: number) => {
-    if (videoRef.current) {
+    if (!localStreamFailed && videoRef.current) {
       videoRef.current.currentTime = seconds;
       videoRef.current.play().catch(() => {});
+    } else if (data.youtubeId) {
+      setYoutubeStartSec(seconds);
+      setYoutubeAutoplay(true);
+      setCurrentTime(seconds);
     }
   };
 
@@ -223,8 +238,9 @@ export const VideoMetaphorOverview: React.FC<VideoMetaphorOverviewProps> = ({
               ) : data.youtubeId ? (
                 <div className="video-frame-wrapper">
                   <iframe
+                    key={`yt_${data.youtubeId}_${youtubeStartSec}`}
                     className="studio-youtube-iframe"
-                    src={`https://www.youtube.com/embed/${data.youtubeId}?rel=0`}
+                    src={`https://www.youtube.com/embed/${data.youtubeId}?start=${youtubeStartSec}&autoplay=${youtubeAutoplay ? 1 : 0}&rel=0`}
                     title={data.videoTitle}
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                     allowFullScreen
