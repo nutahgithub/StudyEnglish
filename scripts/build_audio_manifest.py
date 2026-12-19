@@ -62,20 +62,48 @@ async def main():
     ]
 
     all_sentences = list(TEST_SENTENCES)
+    seen_norm = {normalize_key(s) for s in all_sentences}
+
+    def add_sentence(raw: str):
+        cleaned = clean_text_for_speech(raw)
+        if not cleaned:
+            return
+        # Skip Vietnamese text
+        if re.search(r'[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]', cleaned, re.I):
+            return
+        nk = normalize_key(cleaned)
+        if nk and nk not in seen_norm:
+            seen_norm.add(nk)
+            all_sentences.append(cleaned)
+
     for cfile in concept_files:
         if os.path.exists(cfile):
             with open(cfile, 'r', encoding='utf-8') as f:
                 content = f.read()
-            matches = re.findall(r'["\']?englishSentence["\']?\s*:\s*["\'](.*?)["\']', content)
-            for m in matches:
-                cleaned = clean_text_for_speech(m)
-                if cleaned and cleaned not in all_sentences:
-                    all_sentences.append(cleaned)
+            # Match double-quoted or single-quoted englishSentence values properly (preserving apostrophes)
+            for m in re.finditer(r'["\']?englishSentence["\']?\s*:\s*(?:"((?:[^"\\]|\\.)*)"|\'((?:[^\'\\]|\\.)*)\')', content):
+                val = m.group(1) if m.group(1) is not None else m.group(2)
+                val = val.replace('\\"', '"').replace("\\'", "'")
+                add_sentence(val)
+
+    # Also include all visualCards englishExample sentences from video_series_data.json
+    vs_path = os.path.join(root, 'frontend', 'src', 'video_series_data.json')
+    if os.path.exists(vs_path):
+        with open(vs_path, 'r', encoding='utf-8') as f:
+            vs_data = json.load(f)
+        for course_key, units in vs_data.items():
+            if not isinstance(units, dict):
+                continue
+            for unit_key, unit_obj in units.items():
+                for card in unit_obj.get('visualCards', []):
+                    ex = (card.get('englishExample') or '').strip()
+                    if ex:
+                        add_sentence(ex)
 
     print(f"Total unique sentences: {len(all_sentences)}")
 
     rate_str = "-5%"
-    sem = asyncio.Semaphore(12)
+    sem = asyncio.Semaphore(15)
 
     # Generate for all 4 voices
     tasks = []

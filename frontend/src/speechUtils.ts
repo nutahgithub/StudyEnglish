@@ -261,17 +261,39 @@ class SpeechService {
              n.includes('alex') || n.includes('fred') || n.includes('tom');
     };
 
+    const isGoogle = (v: SpeechSynthesisVoice) => v.name.toLowerCase().includes('google');
+
     if (preset === 'uk-female') {
-      return pool.find(v => isUk(v) && isFemale(v)) || pool.find(v => isUk(v)) || pool[0];
+      return (
+        pool.find(v => isUk(v) && isFemale(v) && isGoogle(v)) ||
+        pool.find(v => isUk(v) && isFemale(v)) ||
+        pool.find(v => isUk(v)) ||
+        pool[0]
+      );
     }
     if (preset === 'uk-male') {
-      return pool.find(v => isUk(v) && isMale(v)) || pool.find(v => isUk(v)) || pool[0];
+      return (
+        pool.find(v => isUk(v) && isMale(v) && isGoogle(v)) ||
+        pool.find(v => isUk(v) && isMale(v)) ||
+        pool.find(v => isUk(v)) ||
+        pool[0]
+      );
     }
     if (preset === 'us-female') {
-      return pool.find(v => isUs(v) && isFemale(v)) || pool.find(v => isUs(v)) || pool[0];
+      return (
+        pool.find(v => isUs(v) && isGoogle(v) && !isMale(v)) ||
+        pool.find(v => isUs(v) && isFemale(v)) ||
+        pool.find(v => isUs(v)) ||
+        pool[0]
+      );
     }
     if (preset === 'us-male') {
-      return pool.find(v => isUs(v) && isMale(v)) || pool.find(v => isUs(v)) || pool[0];
+      return (
+        pool.find(v => isUs(v) && isMale(v) && isGoogle(v)) ||
+        pool.find(v => isUs(v) && isMale(v)) ||
+        pool.find(v => isUs(v)) ||
+        pool[0]
+      );
     }
 
     return pool[0];
